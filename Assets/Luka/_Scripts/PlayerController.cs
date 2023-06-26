@@ -3,6 +3,8 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
+using UnityEngine.InputSystem;
+
 namespace TarodevController {
     /// <summary>
     /// Hey!
@@ -12,6 +14,9 @@ namespace TarodevController {
     /// If you hve any questions or would like to brag about your score, come to discord: https://discord.gg/GqeHHnhHpz
     /// </summary>
     public class PlayerController : MonoBehaviour, IPlayerController {
+        private int universe = 0;
+        [SerializeField] private StateMachine stateMachine;
+
         // Public for external hooks
         public Vector3 Velocity { get; private set; }
         public FrameInput Input { get; private set; }
@@ -345,5 +350,22 @@ namespace TarodevController {
         }
 
         #endregion
+
+        //---Universe Switch Handling---
+        void OnUniverseSwitch(InputValue value) {
+            SwitchUniverse((int)value.Get<float>());
+            stateMachine.SetUniverse(universe);
+        }
+
+        private void SwitchUniverse(int switchFactor) {
+            universe += switchFactor;
+
+            if(universe >= 3) {
+                universe = 0;
+            } 
+            if(universe <= -1) {
+                universe = 2;
+            }
+        }
     }
 }
