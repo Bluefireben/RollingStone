@@ -11,4 +11,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Luka.unity
     guid: 4aef164cb4f6ab242a349e6aa3d20128
+  - enabled: 1
+    path: Assets/Scenes/Lara.unity
+    guid: 73cce114cbeae9d4e8f18d3bddd9ca16
   m_configObjects: {}
