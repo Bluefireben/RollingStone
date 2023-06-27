@@ -54,20 +54,21 @@ public class GameManager : MonoBehaviour
     public void ResumeGame()
     {
         pauseMenuBackgroundUI?.SetActive(false);
+        pauseSettingsUI?.SetActive(false);
         pauseMenuUI?.SetActive(false);
-        Time.timeScale = 0f;
-        gamePause = true;
+        Time.timeScale = 1f;
+        gamePause = false;
     }
 
     public void PauseGame()
     {
         pauseMenuBackgroundUI?.SetActive(true);
         pauseMenuUI?.SetActive(true);
-        Time.timeScale = 1f;
-        gamePause = false;
+        Time.timeScale = 0f;
+        gamePause = true;
     }
 
-public void StartGame()
+    public void StartGame()
     {
         SceneManager.LoadScene("Luka", LoadSceneMode.Single);
     }
@@ -75,5 +76,10 @@ public void StartGame()
     public void QuitGame()
     {
         Application.Quit();
+    }
+
+    public void ExitToMenu()
+    {
+        SceneManager.LoadScene("MainMenu", LoadSceneMode.Single);
     }
 }
