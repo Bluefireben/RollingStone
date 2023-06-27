@@ -40,7 +40,7 @@ namespace TarodevController {
         {
             Invoke(nameof(Activate), 0.5f);
        
-            //playerHealth = GameObject.Find("HealthManager").GetComponent<HealthManager>();
+            playerHealth = GameObject.Find("HealthManager").GetComponent<HealthManager>();
 
         }
 
@@ -120,7 +120,7 @@ namespace TarodevController {
             if (Physics2D.Raycast(transform.position, Vector2.down, 1f, _deathLayer)) {
                 // Player touches the death plane
                 Debug.Log("Deathlayer touched");
-                //playerHealth.PlayerHealth = playerHealth.currentHealth - 1;
+                playerHealth.PlayerHealth = playerHealth.currentHealth - 1;
                 RespawnPlayer();
             }
 
