@@ -7,7 +7,11 @@ public class StateMachine : MonoBehaviour
     public GameObject[] universe1;
     public GameObject[] universe2;
 
+    public int startUniverse = 0;
+
     private GameObject[] _curUniverse;
+
+    private bool _set = false;
 
     /// <summary>
     /// Switches to the universe specified by number [newUniverse]
@@ -19,6 +23,9 @@ public class StateMachine : MonoBehaviour
     /// <exception cref="ArgumentException"></exception>
     public void SetUniverse(int newUniverse)
     {
+        if (!_set)
+            Set();
+        
         foreach (var obj in _curUniverse)
         {
             obj.SetActive(false);
@@ -26,9 +33,9 @@ public class StateMachine : MonoBehaviour
 
         _curUniverse = newUniverse switch
         {
-            1 => universe0,
-            2 => universe1,
-            3 => universe2,
+            0 => universe0,
+            1 => universe1,
+            2 => universe2,
             _ => throw new ArgumentException("Integer parameter must be 0,1 or 2! Parameter given: " + newUniverse)
         };
 
@@ -38,6 +45,18 @@ public class StateMachine : MonoBehaviour
         }
         
         SetSoundtrack(newUniverse);
+    }
+
+    private void Set()
+    {
+        _curUniverse = startUniverse switch
+        {
+            0 => universe0,
+            1 => universe1,
+            2 => universe2,
+            _ => universe0
+        };
+        _set = true;
     }
 
     private void SetSoundtrack(int track)

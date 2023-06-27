@@ -134,6 +134,7 @@ GameObject:
   - component: {fileID: 59910838}
   - component: {fileID: 59910840}
   - component: {fileID: 59910839}
+  - component: {fileID: 59910841}
   m_Layer: 3
   m_Name: 9-Sliced (29)
   m_TagString: Untagged
@@ -149,7 +150,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 59910837}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 102.38, y: 14.16, z: 0}
+  m_LocalPosition: {x: 102.38, y: 12.41, z: 0}
   m_LocalScale: {x: 5, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -253,6 +254,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &59910841
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 59910837}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 1
+  water: 1
+  lava: 1
 --- !u!1 &69646206
 GameObject:
   m_ObjectHideFlags: 0
@@ -264,6 +280,7 @@ GameObject:
   - component: {fileID: 69646207}
   - component: {fileID: 69646209}
   - component: {fileID: 69646208}
+  - component: {fileID: 69646210}
   m_Layer: 3
   m_Name: 9-Sliced
   m_TagString: Untagged
@@ -383,6 +400,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &69646210
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 69646206}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 1
+  water: 1
+  lava: 1
 --- !u!1 &158131185
 GameObject:
   m_ObjectHideFlags: 0
@@ -394,6 +426,7 @@ GameObject:
   - component: {fileID: 158131186}
   - component: {fileID: 158131188}
   - component: {fileID: 158131187}
+  - component: {fileID: 158131189}
   m_Layer: 3
   m_Name: 9-Sliced (18)
   m_TagString: Untagged
@@ -513,6 +546,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &158131189
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 158131185}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 1
+  water: 1
+  lava: 1
 --- !u!1 &202566527
 GameObject:
   m_ObjectHideFlags: 0
@@ -524,6 +572,7 @@ GameObject:
   - component: {fileID: 202566528}
   - component: {fileID: 202566530}
   - component: {fileID: 202566529}
+  - component: {fileID: 202566531}
   m_Layer: 3
   m_Name: 9-Sliced (26)
   m_TagString: Untagged
@@ -643,6 +692,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &202566531
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 202566527}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 0
+  water: 1
+  lava: 1
 --- !u!1 &279695271
 GameObject:
   m_ObjectHideFlags: 0
@@ -654,6 +718,7 @@ GameObject:
   - component: {fileID: 279695272}
   - component: {fileID: 279695274}
   - component: {fileID: 279695273}
+  - component: {fileID: 279695275}
   m_Layer: 3
   m_Name: 9-Sliced (16)
   m_TagString: Untagged
@@ -773,6 +838,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &279695275
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 279695271}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 1
+  water: 1
+  lava: 1
 --- !u!1 &320735521
 GameObject:
   m_ObjectHideFlags: 0
@@ -784,6 +864,7 @@ GameObject:
   - component: {fileID: 320735522}
   - component: {fileID: 320735524}
   - component: {fileID: 320735523}
+  - component: {fileID: 320735525}
   m_Layer: 3
   m_Name: 9-Sliced (30)
   m_TagString: Untagged
@@ -903,6 +984,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &320735525
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 320735521}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 1
+  water: 0
+  lava: 0
 --- !u!1 &377371293
 GameObject:
   m_ObjectHideFlags: 0
@@ -914,6 +1010,7 @@ GameObject:
   - component: {fileID: 377371294}
   - component: {fileID: 377371296}
   - component: {fileID: 377371295}
+  - component: {fileID: 377371297}
   m_Layer: 3
   m_Name: 9-Sliced (23)
   m_TagString: Untagged
@@ -1033,6 +1130,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &377371297
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 377371293}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 1
+  water: 1
+  lava: 1
 --- !u!1 &412650257
 GameObject:
   m_ObjectHideFlags: 0
@@ -1064,7 +1176,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bbfb23717f7dee14688bccda60b77b9d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  stateMachine: {fileID: 0}
+  stateMachine: {fileID: 959807223}
   _characterBounds:
     m_Center: {x: 0, y: 0.05, z: 0}
     m_Extent: {x: 0.5, y: 0.5, z: 0}
@@ -1198,6 +1310,7 @@ GameObject:
   - component: {fileID: 449216267}
   - component: {fileID: 449216269}
   - component: {fileID: 449216268}
+  - component: {fileID: 449216270}
   m_Layer: 3
   m_Name: 9-Sliced (10)
   m_TagString: Untagged
@@ -1317,6 +1430,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &449216270
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 449216266}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 1
+  water: 1
+  lava: 1
 --- !u!1 &469528959
 GameObject:
   m_ObjectHideFlags: 0
@@ -1328,6 +1456,7 @@ GameObject:
   - component: {fileID: 469528960}
   - component: {fileID: 469528962}
   - component: {fileID: 469528961}
+  - component: {fileID: 469528963}
   m_Layer: 3
   m_Name: 9-Sliced (5)
   m_TagString: Untagged
@@ -1447,6 +1576,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &469528963
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 469528959}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 1
+  water: 1
+  lava: 1
 --- !u!1 &537516375
 GameObject:
   m_ObjectHideFlags: 0
@@ -1458,6 +1602,7 @@ GameObject:
   - component: {fileID: 537516376}
   - component: {fileID: 537516378}
   - component: {fileID: 537516377}
+  - component: {fileID: 537516379}
   m_Layer: 3
   m_Name: 9-Sliced (15)
   m_TagString: Untagged
@@ -1577,6 +1722,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &537516379
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 537516375}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 1
+  water: 1
+  lava: 1
 --- !u!1 &554037817
 GameObject:
   m_ObjectHideFlags: 0
@@ -1588,6 +1748,7 @@ GameObject:
   - component: {fileID: 554037818}
   - component: {fileID: 554037820}
   - component: {fileID: 554037819}
+  - component: {fileID: 554037821}
   m_Layer: 3
   m_Name: 9-Sliced (22)
   m_TagString: Untagged
@@ -1707,6 +1868,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &554037821
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 554037817}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 0
+  water: 0
+  lava: 1
 --- !u!1 &567329166
 GameObject:
   m_ObjectHideFlags: 0
@@ -1718,6 +1894,7 @@ GameObject:
   - component: {fileID: 567329167}
   - component: {fileID: 567329169}
   - component: {fileID: 567329168}
+  - component: {fileID: 567329170}
   m_Layer: 3
   m_Name: 9-Sliced (17)
   m_TagString: Untagged
@@ -1837,6 +2014,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &567329170
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 567329166}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 1
+  water: 1
+  lava: 1
 --- !u!1 &576565282
 GameObject:
   m_ObjectHideFlags: 0
@@ -1848,6 +2040,7 @@ GameObject:
   - component: {fileID: 576565283}
   - component: {fileID: 576565285}
   - component: {fileID: 576565284}
+  - component: {fileID: 576565286}
   m_Layer: 3
   m_Name: 9-Sliced (4)
   m_TagString: Untagged
@@ -1967,6 +2160,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &576565286
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 576565282}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 1
+  water: 1
+  lava: 1
 --- !u!1 &650625004
 GameObject:
   m_ObjectHideFlags: 0
@@ -2083,6 +2291,7 @@ GameObject:
   - component: {fileID: 733886812}
   - component: {fileID: 733886814}
   - component: {fileID: 733886813}
+  - component: {fileID: 733886815}
   m_Layer: 3
   m_Name: 9-Sliced (9)
   m_TagString: Untagged
@@ -2202,6 +2411,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &733886815
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 733886811}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 1
+  water: 1
+  lava: 1
 --- !u!1 &743410473
 GameObject:
   m_ObjectHideFlags: 0
@@ -2290,6 +2514,7 @@ GameObject:
   - component: {fileID: 818365647}
   - component: {fileID: 818365649}
   - component: {fileID: 818365648}
+  - component: {fileID: 818365650}
   m_Layer: 3
   m_Name: 9-Sliced (24)
   m_TagString: Untagged
@@ -2409,6 +2634,72 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &818365650
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 818365646}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 0
+  water: 1
+  lava: 1
+--- !u!1 &830125354
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 830125356}
+  - component: {fileID: 830125355}
+  m_Layer: 0
+  m_Name: HealthManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &830125355
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 830125354}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 201c21bd1bab03b409f1688fa0133b22, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  heartContainers:
+  - {fileID: 1403825394}
+  - {fileID: 1542628568}
+  - {fileID: 1029390315}
+  fullHeart: {fileID: 0}
+  emptyHeart: {fileID: 0}
+  currentHealth: 0
+--- !u!4 &830125356
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 830125354}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 10
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &867842571
 GameObject:
   m_ObjectHideFlags: 0
@@ -2420,6 +2711,7 @@ GameObject:
   - component: {fileID: 867842572}
   - component: {fileID: 867842574}
   - component: {fileID: 867842573}
+  - component: {fileID: 867842575}
   m_Layer: 3
   m_Name: 9-Sliced (2)
   m_TagString: Untagged
@@ -2539,6 +2831,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &867842575
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 867842571}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 1
+  water: 1
+  lava: 1
 --- !u!1 &909479606
 GameObject:
   m_ObjectHideFlags: 0
@@ -2550,6 +2857,7 @@ GameObject:
   - component: {fileID: 909479607}
   - component: {fileID: 909479609}
   - component: {fileID: 909479608}
+  - component: {fileID: 909479610}
   m_Layer: 3
   m_Name: 9-Sliced (32)
   m_TagString: Untagged
@@ -2669,6 +2977,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &909479610
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 909479606}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 0
+  water: 1
+  lava: 1
 --- !u!1 &912131359
 GameObject:
   m_ObjectHideFlags: 3
@@ -2768,6 +3091,7 @@ GameObject:
   - component: {fileID: 954273396}
   - component: {fileID: 954273398}
   - component: {fileID: 954273397}
+  - component: {fileID: 954273399}
   m_Layer: 3
   m_Name: 9-Sliced (19)
   m_TagString: Untagged
@@ -2887,6 +3211,69 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &954273399
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 954273395}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 1
+  water: 1
+  lava: 1
+--- !u!1 &959807222
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 959807224}
+  - component: {fileID: 959807223}
+  m_Layer: 0
+  m_Name: StateMachine
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &959807223
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 959807222}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c6943666c4787b24b9b1365fea5cf1c8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  universe0: []
+  universe1: []
+  universe2: []
+  startUniverse: 0
+--- !u!4 &959807224
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 959807222}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 11
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &978605629
 GameObject:
   m_ObjectHideFlags: 0
@@ -2898,6 +3285,7 @@ GameObject:
   - component: {fileID: 978605630}
   - component: {fileID: 978605632}
   - component: {fileID: 978605631}
+  - component: {fileID: 978605633}
   m_Layer: 3
   m_Name: 9-Sliced (27)
   m_TagString: Untagged
@@ -3017,6 +3405,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &978605633
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 978605629}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 0
+  water: 1
+  lava: 1
 --- !u!1 &1029390313
 GameObject:
   m_ObjectHideFlags: 0
@@ -3196,6 +3599,7 @@ GameObject:
   - component: {fileID: 1093759454}
   - component: {fileID: 1093759456}
   - component: {fileID: 1093759455}
+  - component: {fileID: 1093759457}
   m_Layer: 3
   m_Name: 9-Sliced (12)
   m_TagString: Untagged
@@ -3315,6 +3719,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1093759457
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1093759453}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 1
+  water: 1
+  lava: 1
 --- !u!1 &1104346367
 GameObject:
   m_ObjectHideFlags: 0
@@ -3326,6 +3745,7 @@ GameObject:
   - component: {fileID: 1104346368}
   - component: {fileID: 1104346370}
   - component: {fileID: 1104346369}
+  - component: {fileID: 1104346371}
   m_Layer: 3
   m_Name: 9-Sliced (6)
   m_TagString: Untagged
@@ -3445,6 +3865,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1104346371
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1104346367}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 1
+  water: 1
+  lava: 1
 --- !u!1 &1208963510
 GameObject:
   m_ObjectHideFlags: 0
@@ -3507,6 +3942,7 @@ GameObject:
   - component: {fileID: 1228266720}
   - component: {fileID: 1228266722}
   - component: {fileID: 1228266721}
+  - component: {fileID: 1228266723}
   m_Layer: 3
   m_Name: 9-Sliced (31)
   m_TagString: Untagged
@@ -3522,7 +3958,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1228266719}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 92.06, y: 10.31, z: 0}
+  m_LocalPosition: {x: 92.57, y: 8.92, z: 0}
   m_LocalScale: {x: 3.12, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3626,6 +4062,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1228266723
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1228266719}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 1
+  water: 0
+  lava: 0
 --- !u!1 &1250451938
 GameObject:
   m_ObjectHideFlags: 0
@@ -3637,6 +4088,7 @@ GameObject:
   - component: {fileID: 1250451939}
   - component: {fileID: 1250451941}
   - component: {fileID: 1250451940}
+  - component: {fileID: 1250451942}
   m_Layer: 3
   m_Name: 9-Sliced (11)
   m_TagString: Untagged
@@ -3756,6 +4208,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1250451942
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1250451938}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 0
+  water: 1
+  lava: 1
 --- !u!1 &1270203018
 GameObject:
   m_ObjectHideFlags: 0
@@ -3767,6 +4234,7 @@ GameObject:
   - component: {fileID: 1270203019}
   - component: {fileID: 1270203021}
   - component: {fileID: 1270203020}
+  - component: {fileID: 1270203022}
   m_Layer: 3
   m_Name: 9-Sliced (1)
   m_TagString: Untagged
@@ -3886,6 +4354,52 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1270203022
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1270203018}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 1
+  water: 1
+  lava: 1
+--- !u!1 &1277541677
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1277541678}
+  m_Layer: 0
+  m_Name: DebugHelp
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1277541678
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1277541677}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 12
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1309988300
 GameObject:
   m_ObjectHideFlags: 0
@@ -3897,6 +4411,7 @@ GameObject:
   - component: {fileID: 1309988301}
   - component: {fileID: 1309988303}
   - component: {fileID: 1309988302}
+  - component: {fileID: 1309988304}
   m_Layer: 3
   m_Name: 9-Sliced (14)
   m_TagString: Untagged
@@ -4016,6 +4531,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1309988304
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1309988300}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 1
+  water: 1
+  lava: 1
 --- !u!1 &1357848421
 GameObject:
   m_ObjectHideFlags: 0
@@ -4027,6 +4557,7 @@ GameObject:
   - component: {fileID: 1357848422}
   - component: {fileID: 1357848424}
   - component: {fileID: 1357848423}
+  - component: {fileID: 1357848425}
   m_Layer: 3
   m_Name: 9-Sliced (21)
   m_TagString: Untagged
@@ -4146,6 +4677,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1357848425
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1357848421}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 1
+  water: 1
+  lava: 1
 --- !u!1 &1403825392
 GameObject:
   m_ObjectHideFlags: 0
@@ -4321,6 +4867,7 @@ GameObject:
   - component: {fileID: 1423479796}
   - component: {fileID: 1423479798}
   - component: {fileID: 1423479797}
+  - component: {fileID: 1423479799}
   m_Layer: 3
   m_Name: 9-Sliced (33)
   m_TagString: Untagged
@@ -4440,6 +4987,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1423479799
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1423479795}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 0
+  water: 1
+  lava: 1
 --- !u!1 &1461457176
 GameObject:
   m_ObjectHideFlags: 0
@@ -4451,6 +5013,7 @@ GameObject:
   - component: {fileID: 1461457177}
   - component: {fileID: 1461457179}
   - component: {fileID: 1461457178}
+  - component: {fileID: 1461457180}
   m_Layer: 3
   m_Name: 9-Sliced (25)
   m_TagString: Untagged
@@ -4570,6 +5133,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1461457180
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1461457176}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 0
+  water: 1
+  lava: 1
 --- !u!1 &1542628566
 GameObject:
   m_ObjectHideFlags: 0
@@ -4792,6 +5370,7 @@ GameObject:
   - component: {fileID: 1632844883}
   - component: {fileID: 1632844885}
   - component: {fileID: 1632844884}
+  - component: {fileID: 1632844886}
   m_Layer: 3
   m_Name: 9-Sliced (34)
   m_TagString: Untagged
@@ -4911,6 +5490,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1632844886
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1632844882}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 1
+  water: 1
+  lava: 1
 --- !u!1 &1640696424
 GameObject:
   m_ObjectHideFlags: 0
@@ -4922,6 +5516,7 @@ GameObject:
   - component: {fileID: 1640696425}
   - component: {fileID: 1640696427}
   - component: {fileID: 1640696426}
+  - component: {fileID: 1640696428}
   m_Layer: 3
   m_Name: 9-Sliced (8)
   m_TagString: Untagged
@@ -5041,6 +5636,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1640696428
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1640696424}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 1
+  water: 1
+  lava: 1
 --- !u!1 &1649761890
 GameObject:
   m_ObjectHideFlags: 0
@@ -5124,6 +5734,7 @@ GameObject:
   - component: {fileID: 1703626028}
   - component: {fileID: 1703626030}
   - component: {fileID: 1703626029}
+  - component: {fileID: 1703626031}
   m_Layer: 3
   m_Name: 9-Sliced (35)
   m_TagString: Untagged
@@ -5243,6 +5854,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1703626031
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1703626027}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 1
+  water: 1
+  lava: 1
 --- !u!1 &1708721995
 GameObject:
   m_ObjectHideFlags: 0
@@ -5254,6 +5880,7 @@ GameObject:
   - component: {fileID: 1708721996}
   - component: {fileID: 1708721998}
   - component: {fileID: 1708721997}
+  - component: {fileID: 1708721999}
   m_Layer: 3
   m_Name: 9-Sliced (3)
   m_TagString: Untagged
@@ -5373,6 +6000,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1708721999
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1708721995}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 1
+  water: 1
+  lava: 1
 --- !u!1 &1721289766
 GameObject:
   m_ObjectHideFlags: 0
@@ -5456,6 +6098,7 @@ GameObject:
   - component: {fileID: 1757802691}
   - component: {fileID: 1757802693}
   - component: {fileID: 1757802692}
+  - component: {fileID: 1757802694}
   m_Layer: 3
   m_Name: 9-Sliced (7)
   m_TagString: Untagged
@@ -5575,6 +6218,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1757802694
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1757802690}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 1
+  water: 1
+  lava: 1
 --- !u!1 &1777312049
 GameObject:
   m_ObjectHideFlags: 0
@@ -5586,6 +6244,7 @@ GameObject:
   - component: {fileID: 1777312050}
   - component: {fileID: 1777312052}
   - component: {fileID: 1777312051}
+  - component: {fileID: 1777312053}
   m_Layer: 3
   m_Name: 9-Sliced (13)
   m_TagString: Untagged
@@ -5705,6 +6364,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1777312053
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1777312049}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 1
+  water: 1
+  lava: 1
 --- !u!1 &1838486592
 GameObject:
   m_ObjectHideFlags: 0
@@ -5843,6 +6517,7 @@ GameObject:
   - component: {fileID: 1929922628}
   - component: {fileID: 1929922630}
   - component: {fileID: 1929922629}
+  - component: {fileID: 1929922631}
   m_Layer: 3
   m_Name: 9-Sliced (20)
   m_TagString: Untagged
@@ -5962,6 +6637,21 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1929922631
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1929922627}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 1
+  water: 1
+  lava: 1
 --- !u!1 &1965183958
 GameObject:
   m_ObjectHideFlags: 0
@@ -5973,6 +6663,7 @@ GameObject:
   - component: {fileID: 1965183959}
   - component: {fileID: 1965183961}
   - component: {fileID: 1965183960}
+  - component: {fileID: 1965183962}
   m_Layer: 3
   m_Name: 9-Sliced (28)
   m_TagString: Untagged
@@ -6092,3 +6783,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1965183962
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1965183958}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  clouds: 1
+  water: 1
+  lava: 1
