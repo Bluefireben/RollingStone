@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -10,9 +11,12 @@ public class GameManager : MonoBehaviour
     public GameObject pauseMenuUI;
     public GameObject pauseSettingsUI;
     public GameObject pauseMenuBackgroundUI;
+    public GameObject winScreenUI;
+    
 
 
-    public static bool gamePause = false;
+    public bool gamePause = false;
+    public bool gameWon = false;
 
 
     // Start is called before the first frame update
@@ -60,10 +64,13 @@ public class GameManager : MonoBehaviour
         gamePause = false;
     }
 
-    public void PauseGame()
+    public void PauseGame(bool showPauseMenu = true)
     {
-        pauseMenuBackgroundUI?.SetActive(true);
-        pauseMenuUI?.SetActive(true);
+        if (showPauseMenu)
+        {
+            pauseMenuBackgroundUI?.SetActive(true);
+            pauseMenuUI?.SetActive(true);
+        }
         Time.timeScale = 0f;
         gamePause = true;
     }
@@ -81,5 +88,19 @@ public class GameManager : MonoBehaviour
     public void ExitToMenu()
     {
         SceneManager.LoadScene("MainMenu", LoadSceneMode.Single);
+    }
+
+    public void WinScreen()
+    {
+        StartCoroutine(WaitBeforeQuit());
+    }
+
+    IEnumerator WaitBeforeQuit()
+    {
+        //PauseGame(false);
+        gameWon = true;
+        winScreenUI?.SetActive(true);
+        yield return new WaitForSeconds(1);
+        ExitToMenu();
     }
 }

@@ -90,6 +90,8 @@ namespace TarodevController {
         [Header("COLLISION")] [SerializeField] private Bounds _characterBounds;
         [SerializeField] private LayerMask _groundLayer;
         [SerializeField] private LayerMask _deathLayer;
+        [SerializeField] private GameObject winZone;
+        [SerializeField] private GameManager gameManager;
 
         [SerializeField] private int _detectorCount = 3;
         [SerializeField] private float _detectionRayLength = 0.1f;
@@ -122,6 +124,11 @@ namespace TarodevController {
                 Debug.Log("Deathlayer touched");
                 playerHealth.PlayerHealth = playerHealth.currentHealth - 1;
                 RespawnPlayer();
+            }
+
+            if (Vector3.Distance(transform.position, winZone.transform.position) < winZone.GetComponent<BoxCollider2D>().size.x)
+            {
+                gameManager.WinScreen();
             }
 
             // The rest
@@ -205,6 +212,11 @@ namespace TarodevController {
         [SerializeField] private float _apexBonus = 2;
 
         private void CalculateWalk() {
+            if (gameManager.gameWon)
+            {
+                _currentHorizontalSpeed = 0;
+                return;
+            }
             if (Input.X != 0) {
                 // Set horizontal move speed
                 _currentHorizontalSpeed += Input.X * _acceleration * Time.deltaTime;
