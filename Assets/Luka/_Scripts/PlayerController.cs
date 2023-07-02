@@ -3,6 +3,8 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
+using UnityEngine.InputSystem;
+
 namespace TarodevController {
     /// <summary>
     /// Hey!
@@ -12,6 +14,9 @@ namespace TarodevController {
     /// If you hve any questions or would like to brag about your score, come to discord: https://discord.gg/GqeHHnhHpz
     /// </summary>
     public class PlayerController : MonoBehaviour, IPlayerController {
+        private int universe = 0;
+        [SerializeField] private StateMachine stateMachine;
+
         // Public for external hooks
         public Vector3 Velocity { get; private set; }
         public FrameInput Input { get; private set; }
@@ -85,6 +90,8 @@ namespace TarodevController {
         [Header("COLLISION")] [SerializeField] private Bounds _characterBounds;
         [SerializeField] private LayerMask _groundLayer;
         [SerializeField] private LayerMask _deathLayer;
+        [SerializeField] private GameObject winZone;
+        [SerializeField] private GameManager gameManager;
 
         [SerializeField] private int _detectorCount = 3;
         [SerializeField] private float _detectionRayLength = 0.1f;
@@ -117,6 +124,11 @@ namespace TarodevController {
                 Debug.Log("Deathlayer touched");
                 playerHealth.PlayerHealth = playerHealth.currentHealth - 1;
                 RespawnPlayer();
+            }
+
+            if (Vector3.Distance(transform.position, winZone.transform.position) < winZone.GetComponent<BoxCollider2D>().size.x)
+            {
+                gameManager.WinScreen();
             }
 
             // The rest
@@ -200,6 +212,11 @@ namespace TarodevController {
         [SerializeField] private float _apexBonus = 2;
 
         private void CalculateWalk() {
+            if (gameManager.gameWon)
+            {
+                _currentHorizontalSpeed = 0;
+                return;
+            }
             if (Input.X != 0) {
                 // Set horizontal move speed
                 _currentHorizontalSpeed += Input.X * _acceleration * Time.deltaTime;
@@ -345,5 +362,22 @@ namespace TarodevController {
         }
 
         #endregion
+
+        //---Universe Switch Handling---
+        void OnUniverseSwitch(InputValue value) {
+            SwitchUniverse((int)value.Get<float>());
+            stateMachine.SetUniverse(universe);
+        }
+
+        private void SwitchUniverse(int switchFactor) {
+            universe += switchFactor;
+
+            if(universe >= 3) {
+                universe = 0;
+            } 
+            if(universe <= -1) {
+                universe = 2;
+            }
+        }
     }
 }
