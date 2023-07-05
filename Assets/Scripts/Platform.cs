@@ -33,7 +33,7 @@ public class Platform : MonoBehaviour
 
     void Start()
     {
-        _stateMachine = GameObject.Find("StateMachine").GetComponent<StateMachine>();
+        /*_stateMachine = GameObject.Find("StateMachine").GetComponent<StateMachine>();
         if (!_initialized)
         {
             _stateMachine.universe0 = new GameObject[_cloudsLength];
@@ -63,7 +63,7 @@ public class Platform : MonoBehaviour
                 if (!lava)
                     gameObject.SetActive(false);
                 break;
-        }
+        }*/
     }
 
 }
