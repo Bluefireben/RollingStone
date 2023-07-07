@@ -1,17 +1,14 @@
 using System;
 using System.Linq;
+using UniRx;
 using UnityEngine;
+using UnityEngine.Serialization;
 
 public class StateMachine : MonoBehaviour
 {
     public GameObject[] gameObjects;
-    private Universe _curUniverse = Universe.Clouds;
-
-    /// <summary>
-    /// Switches to the universe specified by enum [universe]
-    /// </summary>
-    /// <param name="universe"></param>
-    /// <exception cref="ArgumentException"></exception>
+    public ReactiveProperty<Universe> curUniverse = new (Universe.Clouds);
+    
     public void SetUniverse(int universe)
     {
         var universeConverted = (Universe) universe;
@@ -21,7 +18,7 @@ public class StateMachine : MonoBehaviour
             obj.SetActive(obj.CompareTag(universeConverted.ConvertToTag()));
         }
 
-        _curUniverse = universeConverted;
+        curUniverse.Value = universeConverted;
         SetSoundtrack(universe);
     }
 
@@ -32,6 +29,6 @@ public class StateMachine : MonoBehaviour
 
     public Universe GetUniverse()
     {
-        return 0;
+        return curUniverse.Value;
     }
 }

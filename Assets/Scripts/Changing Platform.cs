@@ -1,9 +1,9 @@
 using System;
+using System.Collections.Generic;
 using UnityEngine;
 
-public class ChangingPlatform : MonoBehaviour
+public class ChangingPlatform : Platform
 {
-    private Universe _curUniverse = Universe.Clouds;
     private float _counter;
     private float _swapIntervalInSeconds = 3;
 
@@ -21,9 +21,10 @@ public class ChangingPlatform : MonoBehaviour
         if (_counter < _swapIntervalInSeconds) return;
         
         _counter = 0;
-        _curUniverse = _curUniverse.Next();
-        GameObject o;
-        (o = gameObject).tag = _curUniverse.ConvertToTag();
-        UniverseManager.UpdateState(o, _curUniverse); //TODO
+        myUniverses = new List<Universe>
+        {
+            myUniverses[0].Next()
+        };
+        UniverseManager.UpdateState(gameObject, myUniverses[0]);
     }
 }
