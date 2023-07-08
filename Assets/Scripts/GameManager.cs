@@ -18,25 +18,6 @@ public class GameManager : MonoBehaviour
     public bool gamePause = false;
     public bool gameWon = false;
 
-
-    // Start is called before the first frame update
-    void Start()
-    {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        if (Input.GetKeyDown(KeyCode.Escape))
-        {
-            if (gamePause)
-                ResumeGame();
-            else
-                PauseGame();
-        }
-    }
-
     public void ToggleSettings()
     {
         if (settingsUI != null && mainMenuUI != null)
