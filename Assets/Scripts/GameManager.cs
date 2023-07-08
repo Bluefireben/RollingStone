@@ -18,6 +18,14 @@ public class GameManager : MonoBehaviour
     public bool gamePause = false;
     public bool gameWon = false;
 
+    // for testing with active uis: deactivate uis upon game start
+    void Start() {
+        GameObject[] UIs = {settingsUI, mainMenuUI, pauseMenuUI, pauseSettingsUI, pauseMenuBackgroundUI, winScreenUI};
+        for(int i = 0; i < UIs.Length; i++) {
+            if(UIs[i] != null) UIs[i].SetActive(false);
+        }
+    }
+
     public void ToggleSettings()
     {
         if (settingsUI != null && mainMenuUI != null)

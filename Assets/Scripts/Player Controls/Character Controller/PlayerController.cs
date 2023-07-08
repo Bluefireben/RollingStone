@@ -9,7 +9,6 @@ namespace TarodevController {
     /// Link: https://github.com/Matthew-J-Spencer/Ultimate-2D-Controller.git
 
     public class PlayerController : MonoBehaviour, IPlayerController {
-        [SerializeField] private StateMachine stateMachine;
         [SerializeField] private GameManager gameManager;
         [SerializeField] private InputManager inputManager;
 
