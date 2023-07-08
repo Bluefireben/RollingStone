@@ -1,5 +1,5 @@
 {
-    "name": "PlayerControls",
+    "name": "InputActionManager",
     "maps": [
         {
             "name": "GameActions",
@@ -15,27 +15,27 @@
                     "initialStateCheck": true
                 },
                 {
-                    "name": "JumpPressed",
-                    "type": "Button",
+                    "name": "Jump",
+                    "type": "Value",
                     "id": "221cfd30-896d-40b4-a008-e3db0a47a4e3",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true
+                },
+                {
+                    "name": "SwitchUniverse",
+                    "type": "Button",
+                    "id": "2741179f-79cc-4751-9aad-febf85d72c43",
                     "expectedControlType": "Button",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false
                 },
                 {
-                    "name": "JumpReleased",
+                    "name": "PauseGame",
                     "type": "Button",
-                    "id": "0d2e954b-62d6-4ef9-bf28-7016743e1152",
-                    "expectedControlType": "Button",
-                    "processors": "",
-                    "interactions": "Press(behavior=1)",
-                    "initialStateCheck": false
-                },
-                {
-                    "name": "UniverseSwitch",
-                    "type": "Button",
-                    "id": "2741179f-79cc-4751-9aad-febf85d72c43",
+                    "id": "b28c2bd7-ca12-4331-b440-368c304c1fa7",
                     "expectedControlType": "Button",
                     "processors": "",
                     "interactions": "",
@@ -116,7 +116,7 @@
                     "interactions": "",
                     "processors": "",
                     "groups": "Keyboard Control Scheme",
-                    "action": "JumpPressed",
+                    "action": "Jump",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
@@ -127,7 +127,7 @@
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "UniverseSwitch",
+                    "action": "SwitchUniverse",
                     "isComposite": true,
                     "isPartOfComposite": false
                 },
@@ -138,7 +138,7 @@
                     "interactions": "",
                     "processors": "",
                     "groups": "Keyboard Control Scheme",
-                    "action": "UniverseSwitch",
+                    "action": "SwitchUniverse",
                     "isComposite": false,
                     "isPartOfComposite": true
                 },
@@ -149,7 +149,7 @@
                     "interactions": "",
                     "processors": "",
                     "groups": "Keyboard Control Scheme",
-                    "action": "UniverseSwitch",
+                    "action": "SwitchUniverse",
                     "isComposite": false,
                     "isPartOfComposite": true
                 },
@@ -160,7 +160,7 @@
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "UniverseSwitch",
+                    "action": "SwitchUniverse",
                     "isComposite": true,
                     "isPartOfComposite": false
                 },
@@ -171,7 +171,7 @@
                     "interactions": "",
                     "processors": "",
                     "groups": "Keyboard Control Scheme",
-                    "action": "UniverseSwitch",
+                    "action": "SwitchUniverse",
                     "isComposite": false,
                     "isPartOfComposite": true
                 },
@@ -182,18 +182,18 @@
                     "interactions": "",
                     "processors": "",
                     "groups": "Keyboard Control Scheme",
-                    "action": "UniverseSwitch",
+                    "action": "SwitchUniverse",
                     "isComposite": false,
                     "isPartOfComposite": true
                 },
                 {
                     "name": "",
-                    "id": "fe380880-5cc7-4c6f-a02c-e61d57ef90f2",
-                    "path": "<Keyboard>/space",
+                    "id": "8c949f14-e3bf-40b2-afbe-0a05c0b2c944",
+                    "path": "<Keyboard>/escape",
                     "interactions": "",
                     "processors": "",
                     "groups": "Keyboard Control Scheme",
-                    "action": "JumpReleased",
+                    "action": "PauseGame",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
@@ -204,7 +204,7 @@
             "id": "56abde00-7629-4709-b87b-3b6b9c16ca9a",
             "actions": [
                 {
-                    "name": "New action",
+                    "name": "ResumeGame",
                     "type": "Button",
                     "id": "dc829b3d-ab4d-435a-86ef-c7afa65f248c",
                     "expectedControlType": "Button",
@@ -217,15 +217,21 @@
                 {
                     "name": "",
                     "id": "9803ac86-8fe4-44f5-8ca7-e3688eafacee",
-                    "path": "",
+                    "path": "<Keyboard>/escape",
                     "interactions": "",
                     "processors": "",
                     "groups": "Keyboard Control Scheme",
-                    "action": "New action",
+                    "action": "ResumeGame",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
             ]
+        },
+        {
+            "name": "GameWonActions",
+            "id": "e0f58015-9224-4b7c-bc24-14fa8d88500f",
+            "actions": [],
+            "bindings": []
         }
     ],
     "controlSchemes": [
