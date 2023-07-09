@@ -9,7 +9,7 @@ namespace TarodevController {
     /// Link: https://github.com/Matthew-J-Spencer/Ultimate-2D-Controller.git
 
     public class PlayerController : MonoBehaviour, IPlayerController {
-        [SerializeField] private GameManager gameManager;
+        private GameManager gameManager;
         [SerializeField] private InputManager inputManager;
 
         // Public for external hooks
@@ -28,13 +28,15 @@ namespace TarodevController {
         private bool _active;
         void Awake()
         {
+            gameManager = GameObject.Find("GameManager").GetComponent<GameManager>();
+
             Invoke(nameof(Activate), 0.5f);
             playerHealth = GameObject.Find("HealthManager").GetComponent<HealthManager>();
         }
         void Activate() =>  _active = true;
         
         private void Update() {
-            if(gameManager.gamePause || gameManager.gameWon) {
+            if(gameManager.gamePause || gameManager.gameEnded) {
                 return;
             }
             

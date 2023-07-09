@@ -11,7 +11,12 @@ public class HealthManager : MonoBehaviour
     [SerializeField] Sprite emptyHeart;
     [SerializeField] public int currentHealth;
     private int maxHealth;
+    private GameManager gameManager;
 
+    private void Awake()
+    {
+        gameManager = GameObject.Find("GameManager").GetComponent<GameManager>();
+    }
 
     private void Start()
     {
@@ -28,6 +33,7 @@ public class HealthManager : MonoBehaviour
             SetHealth(currentHealth); 
             if (currentHealth == 0)
             {
+                gameManager.LoseScreen();
                 Debug.Log("u are dead :))))))");
                 //TODO: Add correct scene
             }

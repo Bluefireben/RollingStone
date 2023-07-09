@@ -13,12 +13,13 @@ public class GameManager : MonoBehaviour
     public GameObject pauseSettingsUI;
     public GameObject pauseMenuBackgroundUI;
     public GameObject winScreenUI;
+    public GameObject loseScreenUI;
 
     // component necessary for switching action map
     [SerializeField] private PlayerInput playerInput;
 
     public bool gamePause = false;
-    public bool gameWon = false;
+    public bool gameEnded = false;
 
     // for testing with active uis: deactivate uis upon game start
     void Start() {
@@ -85,14 +86,20 @@ public class GameManager : MonoBehaviour
 
     public void WinScreen()
     {
+        gameEnded = true;
+        winScreenUI?.SetActive(true);
+        StartCoroutine(WaitBeforeQuit());
+    }
+
+    public void LoseScreen()
+    {
+        gameEnded = true;
+        loseScreenUI?.SetActive(true);
         StartCoroutine(WaitBeforeQuit());
     }
 
     IEnumerator WaitBeforeQuit()
     {
-        //PauseGame(false);
-        gameWon = true;
-        winScreenUI?.SetActive(true);
         yield return new WaitForSeconds(1);
         ExitToMenu();
     }
