@@ -20,7 +20,7 @@ public class GameManager : MonoBehaviour
 
     // for testing with active uis: deactivate uis upon game start
     void Start() {
-        GameObject[] UIs = {settingsUI, mainMenuUI, pauseMenuUI, pauseSettingsUI, pauseMenuBackgroundUI, winScreenUI};
+        GameObject[] UIs = {settingsUI, pauseMenuUI, pauseSettingsUI, pauseMenuBackgroundUI, winScreenUI};
         for(int i = 0; i < UIs.Length; i++) {
             if(UIs[i] != null) UIs[i].SetActive(false);
         }
@@ -66,7 +66,7 @@ public class GameManager : MonoBehaviour
 
     public void StartGame()
     {
-        SceneManager.LoadScene("Lara", LoadSceneMode.Single);
+        SceneManager.LoadScene("Sascha", LoadSceneMode.Single);
     }
 
     public void QuitGame()
