@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
@@ -12,8 +13,9 @@ public class GameManager : MonoBehaviour
     public GameObject pauseSettingsUI;
     public GameObject pauseMenuBackgroundUI;
     public GameObject winScreenUI;
-    
 
+    // component necessary for switching action map
+    [SerializeField] private PlayerInput playerInput;
 
     public bool gamePause = false;
     public bool gameWon = false;
@@ -46,6 +48,7 @@ public class GameManager : MonoBehaviour
 
     public void ResumeGame()
     {
+        playerInput?.SwitchCurrentActionMap("GameActions");
         pauseMenuBackgroundUI?.SetActive(false);
         pauseSettingsUI?.SetActive(false);
         pauseMenuUI?.SetActive(false);
@@ -60,6 +63,7 @@ public class GameManager : MonoBehaviour
             pauseMenuBackgroundUI?.SetActive(true);
             pauseMenuUI?.SetActive(true);
         }
+        playerInput?.SwitchCurrentActionMap("MenuActions");
         Time.timeScale = 0f;
         gamePause = true;
     }

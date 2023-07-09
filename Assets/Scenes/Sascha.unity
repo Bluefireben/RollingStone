@@ -1732,6 +1732,7 @@ MonoBehaviour:
   pauseSettingsUI: {fileID: 1981367633}
   pauseMenuBackgroundUI: {fileID: 1283510824}
   winScreenUI: {fileID: 61753789}
+  playerInput: {fileID: 946529012}
   gamePause: 0
   gameWon: 0
 --- !u!4 &547233372

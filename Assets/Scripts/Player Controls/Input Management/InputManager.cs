@@ -31,12 +31,10 @@ public class InputManager : MonoBehaviour {
     }
 
     void OnPauseGame() {
-        playerInput.SwitchCurrentActionMap("MenuActions");
         gameManager.PauseGame();
     }
 
     void OnResumeGame() {
-        playerInput.SwitchCurrentActionMap("GameActions");
         gameManager.ResumeGame();
     }
 
