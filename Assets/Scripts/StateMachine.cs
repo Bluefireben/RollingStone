@@ -6,19 +6,11 @@ using UnityEngine.Serialization;
 
 public class StateMachine : MonoBehaviour
 {
-    public GameObject[] gameObjects;
     public ReactiveProperty<Universe> curUniverse = new (Universe.Clouds);
     
     public void SetUniverse(int universe)
     {
-        var universeConverted = (Universe) universe;
-        foreach (var obj in gameObjects)
-        {
-            //playTransitionAnimation?
-            obj.SetActive(obj.CompareTag(universeConverted.ConvertToTag()));
-        }
-
-        curUniverse.Value = universeConverted;
+        curUniverse.Value = (Universe) universe;
         SetSoundtrack(universe);
     }
 

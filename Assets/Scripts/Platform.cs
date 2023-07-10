@@ -11,7 +11,10 @@ public class Platform : MonoBehaviour
 
     private void Start()
     {
-        GameObject.Find("StateMachine").GetComponent<StateMachine>().curUniverse.Subscribe(Observer.Create<Universe>(
+        var stateMachine = GameObject.Find("StateMachine").GetComponent<StateMachine>();
+        gameObject.SetActive(myUniverses.Contains(stateMachine.curUniverse.Value));
+        
+        stateMachine.curUniverse.Subscribe(Observer.Create<Universe>(
             universe =>
             {
                 gameObject.SetActive(myUniverses.Contains(universe));
