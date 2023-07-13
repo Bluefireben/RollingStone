@@ -2,20 +2,15 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
-
 using UnityEngine.InputSystem;
 
 namespace TarodevController {
-    /// <summary>
-    /// Hey!
-    /// Tarodev here. I built this controller as there was a severe lack of quality & free 2D controllers out there.
-    /// Right now it only contains movement and jumping, but it should be pretty easy to expand... I may even do it myself
-    /// if there's enough interest. You can play and compete for best times here: https://tarodev.itch.io/
-    /// If you hve any questions or would like to brag about your score, come to discord: https://discord.gg/GqeHHnhHpz
-    /// </summary>
+    /// PlayerController script adapted from Tarodev's free 2D player controller
+    /// Link: https://github.com/Matthew-J-Spencer/Ultimate-2D-Controller.git
+
     public class PlayerController : MonoBehaviour, IPlayerController {
-        private int universe = 0;
-        [SerializeField] private StateMachine stateMachine;
+        private GameManager gameManager;
+        [SerializeField] private InputManager inputManager;
 
         // Public for external hooks
         public Vector3 Velocity { get; private set; }
@@ -24,30 +19,27 @@ namespace TarodevController {
         public bool LandingThisFrame { get; private set; }
         public Vector3 RawMovement { get; private set; }
         public bool Grounded => _colDown;
-
         private Vector3 _lastPosition;
         private float _currentHorizontalSpeed, _currentVerticalSpeed;
-        
         private Vector3 _lastPlatformPosition;
         
         private HealthManager playerHealth;
 
-
-
-        // This is horrible, but for some reason colliders are not fully established when update starts...
         private bool _active;
         void Awake()
         {
+            gameManager = GameObject.Find("GameManager").GetComponent<GameManager>();
+
             Invoke(nameof(Activate), 0.5f);
-       
             playerHealth = GameObject.Find("HealthManager").GetComponent<HealthManager>();
-
         }
-
-
         void Activate() =>  _active = true;
         
         private void Update() {
+            if(gameManager.gamePause || gameManager.gameWon) {
+                return;
+            }
+            
             if (LandingThisFrame) {
                 // Store the position of the last platform the player stood on
                 _lastPlatformPosition = transform.position;
@@ -74,10 +66,12 @@ namespace TarodevController {
 
         private void GatherInput() {
             Input = new FrameInput {
-                JumpDown = UnityEngine.Input.GetButtonDown("Jump"),
-                JumpUp = UnityEngine.Input.GetButtonUp("Jump"),
-                X = UnityEngine.Input.GetAxisRaw("Horizontal")
+                JumpDown = (inputManager.jumpChanged? inputManager.jumpPressed : false),
+                JumpUp = (inputManager.jumpChanged? !inputManager.jumpPressed : false),
+                X = inputManager.x,
             };
+            inputManager.jumpChanged = false;
+
             if (Input.JumpDown) {
                 _lastJumpPressed = Time.time;
             }
@@ -85,13 +79,14 @@ namespace TarodevController {
 
         #endregion
 
+
         #region Collisions
 
-        [Header("COLLISION")] [SerializeField] private Bounds _characterBounds;
+        [Header("COLLISION")]
+        [SerializeField] private Bounds _characterBounds;
         [SerializeField] private LayerMask _groundLayer;
         [SerializeField] private LayerMask _deathLayer;
         [SerializeField] private GameObject winZone;
-        [SerializeField] private GameManager gameManager;
 
         [SerializeField] private int _detectorCount = 3;
         [SerializeField] private float _detectionRayLength = 0.1f;
@@ -126,8 +121,7 @@ namespace TarodevController {
                 RespawnPlayer();
             }
 
-            if (Vector3.Distance(transform.position, winZone.transform.position) < winZone.GetComponent<BoxCollider2D>().size.x)
-            {
+            if (Vector3.Distance(transform.position, winZone.transform.position) < winZone.GetComponent<BoxCollider2D>().size.x) {
                 gameManager.WinScreen();
             }
 
@@ -204,19 +198,15 @@ namespace TarodevController {
         #endregion
 
 
-        #region Walk
+        #region Roll
 
-        [Header("WALKING")] [SerializeField] private float _acceleration = 90;
+        [Header("ROLLING")]
+        [SerializeField] private float _acceleration = 90;
         [SerializeField] private float _moveClamp = 13;
         [SerializeField] private float _deAcceleration = 60f;
         [SerializeField] private float _apexBonus = 2;
 
         private void CalculateWalk() {
-            if (gameManager.gameWon)
-            {
-                _currentHorizontalSpeed = 0;
-                return;
-            }
             if (Input.X != 0) {
                 // Set horizontal move speed
                 _currentHorizontalSpeed += Input.X * _acceleration * Time.deltaTime;
@@ -227,8 +217,7 @@ namespace TarodevController {
                 // Apply bonus at the apex of a jump
                 var apexBonus = Mathf.Sign(Input.X) * _apexBonus * _apexPoint;
                 _currentHorizontalSpeed += apexBonus * Time.deltaTime;
-            }
-            else {
+            } else {
                 // No input. Let's slow the character down
                 _currentHorizontalSpeed = Mathf.MoveTowards(_currentHorizontalSpeed, 0, _deAcceleration * Time.deltaTime);
             }
@@ -241,9 +230,11 @@ namespace TarodevController {
 
         #endregion
 
+
         #region Gravity
 
-        [Header("GRAVITY")] [SerializeField] private float _fallClamp = -40f;
+        [Header("GRAVITY")]
+        [SerializeField] private float _fallClamp = -40f;
         [SerializeField] private float _minFallSpeed = 80f;
         [SerializeField] private float _maxFallSpeed = 120f;
         private float _fallSpeed;
@@ -252,8 +243,7 @@ namespace TarodevController {
             if (_colDown) {
                 // Move out of the ground
                 if (_currentVerticalSpeed < 0) _currentVerticalSpeed = 0;
-            }
-            else {
+            } else {
                 // Add downward force while ascending if we ended the jump early
                 var fallSpeed = _endedJumpEarly && _currentVerticalSpeed > 0 ? _fallSpeed * _jumpEndEarlyGravityModifier : _fallSpeed;
 
@@ -267,9 +257,11 @@ namespace TarodevController {
 
         #endregion
 
+
         #region Jump
 
-        [Header("JUMPING")] [SerializeField] private float _jumpHeight = 30;
+        [Header("JUMPING")]
+        [SerializeField] private float _jumpHeight = 30;
         [SerializeField] private float _jumpApexThreshold = 10f;
         [SerializeField] private float _coyoteTimeThreshold = 0.1f;
         [SerializeField] private float _jumpBuffer = 0.1f;
@@ -286,8 +278,7 @@ namespace TarodevController {
                 // Gets stronger the closer to the top of the jump
                 _apexPoint = Mathf.InverseLerp(_jumpApexThreshold, 0, Mathf.Abs(Velocity.y));
                 _fallSpeed = Mathf.Lerp(_minFallSpeed, _maxFallSpeed, _apexPoint);
-            }
-            else {
+            } else {
                 _apexPoint = 0;
             }
         }
@@ -300,27 +291,23 @@ namespace TarodevController {
                 _coyoteUsable = false;
                 _timeLeftGrounded = float.MinValue;
                 JumpingThisFrame = true;
-            }
-            else {
+            } else {
                 JumpingThisFrame = false;
             }
 
             // End the jump early if button released
-            if (!_colDown && Input.JumpUp && !_endedJumpEarly && Velocity.y > 0) {
-                // _currentVerticalSpeed = 0;
-                _endedJumpEarly = true;
-            }
+            if (!_colDown && Input.JumpUp && !_endedJumpEarly && Velocity.y > 0) _endedJumpEarly = true;
 
-            if (_colUp) {
-                if (_currentVerticalSpeed > 0) _currentVerticalSpeed = 0;
-            }
+            if (_colUp && _currentVerticalSpeed > 0) _currentVerticalSpeed = 0;
         }
 
         #endregion
 
+
         #region Move
 
-        [Header("MOVE")] [SerializeField, Tooltip("Raising this value increases collision accuracy at the cost of performance.")]
+        [Header("MOVE")]
+        [SerializeField, Tooltip("Raising this value increases collision accuracy at the cost of performance.")]
         private int _freeColliderIterations = 10;
 
         // We cast our bounds before moving to avoid future collisions
@@ -363,21 +350,5 @@ namespace TarodevController {
 
         #endregion
 
-        //---Universe Switch Handling---
-        void OnUniverseSwitch(InputValue value) {
-            SwitchUniverse((int)value.Get<float>());
-            stateMachine.SetUniverse(universe);
-        }
-
-        private void SwitchUniverse(int switchFactor) {
-            universe += switchFactor;
-
-            if(universe >= 3) {
-                universe = 0;
-            } 
-            if(universe <= -1) {
-                universe = 2;
-            }
-        }
     }
 }
