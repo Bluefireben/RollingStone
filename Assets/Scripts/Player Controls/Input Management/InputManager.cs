@@ -32,6 +32,7 @@ public class InputManager : MonoBehaviour {
 
     void OnPauseGame() {
         gameManager.PauseGame();
+        
     }
 
     void OnResumeGame() {
