@@ -2,10 +2,10 @@
 
 public static class UniverseManager
 {
-    private static StateMachine _stateMachine = GameObject.Find("StateMachine").GetComponent<StateMachine>();
+    private static readonly StateMachine StateMachine = GameObject.Find("StateMachine").GetComponent<StateMachine>();
 
     public static void UpdateState(GameObject gameObject, Universe universeOfObject)
     {
-        gameObject.SetActive(_stateMachine.GetUniverse() == universeOfObject);
+        gameObject.SetActive(StateMachine.GetUniverse() == universeOfObject);
     }
 }
