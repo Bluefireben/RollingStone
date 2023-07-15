@@ -20,7 +20,7 @@ namespace TarodevController {
         public Vector3 RawMovement { get; private set; }
         public bool Grounded => _colDown;
         private Vector3 _lastPosition;
-        private float _currentHorizontalSpeed, _currentVerticalSpeed;
+        public float _currentHorizontalSpeed, _currentVerticalSpeed;
         private Vector3 _lastPlatformPosition;
         
         private HealthManager playerHealth;
