@@ -71,7 +71,7 @@ public class GameManager : MonoBehaviour
 
     public void StartGame()
     {
-        SceneManager.LoadScene("Sascha", LoadSceneMode.Single);
+        SceneManager.LoadScene("Lara", LoadSceneMode.Single);
     }
 
     public void QuitGame()
