@@ -269,8 +269,10 @@ MonoBehaviour:
   pauseSettingsUI: {fileID: 0}
   pauseMenuBackgroundUI: {fileID: 0}
   winScreenUI: {fileID: 0}
+  loseScreenUI: {fileID: 0}
+  playerInput: {fileID: 0}
   gamePause: 0
-  gameWon: 0
+  gameEnded: 0
 --- !u!4 &97661463
 Transform:
   m_ObjectHideFlags: 0
@@ -4131,7 +4133,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: The sound of elements
+  m_text: The Sound of Elements
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 6903df303bc1772469e5a8848e785744, type: 2}
   m_sharedMaterial: {fileID: 2992764225290480333, guid: 6903df303bc1772469e5a8848e785744, type: 2}
@@ -5789,7 +5791,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: The sound of elements
+  m_text: The Sound of Elements
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 6903df303bc1772469e5a8848e785744, type: 2}
   m_sharedMaterial: {fileID: 2992764225290480333, guid: 6903df303bc1772469e5a8848e785744, type: 2}

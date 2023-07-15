@@ -6269,6 +6269,35 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bbfb23717f7dee14688bccda60b77b9d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inputManager: {fileID: 0}
+  _currentHorizontalSpeed: 0
+  _currentVerticalSpeed: 0
+  _characterBounds:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0, y: 0, z: 0}
+  _groundLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  _deathLayer:
+    serializedVersion: 2
+    m_Bits: 0
+  winZone: {fileID: 0}
+  _detectorCount: 3
+  _detectionRayLength: 0.1
+  _rayBuffer: 0.1
+  _acceleration: 90
+  _moveClamp: 13
+  _deAcceleration: 60
+  _apexBonus: 2
+  _fallClamp: -40
+  _minFallSpeed: 80
+  _maxFallSpeed: 120
+  _jumpHeight: 30
+  _jumpApexThreshold: 10
+  _coyoteTimeThreshold: 0.1
+  _jumpBuffer: 0.1
+  _jumpEndEarlyGravityModifier: 3
+  _freeColliderIterations: 10
 --- !u!114 &412650259
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6780,8 +6809,10 @@ MonoBehaviour:
   pauseSettingsUI: {fileID: 1307603852}
   pauseMenuBackgroundUI: {fileID: 814195112}
   winScreenUI: {fileID: 1663575594}
+  loseScreenUI: {fileID: 489504115}
+  playerInput: {fileID: 1478588029}
   gamePause: 0
-  gameWon: 0
+  gameEnded: 0
 --- !u!4 &467342652
 Transform:
   m_ObjectHideFlags: 0
@@ -20999,6 +21030,35 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bbfb23717f7dee14688bccda60b77b9d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  inputManager: {fileID: 1478588028}
+  _currentHorizontalSpeed: 0
+  _currentVerticalSpeed: 0
+  _characterBounds:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 0.5, y: 0.5, z: 0.5}
+  _groundLayer:
+    serializedVersion: 2
+    m_Bits: 8
+  _deathLayer:
+    serializedVersion: 2
+    m_Bits: 64
+  winZone: {fileID: 1305180536}
+  _detectorCount: 3
+  _detectionRayLength: 0.1
+  _rayBuffer: 0.1
+  _acceleration: 90
+  _moveClamp: 13
+  _deAcceleration: 60
+  _apexBonus: 2
+  _fallClamp: -40
+  _minFallSpeed: 80
+  _maxFallSpeed: 120
+  _jumpHeight: 30
+  _jumpApexThreshold: 10
+  _coyoteTimeThreshold: 0.1
+  _jumpBuffer: 0.1
+  _jumpEndEarlyGravityModifier: 3
+  _freeColliderIterations: 10
 --- !u!114 &1478588028
 MonoBehaviour:
   m_ObjectHideFlags: 0
