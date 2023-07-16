@@ -206,9 +206,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!61 &21967688
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -365,9 +363,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!61 &42298066
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -684,9 +680,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!1 &64039048
 GameObject:
   m_ObjectHideFlags: 0
@@ -965,9 +959,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!1 &106312946
 GameObject:
   m_ObjectHideFlags: 0
@@ -1101,9 +1093,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!61 &125285572
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -1420,9 +1410,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!1 &160185886
 GameObject:
   m_ObjectHideFlags: 0
@@ -1469,9 +1457,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 0
+  myUniverses: 
 --- !u!61 &160185889
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -1615,9 +1601,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 0
-  lava: 0
+  myUniverses: 
 --- !u!61 &170608707
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -1896,9 +1880,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 0
-  water: 0
-  lava: 1
+  myUniverses: 
 --- !u!61 &219654096
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -2118,9 +2100,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 0
+  myUniverses: 
 --- !u!61 &240856429
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -2437,9 +2417,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!1 &302277046
 GameObject:
   m_ObjectHideFlags: 0
@@ -2632,9 +2610,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 0
-  lava: 0
+  myUniverses: 
 --- !u!1 &364656312
 GameObject:
   m_ObjectHideFlags: 0
@@ -2913,9 +2889,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!1 &390927444
 GameObject:
   m_ObjectHideFlags: 0
@@ -3159,7 +3133,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bbfb23717f7dee14688bccda60b77b9d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  stateMachine: {fileID: 959807223}
+  inputManager: {fileID: 0}
+  _currentHorizontalSpeed: 0
+  _currentVerticalSpeed: 0
   _characterBounds:
     m_Center: {x: 0, y: 0.05, z: 0}
     m_Extent: {x: 0.5, y: 0.5, z: 0}
@@ -3170,7 +3146,6 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 64
   winZone: {fileID: 1305180536}
-  gameManager: {fileID: 467342651}
   _detectorCount: 3
   _detectionRayLength: 0.1
   _rayBuffer: 0.1
@@ -3537,9 +3512,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!1 &467342650
 GameObject:
   m_ObjectHideFlags: 0
@@ -3575,8 +3548,10 @@ MonoBehaviour:
   pauseSettingsUI: {fileID: 1307603852}
   pauseMenuBackgroundUI: {fileID: 814195112}
   winScreenUI: {fileID: 1663575594}
+  loseScreenUI: {fileID: 0}
+  playerInput: {fileID: 0}
   gamePause: 0
-  gameWon: 0
+  gameEnded: 0
 --- !u!4 &467342652
 Transform:
   m_ObjectHideFlags: 0
@@ -3735,9 +3710,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!1 &473831126
 GameObject:
   m_ObjectHideFlags: 0
@@ -3784,9 +3757,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 0
-  lava: 0
+  myUniverses: 
 --- !u!61 &473831129
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -4066,9 +4037,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!1 &554037817
 GameObject:
   m_ObjectHideFlags: 0
@@ -4212,9 +4181,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 0
-  water: 0
-  lava: 1
+  myUniverses: 
 --- !u!1 &567329166
 GameObject:
   m_ObjectHideFlags: 0
@@ -4358,9 +4325,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!1 &576565282
 GameObject:
   m_ObjectHideFlags: 0
@@ -4504,9 +4469,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!1 &590657323
 GameObject:
   m_ObjectHideFlags: 0
@@ -5033,9 +4996,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 0
-  water: 0
-  lava: 1
+  myUniverses: 
 --- !u!61 &732411042
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -5276,9 +5237,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!1 &743410473
 GameObject:
   m_ObjectHideFlags: 0
@@ -5479,9 +5438,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!61 &800588921
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -5625,9 +5582,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 0
-  water: 0
-  lava: 1
+  myUniverses: 
 --- !u!61 &811751534
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -5908,9 +5863,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 0
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!1 &826781754
 GameObject:
   m_ObjectHideFlags: 0
@@ -5996,9 +5949,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 0
+  myUniverses: 
 --- !u!61 &829676333
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -6328,9 +6279,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!61 &897195967
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -6474,9 +6423,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 0
+  myUniverses: 
 --- !u!61 &906031157
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -6884,9 +6831,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 0
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!1 &912131359
 GameObject:
   m_ObjectHideFlags: 3
@@ -7034,9 +6979,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!61 &920009112
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -7180,9 +7123,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 0
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!61 &929731570
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -7461,9 +7402,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!61 &943513216
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -7704,9 +7643,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!1 &959807222
 GameObject:
   m_ObjectHideFlags: 0
@@ -7736,10 +7673,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c6943666c4787b24b9b1365fea5cf1c8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  universe0: []
-  universe1: []
-  universe2: []
-  startUniverse: 0
+  curUniverse:
+    value: 0
 --- !u!4 &959807224
 Transform:
   m_ObjectHideFlags: 0
@@ -7898,9 +7833,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 0
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!1 &998604093
 GameObject:
   m_ObjectHideFlags: 0
@@ -8500,9 +8433,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!1 &1104346367
 GameObject:
   m_ObjectHideFlags: 0
@@ -8646,9 +8577,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!1 &1108996820
 GameObject:
   m_ObjectHideFlags: 0
@@ -8771,9 +8700,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 0
+  myUniverses: 
 --- !u!61 &1138601992
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -8917,9 +8844,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 0
-  water: 0
-  lava: 1
+  myUniverses: 
 --- !u!61 &1146328026
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -9280,9 +9205,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 0
-  water: 0
-  lava: 1
+  myUniverses: 
 --- !u!61 &1210877591
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -9426,9 +9349,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 0
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!61 &1220894807
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -9669,9 +9590,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 0
-  lava: 0
+  myUniverses: 
 --- !u!1 &1246321740
 GameObject:
   m_ObjectHideFlags: 0
@@ -9853,9 +9772,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!61 &1248303922
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -10096,9 +10013,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 0
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!1 &1256575585
 GameObject:
   m_ObjectHideFlags: 0
@@ -10145,9 +10060,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 0
-  water: 0
-  lava: 1
+  myUniverses: 
 --- !u!61 &1256575588
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -10291,9 +10204,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 0
-  water: 0
-  lava: 1
+  myUniverses: 
 --- !u!61 &1261092157
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -10534,9 +10445,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!1 &1277541677
 GameObject:
   m_ObjectHideFlags: 0
@@ -10631,9 +10540,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 0
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!61 &1306381276
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -10912,9 +10819,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!1 &1334159263
 GameObject:
   m_ObjectHideFlags: 0
@@ -11096,9 +11001,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 0
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!61 &1338391751
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -11609,9 +11512,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!1 &1379837179
 GameObject:
   m_ObjectHideFlags: 0
@@ -11658,9 +11559,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!61 &1379837182
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -12106,9 +12005,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 0
-  water: 0
-  lava: 1
+  myUniverses: 
 --- !u!61 &1413054369
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -12349,9 +12246,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 0
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!1 &1454497486
 GameObject:
   m_ObjectHideFlags: 0
@@ -17360,9 +17255,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 0
+  myUniverses: 
 --- !u!61 &1512501216
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -17506,9 +17399,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!61 &1556374156
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -17832,9 +17723,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 0
-  water: 1
-  lava: 0
+  myUniverses: 
 --- !u!61 &1591875521
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -18421,9 +18310,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!1 &1640696424
 GameObject:
   m_ObjectHideFlags: 0
@@ -18567,9 +18454,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!1 &1642576869
 GameObject:
   m_ObjectHideFlags: 0
@@ -18616,9 +18501,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 0
+  myUniverses: 
 --- !u!61 &1642576872
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -18834,9 +18717,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 0
-  water: 1
-  lava: 0
+  myUniverses: 
 --- !u!61 &1656685268
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -19056,9 +18937,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 0
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!61 &1663638164
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -19299,9 +19178,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!1 &1708721995
 GameObject:
   m_ObjectHideFlags: 0
@@ -19445,9 +19322,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!1 &1716530806
 GameObject:
   m_ObjectHideFlags: 0
@@ -19494,9 +19369,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 0
-  water: 0
-  lava: 1
+  myUniverses: 
 --- !u!61 &1716530809
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -19755,9 +19628,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 0
-  water: 0
-  lava: 1
+  myUniverses: 
 --- !u!61 &1731669081
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -19901,9 +19772,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 0
-  water: 0
-  lava: 1
+  myUniverses: 
 --- !u!61 &1738698873
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -20047,9 +19916,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 0
+  myUniverses: 
 --- !u!61 &1745606528
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -20290,9 +20157,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!1 &1765081383
 GameObject:
   m_ObjectHideFlags: 0
@@ -20376,9 +20241,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 0
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!61 &1770746510
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -20619,9 +20482,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!1 &1782769235
 GameObject:
   m_ObjectHideFlags: 0
@@ -20668,9 +20529,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 0
-  water: 0
-  lava: 1
+  myUniverses: 
 --- !u!61 &1782769238
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -20966,9 +20825,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 0
+  myUniverses: 
 --- !u!61 &1817746482
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -21419,9 +21276,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!61 &1879899937
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -21566,9 +21421,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!61 &1896499335
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -21724,9 +21577,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!61 &1916254549
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -21967,9 +21818,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!1 &1966031477
 GameObject:
   m_ObjectHideFlags: 0
@@ -22017,9 +21866,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 1
+  myUniverses: 
 --- !u!61 &1966031480
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -22289,9 +22136,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 0
-  water: 0
-  lava: 1
+  myUniverses: 
 --- !u!61 &2016766358
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -22435,9 +22280,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 0
+  myUniverses: 
 --- !u!61 &2022791036
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -22795,9 +22638,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 0
+  myUniverses: 
 --- !u!61 &2036104469
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -23057,9 +22898,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 503af2971359bfb4d918a683cb7b2542, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  clouds: 1
-  water: 1
-  lava: 0
+  myUniverses: 
 --- !u!61 &2077525125
 BoxCollider2D:
   m_ObjectHideFlags: 0

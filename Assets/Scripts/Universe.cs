@@ -24,4 +24,9 @@ public static class UniverseExtensions
     {
         return (Universe) (((int) universe + 1) % 3);
     }
+    
+    public static Universe Previous(this Universe universe)
+    {
+        return (Universe) (((int) universe - 1) % 3);
+    }
 }

@@ -16,31 +16,17 @@ public class CircleController : MonoBehaviour
     private float expandTimer = 0.0f;
     private HashSet<GameObject> toggledPlatforms;
 
-
-    //To change the particle itself, change the lifetime, and the max size. and also change it here
     private void Start()
     {
         originalRadius = 0.0f;
         toggledPlatforms = new HashSet<GameObject>();
-
     }
 
     private void Update()
     {
         if (Input.GetKeyDown(KeyCode.F) && !isCooldown)
         {
-            if (!isExpanding)
-            {
-                isExpanding = true;
-                isCooldown = true;
-                
-                circleParticleSystem.Play(); // Start the particle emission
-
-                toggledPlatforms.Clear();
-
-                expandTimer = 0.0f;
-                Invoke("ResetCooldown", expandSpeed); // Set the cooldown time to 1 second
-            }
+            StartExpanding();
         }
     }
 
@@ -85,5 +71,21 @@ public class CircleController : MonoBehaviour
     private void ResetCooldown()
     {
         isCooldown = false;
+    }
+
+    public void StartExpanding()
+    {
+        if (!isExpanding && !isCooldown)
+        {
+            isExpanding = true;
+            isCooldown = true;
+
+            circleParticleSystem.Play();
+
+            toggledPlatforms.Clear();
+
+            expandTimer = 0.0f;
+            Invoke("ResetCooldown", expandSpeed);
+        }
     }
 }
