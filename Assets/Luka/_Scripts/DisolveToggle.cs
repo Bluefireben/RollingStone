@@ -15,17 +15,15 @@ public class DissolveToggle : MonoBehaviour
     }
 
     private void Update()
-    {
-        /*if (Input.GetKeyDown(KeyCode.F) && !isCoroutineRunning)
-        {
-            ToggleDissolve();
-        }*/
+    {   //if (Input.GetKeyDown(KeyCode.F) && !isCoroutineRunning)
+        //{
+        //    ToggleDissolve();
+        //}
     }
 
     public void ToggleDissolve()
     {
         StartCoroutine(TogglePlatform());
-        isDissolved = !isDissolved;
     }
 
     private System.Collections.IEnumerator TogglePlatform()
@@ -44,7 +42,13 @@ public class DissolveToggle : MonoBehaviour
         }
 
         dissolveMaterial.SetFloat("_Fade", endFade);
+        isDissolved = !isDissolved;
 
+        if (isDissolved)
+        {
+            gameObject.GetComponent<Collider2D>().enabled = false;
+        }
         isCoroutineRunning = false;
+        gameObject.GetComponent<DissolveToggle>().enabled = false;
     }
 }

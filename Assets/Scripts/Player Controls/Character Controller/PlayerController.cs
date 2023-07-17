@@ -26,8 +26,14 @@ namespace TarodevController {
         private HealthManager playerHealth;
 
         private bool _active;
+
+        public UniverseUI _universeUI;
+        private static StateMachine StateMachine;
+
         void Awake()
         {
+            StateMachine = GameObject.Find("StateMachine").GetComponent<StateMachine>();
+
             gameManager = GameObject.Find("GameManager").GetComponent<GameManager>();
 
             Invoke(nameof(Activate), 0.5f);
@@ -36,6 +42,14 @@ namespace TarodevController {
         void Activate() =>  _active = true;
         
         private void Update() {
+            if (JumpingThisFrame)
+            {
+                //UI method
+                _universeUI.SwitchUniverse();
+                
+                
+            }
+           
             if(gameManager.gamePause || gameManager.gameEnded) {
                 return;
             }

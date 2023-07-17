@@ -8,7 +8,7 @@ public class ChangeBackground : MonoBehaviour
     private float initialRadius = -0.1f;
     private float targetRadius = 2.0f;
     private float currentRadius = 0.0f;
-    private bool isInterpolating = false;
+    public bool isInterpolating = false;
     private bool isIncreasing = true;
     private float timer = 0.0f;
 

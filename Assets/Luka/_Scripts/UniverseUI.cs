@@ -1,6 +1,8 @@
 using UnityEngine;
 using UnityEngine.UI;
 using System;
+using TarodevController;
+
 public class UniverseUI : MonoBehaviour
 {
     public RawImage currentUniverseIcon;
@@ -16,17 +18,30 @@ public class UniverseUI : MonoBehaviour
 
     private Vector3 targetPosition;
     private bool isMoving = false;
-    private float movementTime = 0.8f;
+    private float movementTime = 1.5f;
     private float movementTimer = 0.0f;
     
     public Material[] materials;
     
+    public Material backgroundMaterial = new Material(Shader.Find("Standard"));
+    
     public ChangeBackground interpolateRadius;
     public CircleController circleController;
 
+    Color waterColor;
+    Color airColor;
+    Color lavaColor;
 
+    private static StateMachine StateMachine;
+  
 
-    
+    private void Awake()
+    {
+        StateMachine = GameObject.Find("StateMachine").GetComponent<StateMachine>();
+        waterColor = new Color(96, 177, 178);
+        airColor = new Color(206, 150, 190);
+        lavaColor = new Color(238, 95, 39);
+    }
 
     private void Start()
     {
@@ -50,6 +65,8 @@ public class UniverseUI : MonoBehaviour
     
     private void Update()
     {
+
+
         if (Input.GetKeyDown(KeyCode.E))
         {
             RotateTriangleClockwise();
@@ -75,13 +92,126 @@ public class UniverseUI : MonoBehaviour
             }
         }
     }
-    
+
+
+    public void SwitchUniverse()
+    {
+        //set color of particle circle material
+        Material particleMat = circleController.GetComponentInChildren<ParticleSystemRenderer>().material;
+        //particleMat.SetColor();
+        
+        
+        switch ((int)StateMachine.curUniverse.Value)
+        {
+            //Clouds, Water, Fire
+            case 0:
+                if (nextUniverseIndex == 0)
+                {
+                    //cloud to water
+                    backgroundMaterial = materials[0];
+                    StateMachine.SetUniverse(1);
+                    particleMat.SetColor("_Color", waterColor);
+
+                }
+
+                else if (previousUniverseIndex == 0)
+                {
+                    //cloud to fire
+                    backgroundMaterial = materials[3];
+                    StateMachine.SetUniverse(2);
+                    particleMat.SetColor("_Color", lavaColor);
+
+                }
+                else
+                {
+                    return;
+
+                }
+
+                break;
+            case 1:
+                if (currentUniverseIndex == 0)
+                {
+                    //water to cloud
+                    backgroundMaterial = materials[5];
+                    StateMachine.SetUniverse(0);
+                    particleMat.SetColor("_Color", airColor);
+
+
+
+                }
+
+                else if (previousUniverseIndex == 0)
+                {
+                    //water to fire
+                    backgroundMaterial = materials[1];
+                    StateMachine.SetUniverse(2);
+                    particleMat.SetColor("_Color", lavaColor);
+
+
+
+                }
+                else
+                {
+                    return;
+
+                }
+
+                break;
+            case 2:
+                if (currentUniverseIndex == 0)
+                {
+                    //fire to cloud
+                    backgroundMaterial = materials[2];
+                    StateMachine.SetUniverse(0);
+                    particleMat.SetColor("_Color", airColor);
+
+
+
+                }
+
+                else if (nextUniverseIndex == 0)
+                {
+                    //fire to water
+                    backgroundMaterial = materials[4];
+                    StateMachine.SetUniverse(1);
+                    particleMat.SetColor("_Color", waterColor);
+
+                }
+                else
+                {
+                    return;
+
+                }
+
+                break;
+            
+            default:
+                backgroundMaterial = new Material(Shader.Find("Standard"));
+                break;
+        }
+        
+        
+        GameObject.Find("Main Camera (1)").transform.Find("img").GetComponent<Renderer>().material = backgroundMaterial;
+        interpolateRadius.material = backgroundMaterial;
+        
+        circleController.StartExpanding();
+
+        interpolateRadius.isInterpolating = false;
+        interpolateRadius.StartInterpolation();
+    }
     
 
     private void RotateTriangleClockwise()
     {
         if (isMoving)
             return;
+        
+        //save current universe
+        //current universe + 1
+        //current universe + 1
+        // saved current universe AND current universe = chosen material
+
 
         currentUniverseIndex++;
         nextUniverseIndex++;
@@ -100,31 +230,40 @@ public class UniverseUI : MonoBehaviour
         isMoving = true;
 
         Material material;
-        Debug.Log("current universe index is: " + currentUniverseIndex);
 
-        switch (currentUniverseIndex)
-        {
-            //Clouds, Water, Fire
-            case 0:
-                material = materials[3];
-                break;
-            case 1:
-                material = materials[4];
-                break;
-            case 2:
-                material = materials[5];
-                break;
-            default:
-                material = new Material(Shader.Find("Standard"));
-                break;
-        }
+
+        //set color of particle circle material
+        //Material particleMat = circleController.GetComponent<ParticleSystemRenderer>().material;
+        //particleMat.SetColor();
         
-        GameObject.Find("PLAYER").transform.Find("img").GetComponent<Renderer>().material = material;
-        interpolateRadius.material = material;
+       //switch ((int)StateMachine.curUniverse.Value)
+       //{
+       //    //Clouds, Water, Fire
+       //    case 0:
+       //        material = materials[3];
+       //        break;
+       //    case 1:
+       //        material = materials[4];
+       //        break;
+       //    case 2:
+       //        material = materials[5];
+       //        break;
+       //    default:
+       //        material = new Material(Shader.Find("Standard"));
+       //        break;
+       //}
 
-        circleController.StartExpanding();
 
-        interpolateRadius.StartInterpolation();
+       //
+       //GameObject.Find("Main Camera (1)").transform.Find("img").GetComponent<Renderer>().material = material;
+       //interpolateRadius.material = material;
+
+      
+
+       //circleController.StartExpanding();
+
+       //interpolateRadius.isInterpolating = false;
+       //interpolateRadius.StartInterpolation();
 
         UpdateUI();
     }
@@ -152,30 +291,32 @@ public class UniverseUI : MonoBehaviour
 
         Material material;
 
-        Debug.Log("current universe index is: " + currentUniverseIndex);
 
 
-        switch (currentUniverseIndex)
-        { //Clouds, Water, Fire
-            case 0:
-                material = materials[0];
-                break;
-            case 1:
-                material = materials[1];
-                break;
-            case 2:
-                material = materials[2];
-                break;
-            default:
-                material = new Material(Shader.Find("Standard"));
-                break;
-        }
-        
-        GameObject.Find("PLAYER").transform.Find("img").GetComponent<Renderer>().material = material;
-        interpolateRadius.material = material;
-        interpolateRadius.StartInterpolation();
-        circleController.StartExpanding();
-
+       // switch (currentUniverseIndex)
+       // { //Clouds, Water, Fire
+       //     case 0:
+       //         material = materials[0];
+       //         break;
+       //     case 1:
+       //         material = materials[1];
+       //         break;
+       //     case 2:
+       //         material = materials[2];
+       //         break;
+       //     default:
+       //         material = new Material(Shader.Find("Standard"));
+       //         break;
+       // }
+       // 
+       // GameObject.Find("Main Camera (1)").transform.Find("img").GetComponent<Renderer>().material = material;
+       // interpolateRadius.material = material;
+       // 
+       // interpolateRadius.isInterpolating = false;
+//
+       // interpolateRadius.StartInterpolation();
+       // circleController.StartExpanding();
+//
         
         UpdateUI();
     }

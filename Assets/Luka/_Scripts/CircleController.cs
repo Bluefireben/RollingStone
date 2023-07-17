@@ -51,16 +51,22 @@ public class CircleController : MonoBehaviour
 
     private void CheckCollision()
     {
+        
+        Debug.Log("here");
+
         Collider2D[] colliders = Physics2D.OverlapCircleAll(transform.position, currentRadius, platformLayerMask);
 
         foreach (Collider2D collider in colliders)
         {
+            Debug.Log("Helpp");
+
             GameObject platform = collider.gameObject;
             if (!toggledPlatforms.Contains(platform))
             {
                 DissolveToggle dissolveToggle = platform.GetComponent<DissolveToggle>();
                 if (dissolveToggle != null)
                 {
+                    Debug.Log("Toggle dissolve");
                     dissolveToggle.ToggleDissolve();
                     toggledPlatforms.Add(platform);
                 }
