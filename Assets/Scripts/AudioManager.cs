@@ -3,7 +3,6 @@ using FMOD.Studio;
 using FMODUnity;
 using UniRx;
 using UnityEngine;
-using Random = UnityEngine.Random;
 
 public class AudioManager : MonoBehaviour
 {
@@ -18,18 +17,16 @@ public class AudioManager : MonoBehaviour
 
     public static AudioManager audioManager;
 
-    [SerializeField] private EventReference[] cloudSounds;
-    [SerializeField] private EventReference[] waterSounds;
-    [SerializeField] private EventReference[] fireSounds;
     [SerializeField] private EventReference jumpSound;
     [SerializeField] private EventReference landSound;
     [SerializeField] private EventReference deathSound;
     [SerializeField] private EventReference loseSound;
     [SerializeField] private EventReference winSound;
+    [SerializeField] private EventReference backgroundMusic;
     
-    
-    
-    
+    private EventInstance _backgroundMusic;
+
+    private bool _lowPassFilter;
 
     private Bus _master;
     private Bus _music;
@@ -51,6 +48,9 @@ public class AudioManager : MonoBehaviour
         _master = RuntimeManager.GetBus("bus:/Master");
         _music = RuntimeManager.GetBus("bus:/Master/Music");
         _sfx = RuntimeManager.GetBus("bus:/Master/SFX");
+
+        _backgroundMusic = RuntimeManager.CreateInstance(backgroundMusic);
+        _backgroundMusic.start();
     }
 
     private void Start()
@@ -75,28 +75,41 @@ public class AudioManager : MonoBehaviour
         _sfxVol.Value = newVal;
     }
 
-    public static void PlaySoundCue(Universe universe)
-    {
-        var options = universe switch
-        {
-            Universe.Clouds => audioManager.cloudSounds,
-            Universe.Water => audioManager.waterSounds,
-            Universe.Fire => audioManager.fireSounds,
-            _ => throw new ArgumentOutOfRangeException()
-        };
-        RuntimeManager.PlayOneShot(options[Random.Range(0, 3)]);
-    }
-
-    public static void PlaySound(SoundType soundType)
+    /// <param name="soundType"> <br/>
+    /// "Jump" <br/>
+    /// "Land" <br/>
+    /// "Death" <br/>
+    /// "Lose" <br/>
+    /// "Win" <br/>
+    /// </param>
+    /// <exception cref="ArgumentOutOfRangeException"></exception>
+    public void PlaySound(SoundType soundType)
     {
         RuntimeManager.PlayOneShot(soundType switch
         {
-            SoundType.Jump => audioManager.jumpSound,
-            SoundType.Land => audioManager.landSound,
-            SoundType.Death => audioManager.deathSound,
-            SoundType.Lose => audioManager.loseSound,
-            SoundType.Win => audioManager.winSound,
+            SoundType.Jump => jumpSound,
+            SoundType.Land => landSound,
+            SoundType.Death => deathSound,
+            SoundType.Lose => loseSound,
+            SoundType.Win => winSound,
             _ => throw new ArgumentOutOfRangeException()
         });
+    }
+
+    public void PlaySoundCue(Universe universe)
+    {
+        _backgroundMusic.setParameterByName(universe switch
+        {
+            Universe.Clouds => "CloudCue",
+            Universe.Water => "WaterCue",
+            Universe.Fire => "FireCue",
+            _ => throw new ArgumentOutOfRangeException("Invalid enum given: " + universe)
+        }, 1);
+    }
+
+    public void SetBackgroundMusic(Universe universe)
+    {
+        _lowPassFilter = universe == Universe.Water;
+        _backgroundMusic.setParameterByName("Universes Music", (int) universe);
     }
 }

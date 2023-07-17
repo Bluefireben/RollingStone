@@ -1,8 +1,5 @@
-using System;
-using System.Linq;
 using UniRx;
 using UnityEngine;
-using UnityEngine.Serialization;
 
 public class StateMachine : MonoBehaviour
 {
@@ -11,12 +8,12 @@ public class StateMachine : MonoBehaviour
     public void SetUniverse(int universe)
     {
         curUniverse.Value = (Universe) universe;
-        SetSoundtrack(universe);
+        SetSoundtrack((Universe) universe);
     }
 
-    private void SetSoundtrack(int track)
+    private void SetSoundtrack(Universe universe)
     {
-        //TODO Schnittstelle zu Fmod mit Placeholdermusik
+        AudioManager.audioManager.SetBackgroundMusic(universe);
     }
 
     public Universe GetUniverse()

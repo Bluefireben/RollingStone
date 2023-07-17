@@ -491,10 +491,10 @@ MonoBehaviour:
   m_Name: FMODStudioSettings
   m_EditorClassIdentifier: 
   switchSettingsMigration: 1
-  HasSourceProject: 1
-  HasPlatforms: 1
+  HasSourceProject: 0
+  HasPlatforms: 0
   sourceProjectPath: Fmod/Universes TUM/Universes TUM.fspro
-  sourceBankPath: Fmod/Universes TUM/Build
+  sourceBankPath: Fmod
   sourceBankPathUnformatted: 
   BankRefreshCooldown: 5
   ShowBankRefreshWindow: 1
@@ -504,7 +504,7 @@ MonoBehaviour:
   EncryptionKey: 
   ImportType: 0
   TargetAssetPath: FMODBanks
-  TargetBankFolder: \RollingStone\Bank
+  TargetBankFolder: 
   EventLinkage: 0
   LoggingLevel: 2
   SpeakerModeSettings: []
@@ -518,6 +518,7 @@ MonoBehaviour:
   MasterBanks: []
   Banks:
   - RS Game Sound Master Build V1 (placeholder)
+  - RS_Game_Sound_Master_Build_V1__placeholder_
   BanksToLoad: []
   LiveUpdatePort: 9264
   EnableMemoryTracking: 0

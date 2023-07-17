@@ -33,6 +33,7 @@ public class HealthManager : MonoBehaviour
             SetHealth(currentHealth); 
             if (currentHealth == 0)
             {
+                AudioManager.audioManager.PlaySound(AudioManager.SoundType.Lose);
                 gameManager.LoseScreen();
                 Debug.Log("u are dead :))))))");
                 //TODO: Add correct scene
