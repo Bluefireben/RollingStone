@@ -18,7 +18,7 @@ public class UniverseUI : MonoBehaviour
 
     private Vector3 targetPosition;
     private bool isMoving = false;
-    private float movementTime = 1.5f;
+    private float movementTime = 1f;
     private float movementTimer = 0.0f;
     
     public Material[] materials;
@@ -33,14 +33,15 @@ public class UniverseUI : MonoBehaviour
     Color lavaColor;
 
     private static StateMachine StateMachine;
-  
+    private Squiggle _squiggle;
 
     private void Awake()
     {
         StateMachine = GameObject.Find("StateMachine").GetComponent<StateMachine>();
-        waterColor = new Color(96, 177, 178);
-        airColor = new Color(206, 150, 190);
-        lavaColor = new Color(238, 95, 39);
+        _squiggle = GameObject.Find("Main Camera (1)").GetComponentInChildren<Squiggle>();
+        waterColor = new Color(96, 177, 178, 0);
+        airColor = new Color(206, 150, 190, 0);
+        lavaColor = new Color(238, 95, 39, 0);
     }
 
     private void Start()
@@ -194,6 +195,7 @@ public class UniverseUI : MonoBehaviour
         
         GameObject.Find("Main Camera (1)").transform.Find("img").GetComponent<Renderer>().material = backgroundMaterial;
         interpolateRadius.material = backgroundMaterial;
+        _squiggle.material = backgroundMaterial;
         
         circleController.StartExpanding();
 

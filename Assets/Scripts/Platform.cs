@@ -20,6 +20,9 @@ public class Platform : MonoBehaviour
                 Debug.Log(transform.position);
             }
             _dissolveToggle.ToggleDissolve();
+        }else
+        {
+            _dissolveToggle.enabled = false;
         }
         var stateMachine = GameObject.Find("StateMachine").GetComponent<StateMachine>();
 

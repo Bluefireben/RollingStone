@@ -56,5 +56,5 @@ Material:
     m_Floats:
     - _Fade: 1
     m_Colors:
-    - _Color: {r: 1.3576542, g: 2.9960778, b: 0, a: 0}
+    - _Color: {r: 4.893544, g: 2.6457708, b: 0.6694001, a: 0}
   m_BuildTextureStacks: []

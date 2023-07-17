@@ -6,7 +6,7 @@ public class Squiggle : MonoBehaviour
     public Material material;
     public float interpolationTime = 5.0f;
     public float minScale = 0.0f;
-    public float maxScale = 6.0f;
+    public float maxScale = 2f;
 
     private float timer = 0.0f;
     private bool isInterpolating = false;
@@ -20,7 +20,7 @@ public class Squiggle : MonoBehaviour
 
     private void Start()
     {
-        material.SetFloat("_GradientScale", minScale);
+        material.SetFloat("_gradient", minScale);
     }
 
     private void Update()
@@ -59,7 +59,7 @@ public class Squiggle : MonoBehaviour
                 scale = Mathf.Lerp(minScale, maxScale, t);
             }
 
-            material.SetFloat("_GradientScale", scale);
+            material.SetFloat("_gradient", scale);
         }
         }
     }

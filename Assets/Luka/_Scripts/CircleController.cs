@@ -6,7 +6,7 @@ public class CircleController : MonoBehaviour
     public ParticleSystem circleParticleSystem;
 
     public float expandSpeed = 1.5f;
-    public float maxRadius = 40.0f;
+    public float maxRadius = 10000.0f;
     public LayerMask platformLayerMask;
 
     private bool isExpanding = false;
@@ -67,7 +67,10 @@ public class CircleController : MonoBehaviour
                 if (dissolveToggle != null)
                 {
                     Debug.Log("Toggle dissolve");
-                    dissolveToggle.ToggleDissolve();
+                    if (dissolveToggle.enabled)
+                    {
+                        dissolveToggle.ToggleDissolve();
+                    }
                     toggledPlatforms.Add(platform);
                 }
             }
