@@ -9,6 +9,8 @@ public class Platform : MonoBehaviour
     /// specifies the universes of the platform
     public List<Universe> myUniverses;
 
+    private bool _isActive = true;
+    
     private void Start()
     {
         var stateMachine = GameObject.Find("StateMachine").GetComponent<StateMachine>();
@@ -17,7 +19,16 @@ public class Platform : MonoBehaviour
         stateMachine.curUniverse.Subscribe(Observer.Create<Universe>(
             universe =>
             {
-                gameObject.SetActive(myUniverses.Contains(universe));
+                if (!myUniverses.Contains(universe) && _isActive)
+                {
+                    gameObject.GetComponent<DissolveToggle>().enabled = true;
+                    _isActive = false;
+                }
+                else if(myUniverses.Contains(universe) && !_isActive)
+                {
+                    gameObject.GetComponent<DissolveToggle>().enabled = true;
+                    _isActive = true;
+                }
             }));
     }
 }

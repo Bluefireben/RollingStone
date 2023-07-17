@@ -25,7 +25,6 @@ public class DissolveToggle : MonoBehaviour
     public void ToggleDissolve()
     {
         StartCoroutine(TogglePlatform());
-        isDissolved = !isDissolved;
     }
 
     private System.Collections.IEnumerator TogglePlatform()
@@ -44,7 +43,9 @@ public class DissolveToggle : MonoBehaviour
         }
 
         dissolveMaterial.SetFloat("_Fade", endFade);
-
+        isDissolved = !isDissolved;
+        gameObject.GetComponent<Collider>().enabled = !isDissolved;
         isCoroutineRunning = false;
+        gameObject.GetComponent<DissolveToggle>().enabled = false;
     }
 }
