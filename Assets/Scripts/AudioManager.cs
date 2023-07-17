@@ -86,7 +86,15 @@ public class AudioManager : MonoBehaviour
         };
         RuntimeManager.PlayOneShot(options[Random.Range(0, 3)]);
     }
-
+    
+    /// <param name="soundType"> <br/>
+    /// "Jump" <br/>
+    /// "Land" <br/>
+    /// "Death" <br/>
+    /// "Lose" <br/>
+    /// "Win" <br/>
+    /// </param>
+    /// <exception cref="ArgumentOutOfRangeException"></exception>
     public static void PlaySound(SoundType soundType)
     {
         RuntimeManager.PlayOneShot(soundType switch

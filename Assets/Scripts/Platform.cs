@@ -1,5 +1,3 @@
-using System;
-using System.Collections;
 using System.Collections.Generic;
 using UniRx;
 using UnityEngine;
@@ -10,13 +8,9 @@ public class Platform : MonoBehaviour
     public List<Universe> myUniverses;
 
     private bool _isActive = true;
-<<<<<<< HEAD
     private DissolveToggle _dissolveToggle;
-
-
-=======
     
->>>>>>> 80ed256774e87c9282d8a2f19952bf891a55f205
+    
     private void Start()
     {
 
@@ -36,10 +30,7 @@ public class Platform : MonoBehaviour
                 }
                 else if(myUniverses.Contains(universe) && !_isActive)
                 {
-<<<<<<< HEAD
                     gameObject.GetComponent<Collider2D>().enabled = true;
-=======
->>>>>>> 80ed256774e87c9282d8a2f19952bf891a55f205
                     gameObject.GetComponent<DissolveToggle>().enabled = true;
                     _isActive = true;
                 }
