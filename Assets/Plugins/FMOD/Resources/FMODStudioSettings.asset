@@ -493,8 +493,8 @@ MonoBehaviour:
   switchSettingsMigration: 1
   HasSourceProject: 1
   HasPlatforms: 1
-  sourceProjectPath: Fmod/RollingStone/RollingStone.fspro
-  sourceBankPath: Fmod/RollingStone/Build
+  sourceProjectPath: Fmod/Universes TUM/Universes TUM.fspro
+  sourceBankPath: Fmod/Universes TUM/Build
   sourceBankPathUnformatted: 
   BankRefreshCooldown: 5
   ShowBankRefreshWindow: 1
@@ -504,7 +504,7 @@ MonoBehaviour:
   EncryptionKey: 
   ImportType: 0
   TargetAssetPath: FMODBanks
-  TargetBankFolder: 
+  TargetBankFolder: \RollingStone\Bank
   EventLinkage: 0
   LoggingLevel: 2
   SpeakerModeSettings: []
@@ -515,9 +515,9 @@ MonoBehaviour:
   VirtualChannelSettings: []
   RealChannelSettings: []
   Plugins: []
-  MasterBanks:
-  - Master
-  Banks: []
+  MasterBanks: []
+  Banks:
+  - RS Game Sound Master Build V1 (placeholder)
   BanksToLoad: []
   LiveUpdatePort: 9264
   EnableMemoryTracking: 0
