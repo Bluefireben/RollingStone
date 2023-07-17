@@ -11,12 +11,12 @@ public class StateMachine : MonoBehaviour
     public void SetUniverse(int universe)
     {
         curUniverse.Value = (Universe) universe;
-        SetSoundtrack(universe);
+        SetSoundtrack((Universe) universe);
     }
 
-    private void SetSoundtrack(int track)
+    private void SetSoundtrack(Universe universe)
     {
-        //TODO Schnittstelle zu Fmod mit Placeholdermusik
+        AudioManager.audioManager.SetMusic(universe);
     }
 
     public Universe GetUniverse()

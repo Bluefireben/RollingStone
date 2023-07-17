@@ -4,6 +4,7 @@ using FMODUnity;
 using UniRx;
 using UnityEngine;
 using Random = UnityEngine.Random;
+using STOP_MODE = FMOD.Studio.STOP_MODE;
 
 public class AudioManager : MonoBehaviour
 {
@@ -110,10 +111,10 @@ public class AudioManager : MonoBehaviour
         });
     }
 
-    public static void SetMusic(Universe universe)
+    public void SetMusic(Universe universe)
     {
-        //Fade to next universe
-        audioManager._curBackgroundMusic = RuntimeManager.CreateInstance(audioManager.backgroundMusic[(int) universe]);
-        audioManager._curBackgroundMusic.start();
+        _curBackgroundMusic.stop(STOP_MODE.ALLOWFADEOUT);
+        _curBackgroundMusic = RuntimeManager.CreateInstance(backgroundMusic[(int) universe]);
+        _curBackgroundMusic.start();
     }
 }
