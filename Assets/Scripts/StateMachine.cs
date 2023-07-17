@@ -1,8 +1,5 @@
-using System;
-using System.Linq;
 using UniRx;
 using UnityEngine;
-using UnityEngine.Serialization;
 
 public class StateMachine : MonoBehaviour
 {
@@ -16,7 +13,7 @@ public class StateMachine : MonoBehaviour
 
     private void SetSoundtrack(Universe universe)
     {
-        AudioManager.audioManager.SetMusic(universe);
+        AudioManager.audioManager.SetBackgroundMusic(universe);
     }
 
     public Universe GetUniverse()

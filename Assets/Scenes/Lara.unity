@@ -6913,45 +6913,48 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fa48c4badfaf4c38b2d665d77b031e2f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  cloudSounds: []
-  waterSounds: []
-  fireSounds: []
   jumpSound:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: -1514128295
+      Data2: 1198595753
+      Data3: 1713782441
+      Data4: -707192763
+    Path: event:/jump
   landSound:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: -191331338
+      Data2: 1267453514
+      Data3: -1676959823
+      Data4: -1088440048
+    Path: event:/landing
   deathSound:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: 1200336522
+      Data2: 1170722068
+      Data3: -1795467389
+      Data4: -275825746
+    Path: event:/player_dies
   loseSound:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: 295447319
+      Data2: 1165659034
+      Data3: -809457006
+      Data4: -412978034
+    Path: event:/player_loses
   winSound:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
-  backgroundMusic: []
+      Data1: 508477376
+      Data2: 1260975646
+      Data3: 1626732720
+      Data4: 1118399756
+    Path: event:/player_wins
+  backgroundMusic:
+    Guid:
+      Data1: -2004691908
+      Data2: 1203955319
+      Data3: 81064078
+      Data4: -492281579
+    Path: event:/music
 --- !u!1 &473831126
 GameObject:
   m_ObjectHideFlags: 0

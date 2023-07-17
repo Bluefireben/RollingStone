@@ -6,7 +6,6 @@ public class SoundCueTrigger : MonoBehaviour
     
     private void OnTriggerEnter(Collider other)
     {
-        Debug.Log("Trigger Entered");
         if (other.CompareTag("Player"))
         {
             AudioManager.audioManager.PlaySoundCue(nextUniverse);

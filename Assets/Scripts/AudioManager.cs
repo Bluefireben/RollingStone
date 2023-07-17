@@ -19,20 +19,17 @@ public class AudioManager : MonoBehaviour
 
     public static AudioManager audioManager;
 
-    [SerializeField] private EventReference[] cloudSounds;
-    [SerializeField] private EventReference[] waterSounds;
-    [SerializeField] private EventReference[] fireSounds;
     [SerializeField] private EventReference jumpSound;
     [SerializeField] private EventReference landSound;
     [SerializeField] private EventReference deathSound;
     [SerializeField] private EventReference loseSound;
     [SerializeField] private EventReference winSound;
+    [SerializeField] private EventReference backgroundMusic;
+    
+    private EventInstance _backgroundMusic;
 
-    [SerializeField] private EventReference[] backgroundMusic; //cloud, water, fire
-    private EventInstance _curBackgroundMusic;
-    
-    
-    
+
+
 
     private Bus _master;
     private Bus _music;
@@ -54,6 +51,10 @@ public class AudioManager : MonoBehaviour
         _master = RuntimeManager.GetBus("bus:/Master");
         _music = RuntimeManager.GetBus("bus:/Master/Music");
         _sfx = RuntimeManager.GetBus("bus:/Master/SFX");
+
+        _backgroundMusic = RuntimeManager.CreateInstance(backgroundMusic);
+        _backgroundMusic.start();
+        _backgroundMusic.setParameterByName("Level Start", 1);
     }
 
     private void Start()
@@ -78,18 +79,6 @@ public class AudioManager : MonoBehaviour
         _sfxVol.Value = newVal;
     }
 
-    public void PlaySoundCue(Universe universe)
-    {
-        var options = universe switch
-        {
-            Universe.Clouds => cloudSounds,
-            Universe.Water => waterSounds,
-            Universe.Fire => fireSounds,
-            _ => throw new ArgumentOutOfRangeException()
-        };
-        RuntimeManager.PlayOneShot(options[Random.Range(0, 3)]);
-    }
-    
     /// <param name="soundType"> <br/>
     /// "Jump" <br/>
     /// "Land" <br/>
@@ -111,10 +100,19 @@ public class AudioManager : MonoBehaviour
         });
     }
 
-    public void SetMusic(Universe universe)
+    public void PlaySoundCue(Universe universe)
     {
-        _curBackgroundMusic.stop(STOP_MODE.ALLOWFADEOUT);
-        _curBackgroundMusic = RuntimeManager.CreateInstance(backgroundMusic[(int) universe]);
-        _curBackgroundMusic.start();
+        _backgroundMusic.setParameterByName(universe switch
+        {
+            Universe.Clouds => "CloudCue",
+            Universe.Water => "WaterCue",
+            Universe.Fire => "FireCue",
+            _ => throw new ArgumentOutOfRangeException("Invalid enum given: " + universe)
+        }, 1);
+    }
+
+    public void SetBackgroundMusic(Universe universe)
+    {
+        _backgroundMusic.setParameterByName("Universes Music", (int) universe);
     }
 }
