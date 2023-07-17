@@ -3,8 +3,6 @@ using FMOD.Studio;
 using FMODUnity;
 using UniRx;
 using UnityEngine;
-using Random = UnityEngine.Random;
-using STOP_MODE = FMOD.Studio.STOP_MODE;
 
 public class AudioManager : MonoBehaviour
 {
@@ -28,8 +26,7 @@ public class AudioManager : MonoBehaviour
     
     private EventInstance _backgroundMusic;
 
-
-
+    private bool _lowPassFilter;
 
     private Bus _master;
     private Bus _music;
@@ -54,7 +51,6 @@ public class AudioManager : MonoBehaviour
 
         _backgroundMusic = RuntimeManager.CreateInstance(backgroundMusic);
         _backgroundMusic.start();
-        _backgroundMusic.setParameterByName("Level Start", 1);
     }
 
     private void Start()
@@ -113,6 +109,7 @@ public class AudioManager : MonoBehaviour
 
     public void SetBackgroundMusic(Universe universe)
     {
+        _lowPassFilter = universe == Universe.Water;
         _backgroundMusic.setParameterByName("Universes Music", (int) universe);
     }
 }

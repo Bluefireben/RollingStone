@@ -48,7 +48,6 @@ public class DissolveToggle : MonoBehaviour
         {
             gameObject.GetComponent<Collider2D>().enabled = false;
         }
-        gameObject.GetComponent<Collider>().enabled = !isDissolved;
         isCoroutineRunning = false;
         gameObject.GetComponent<DissolveToggle>().enabled = false;
     }
