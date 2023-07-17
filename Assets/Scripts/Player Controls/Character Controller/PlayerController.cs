@@ -135,6 +135,8 @@ namespace TarodevController {
                 RespawnPlayer();
             }
 
+            
+            
             if (Vector3.Distance(transform.position, winZone.transform.position) < winZone.GetComponent<BoxCollider2D>().size.x) {
                 gameManager.WinScreen();
             }

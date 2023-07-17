@@ -1731,8 +1731,10 @@ MonoBehaviour:
   pauseSettingsUI: {fileID: 1981367633}
   pauseMenuBackgroundUI: {fileID: 1283510824}
   winScreenUI: {fileID: 61753789}
+  loseScreenUI: {fileID: 0}
+  playerInput: {fileID: 0}
   gamePause: 0
-  gameWon: 0
+  gameEnded: 0
 --- !u!4 &547233372
 Transform:
   m_ObjectHideFlags: 0
@@ -3288,6 +3290,7 @@ GameObject:
   - component: {fileID: 946529014}
   - component: {fileID: 946529015}
   - component: {fileID: 946529016}
+  - component: {fileID: 946529017}
   m_Layer: 0
   m_Name: PLAYER
   m_TagString: Untagged
@@ -3374,7 +3377,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 62899f850307741f2a39c98a8b639597, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_Actions: {fileID: -944628639613478452, guid: 8d22b2466e404cd41b78856b64641f6d, type: 3}
+  m_Actions: {fileID: -944628639613478452, guid: 75e5af901a27b854fba1ea157113cf51, type: 3}
   m_NotificationBehavior: 0
   m_UIInputModule: {fileID: 0}
   m_DeviceLostEvent:
@@ -3420,7 +3423,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 946529008}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 278cf13d06e99874184cefccf21fd408, type: 3}
+  m_Script: {fileID: 11500000, guid: bbfb23717f7dee14688bccda60b77b9d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   inputManager: {fileID: 946529014}
@@ -3428,7 +3431,7 @@ MonoBehaviour:
   _currentVerticalSpeed: 0
   _characterBounds:
     m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 0.5, y: 0.5, z: 1}
+    m_Extent: {x: 0.5, y: 0.5, z: 0}
   _groundLayer:
     serializedVersion: 2
     m_Bits: 8
@@ -3461,11 +3464,33 @@ MonoBehaviour:
   m_GameObject: {fileID: 946529008}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8954bb18e21ced349a72b463d96f965b, type: 3}
+  m_Script: {fileID: 11500000, guid: 18297356b7fd95143bd7f1dcad5705e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   player: {fileID: 946529015}
-  animationSpeed: 1.5
+  animator: {fileID: 946529017}
+  animationSpeedMultiplier: 1
+--- !u!95 &946529017
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 946529008}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 32780a5ae92b04844b0d2bf302b4203d, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 1
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &950118248
 GameObject:
   m_ObjectHideFlags: 0
