@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{b8282b35-7aaa-4caf-ac31-b0b1d06b19c8}">
+		<property name="assetPath">
+			<value>Universes Main Menu 1Akk all.wav</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>34.054437499999999</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{65a2b029-9da2-437c-b2b7-abb3b6ba3872}</destination>
+		</relationship>
+	</object>
+</objects>

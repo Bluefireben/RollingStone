@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{b8f8dd2d-a93c-4a6e-ae6a-48e652871621}">
+		<property name="assetPath">
+			<value>Spieler getroffen.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.51935416666666667</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{65a2b029-9da2-437c-b2b7-abb3b6ba3872}</destination>
+		</relationship>
+	</object>
+</objects>

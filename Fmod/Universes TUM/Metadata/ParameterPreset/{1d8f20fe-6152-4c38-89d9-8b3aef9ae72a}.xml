@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="ParameterPreset" id="{1d8f20fe-6152-4c38-89d9-8b3aef9ae72a}">
+		<property name="name">
+			<value>Fire Cue</value>
+		</property>
+		<relationship name="folder">
+			<destination>{e066b978-b3c4-4687-aeec-a51646f0d96e}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{17327dcb-fb5d-4c22-b105-74e755456bc5}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{17327dcb-fb5d-4c22-b105-74e755456bc5}">
+		<property name="parameterType">
+			<value>1</value>
+		</property>
+		<property name="maximum">
+			<value>2</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

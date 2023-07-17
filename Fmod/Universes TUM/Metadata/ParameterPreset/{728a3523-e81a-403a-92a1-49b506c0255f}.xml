@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="ParameterPreset" id="{728a3523-e81a-403a-92a1-49b506c0255f}">
+		<property name="name">
+			<value>Cloud Cue</value>
+		</property>
+		<relationship name="folder">
+			<destination>{e066b978-b3c4-4687-aeec-a51646f0d96e}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{f51a4cc9-b544-4f99-a960-81e2278bb92d}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{f51a4cc9-b544-4f99-a960-81e2278bb92d}">
+		<property name="parameterType">
+			<value>1</value>
+		</property>
+		<property name="maximum">
+			<value>2</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

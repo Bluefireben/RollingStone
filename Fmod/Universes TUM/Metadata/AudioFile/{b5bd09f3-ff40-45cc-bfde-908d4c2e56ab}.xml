@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{b5bd09f3-ff40-45cc-bfde-908d4c2e56ab}">
+		<property name="assetPath">
+			<value>Landung (neu).wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.090104166666666666</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{65a2b029-9da2-437c-b2b7-abb3b6ba3872}</destination>
+		</relationship>
+	</object>
+</objects>
