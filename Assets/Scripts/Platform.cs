@@ -13,10 +13,14 @@ public class Platform : MonoBehaviour
     
     private void Start()
     {
-
+        _dissolveToggle = GetComponent<DissolveToggle>();
         if (!myUniverses.Contains(Universe.Clouds))
         {
-            gameObject.GetComponent<DissolveToggle>().ToggleDissolve();
+            if (_dissolveToggle == null)
+            {
+                Debug.Log(transform.position);
+            }
+            _dissolveToggle.ToggleDissolve();
         }
         var stateMachine = GameObject.Find("StateMachine").GetComponent<StateMachine>();
 
@@ -25,13 +29,13 @@ public class Platform : MonoBehaviour
             {
                 if (!myUniverses.Contains(universe) && _isActive)
                 {
-                    gameObject.GetComponent<DissolveToggle>().enabled = true;
+                    _dissolveToggle.enabled = true;
                     _isActive = false;
                 }
                 else if(myUniverses.Contains(universe) && !_isActive)
                 {
                     gameObject.GetComponent<Collider2D>().enabled = true;
-                    gameObject.GetComponent<DissolveToggle>().enabled = true;
+                    _dissolveToggle.enabled = true;
                     _isActive = true;
                 }
             }));
