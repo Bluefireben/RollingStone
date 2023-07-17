@@ -26,7 +26,9 @@ public class AudioManager : MonoBehaviour
     [SerializeField] private EventReference deathSound;
     [SerializeField] private EventReference loseSound;
     [SerializeField] private EventReference winSound;
-    
+
+    [SerializeField] private EventReference[] backgroundMusic; //cloud, water, fire
+    private EventInstance _curBackgroundMusic;
     
     
     
@@ -75,13 +77,13 @@ public class AudioManager : MonoBehaviour
         _sfxVol.Value = newVal;
     }
 
-    public static void PlaySoundCue(Universe universe)
+    public void PlaySoundCue(Universe universe)
     {
         var options = universe switch
         {
-            Universe.Clouds => audioManager.cloudSounds,
-            Universe.Water => audioManager.waterSounds,
-            Universe.Fire => audioManager.fireSounds,
+            Universe.Clouds => cloudSounds,
+            Universe.Water => waterSounds,
+            Universe.Fire => fireSounds,
             _ => throw new ArgumentOutOfRangeException()
         };
         RuntimeManager.PlayOneShot(options[Random.Range(0, 3)]);
@@ -95,16 +97,23 @@ public class AudioManager : MonoBehaviour
     /// "Win" <br/>
     /// </param>
     /// <exception cref="ArgumentOutOfRangeException"></exception>
-    public static void PlaySound(SoundType soundType)
+    public void PlaySound(SoundType soundType)
     {
         RuntimeManager.PlayOneShot(soundType switch
         {
-            SoundType.Jump => audioManager.jumpSound,
-            SoundType.Land => audioManager.landSound,
-            SoundType.Death => audioManager.deathSound,
-            SoundType.Lose => audioManager.loseSound,
-            SoundType.Win => audioManager.winSound,
+            SoundType.Jump => jumpSound,
+            SoundType.Land => landSound,
+            SoundType.Death => deathSound,
+            SoundType.Lose => loseSound,
+            SoundType.Win => winSound,
             _ => throw new ArgumentOutOfRangeException()
         });
+    }
+
+    public static void SetMusic(Universe universe)
+    {
+        //Fade to next universe
+        audioManager._curBackgroundMusic = RuntimeManager.CreateInstance(audioManager.backgroundMusic[(int) universe]);
+        audioManager._curBackgroundMusic.start();
     }
 }

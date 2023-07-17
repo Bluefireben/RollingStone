@@ -7005,6 +7005,7 @@ MonoBehaviour:
       Data3: 1626732720
       Data4: 1118399756
     Path: event:/player_wins
+  backgroundMusic: []
 --- !u!1 &473831126
 GameObject:
   m_ObjectHideFlags: 0

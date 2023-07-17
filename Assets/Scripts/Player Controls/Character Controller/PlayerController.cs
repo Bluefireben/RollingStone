@@ -56,7 +56,7 @@ namespace TarodevController {
             
             if (LandingThisFrame) {
                 // Store the position of the last platform the player stood on
-                AudioManager.PlaySound(AudioManager.SoundType.Land);
+                AudioManager.audioManager.PlaySound(AudioManager.SoundType.Land);
                 _lastPlatformPosition = transform.position;
             }
             
@@ -133,14 +133,14 @@ namespace TarodevController {
                 // Player touches the death plane
                 Debug.Log("Deathlayer touched");
                 playerHealth.PlayerHealth = playerHealth.currentHealth - 1;
-                AudioManager.PlaySound(AudioManager.SoundType.Death);
+                AudioManager.audioManager.PlaySound(AudioManager.SoundType.Death);
                 RespawnPlayer();
             }
 
             
             
             if (Vector3.Distance(transform.position, winZone.transform.position) < winZone.GetComponent<BoxCollider2D>().size.x) {
-                AudioManager.PlaySound(AudioManager.SoundType.Win);
+                AudioManager.audioManager.PlaySound(AudioManager.SoundType.Win);
                 gameManager.WinScreen();
             }
 
