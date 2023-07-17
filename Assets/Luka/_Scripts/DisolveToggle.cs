@@ -30,6 +30,11 @@ public class DissolveToggle : MonoBehaviour
     {
         isCoroutineRunning = true;
 
+        if (!isDissolved)
+        {
+            gameObject.GetComponent<Collider2D>().enabled = false;
+        }
+        
         float startFade = isDissolved ? 0.0f : 1.0f;
         float endFade = isDissolved ? 1.0f : 0.0f;
         float fade = startFade;
@@ -43,11 +48,7 @@ public class DissolveToggle : MonoBehaviour
 
         dissolveMaterial.SetFloat("_Fade", endFade);
         isDissolved = !isDissolved;
-
-        if (isDissolved)
-        {
-            gameObject.GetComponent<Collider2D>().enabled = false;
-        }
+        
         isCoroutineRunning = false;
         gameObject.GetComponent<DissolveToggle>().enabled = false;
     }

@@ -57,7 +57,10 @@ namespace TarodevController {
             if (LandingThisFrame) {
                 // Store the position of the last platform the player stood on
                 AudioManager.audioManager.PlaySound(AudioManager.SoundType.Land);
-                _lastPlatformPosition = transform.position;
+                if (Physics2D.Raycast(transform.position, Vector2.down, 1f, _groundLayer).collider.gameObject.GetComponent<Platform>().myUniverses.Count == 3)
+                {
+                    _lastPlatformPosition = transform.position;
+                }
             }
             
             if(!_active) return;
@@ -131,7 +134,6 @@ namespace TarodevController {
             // Death Plane
             if (Physics2D.Raycast(transform.position, Vector2.down, 1f, _deathLayer)) {
                 // Player touches the death plane
-                Debug.Log("Deathlayer touched");
                 playerHealth.PlayerHealth = playerHealth.currentHealth - 1;
                 AudioManager.audioManager.PlaySound(AudioManager.SoundType.Death);
                 RespawnPlayer();

@@ -22,8 +22,8 @@ public class UniverseUI : MonoBehaviour
     private float movementTimer = 0.0f;
     
     public Material[] materials;
-    
-    public Material backgroundMaterial = new Material(Shader.Find("Standard"));
+
+    public Material backgroundMaterial;
     
     public ChangeBackground interpolateRadius;
     public CircleController circleController;
@@ -37,6 +37,7 @@ public class UniverseUI : MonoBehaviour
 
     private void Awake()
     {
+        backgroundMaterial = new Material(Shader.Find("Standard"));
         StateMachine = GameObject.Find("StateMachine").GetComponent<StateMachine>();
         _squiggle = GameObject.Find("Main Camera (1)").GetComponentInChildren<Squiggle>();
         waterColor = new Color(96, 177, 178, 0);

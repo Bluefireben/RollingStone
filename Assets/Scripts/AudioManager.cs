@@ -51,6 +51,7 @@ public class AudioManager : MonoBehaviour
 
         _backgroundMusic = RuntimeManager.CreateInstance(backgroundMusic);
         _backgroundMusic.start();
+        RuntimeManager.PlayOneShot(backgroundMusic);
     }
 
     private void Start()
