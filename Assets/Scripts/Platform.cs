@@ -9,8 +9,7 @@ public class Platform : MonoBehaviour
 
     private bool _isActive = true;
     private DissolveToggle _dissolveToggle;
-    
-    
+
     private void Start()
     {
         _dissolveToggle = GetComponent<DissolveToggle>();
