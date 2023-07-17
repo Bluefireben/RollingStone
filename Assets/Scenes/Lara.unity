@@ -14976,8 +14976,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1091151154}
   - component: {fileID: 1091151153}
-  - component: {fileID: 1091151152}
   - component: {fileID: 1091151155}
+  - component: {fileID: 1091151156}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -14985,14 +14985,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 0
---- !u!81 &1091151152
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1091151151}
-  m_Enabled: 1
 --- !u!20 &1091151153
 Camera:
   m_ObjectHideFlags: 0
@@ -15103,6 +15095,19 @@ MonoBehaviour:
     mipBias: 0
     varianceClampScale: 0.9
     contrastAdaptiveSharpening: 0
+--- !u!114 &1091151156
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1091151151}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c6556701af9e04380698b89f691b6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  attenuationObject: {fileID: 0}
 --- !u!1 &1094560618
 GameObject:
   m_ObjectHideFlags: 0
@@ -34199,11 +34204,11 @@ GameObject:
   m_Component:
   - component: {fileID: 1838486596}
   - component: {fileID: 1838486595}
-  - component: {fileID: 1838486594}
   - component: {fileID: 1838486593}
   - component: {fileID: 1838486597}
   - component: {fileID: 1838486599}
   - component: {fileID: 1838486598}
+  - component: {fileID: 1838486600}
   m_Layer: 0
   m_Name: Main Camera (1)
   m_TagString: MainCamera
@@ -34245,14 +34250,6 @@ MonoBehaviour:
   m_CameraActivatedEvent:
     m_PersistentCalls:
       m_Calls: []
---- !u!81 &1838486594
-AudioListener:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1838486592}
-  m_Enabled: 1
 --- !u!20 &1838486595
 Camera:
   m_ObjectHideFlags: 0
@@ -34441,6 +34438,19 @@ MonoBehaviour:
   m_BeforeTransparentBundles: []
   m_BeforeStackBundles: []
   m_AfterStackBundles: []
+--- !u!114 &1838486600
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1838486592}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86c6556701af9e04380698b89f691b6e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  attenuationObject: {fileID: 0}
 --- !u!1 &1838547490
 GameObject:
   m_ObjectHideFlags: 0
