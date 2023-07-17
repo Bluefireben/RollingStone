@@ -920,7 +920,6 @@ GameObject:
   - component: {fileID: 31357431}
   - component: {fileID: 31357429}
   - component: {fileID: 31357432}
-  - component: {fileID: 31357433}
   m_Layer: 3
   m_Name: 9-Sliced (103)
   m_TagString: Untagged
@@ -1053,9 +1052,6 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 12.9, y: 2.5}
   m_EdgeRadius: 0
-<<<<<<< HEAD
---- !u!114 &31357433
-=======
 --- !u!1 &41629439
 GameObject:
   m_ObjectHideFlags: 0
@@ -1090,20 +1086,11 @@ Transform:
   m_RootOrder: -1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &41629441
->>>>>>> 80ed256774e87c9282d8a2f19952bf891a55f205
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-<<<<<<< HEAD
-  m_GameObject: {fileID: 31357427}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-=======
   m_GameObject: {fileID: 41629439}
   m_Enabled: 1
   m_EditorHideFlags: 0
@@ -1156,7 +1143,6 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 1, y: 0.38721037}
   m_EdgeRadius: 0
->>>>>>> 80ed256774e87c9282d8a2f19952bf891a55f205
 --- !u!1 &53785615
 GameObject:
   m_ObjectHideFlags: 0
