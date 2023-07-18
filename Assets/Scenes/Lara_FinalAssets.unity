@@ -6809,6 +6809,7 @@ GameObject:
   - component: {fileID: 467342652}
   - component: {fileID: 467342651}
   - component: {fileID: 467342653}
+  - component: {fileID: 467342654}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -6921,6 +6922,18 @@ MonoBehaviour:
       Data3: 1705658497
       Data4: 156798836
     Path: event:/menu_button
+--- !u!114 &467342654
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 467342650}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc2585d9953c465e967638bccaebed6d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &473831126
 GameObject:
   m_ObjectHideFlags: 0
@@ -13498,6 +13511,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   handleText: {fileID: 1579459602}
+  soundType: 0
 --- !u!114 &961611551
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -27529,6 +27543,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   handleText: {fileID: 2011071805}
+  soundType: 2
 --- !u!114 &1410220042
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -29254,7 +29269,7 @@ MonoBehaviour:
   playerInput: {fileID: 1478588029}
   gameManager: {fileID: 467342651}
   stateMachine: {fileID: 959807223}
-  universeUI: {fileID: 0}
+  universeUI: {fileID: 878316969}
   x: 0
   jumpPressed: 0
   jumpChanged: 1
@@ -33125,6 +33140,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   handleText: {fileID: 716752028}
+  soundType: 1
 --- !u!114 &1702813999
 MonoBehaviour:
   m_ObjectHideFlags: 0

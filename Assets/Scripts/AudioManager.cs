@@ -40,9 +40,9 @@ public class AudioManager : MonoBehaviour
     private Bus _music;
     private Bus _sfx;
 
-    private readonly ReactiveProperty<float> _masterVol = new(1f);
-    private readonly ReactiveProperty<float> _musicVol = new(1f);
-    private readonly ReactiveProperty<float> _sfxVol = new(1f);
+    private readonly ReactiveProperty<float> _masterVol = new();
+    private readonly ReactiveProperty<float> _musicVol = new();
+    private readonly ReactiveProperty<float> _sfxVol = new();
 
     private void Awake()
     {
@@ -53,11 +53,17 @@ public class AudioManager : MonoBehaviour
 
         audioManager = this;
 
-        RuntimeManager.StudioSystem.getBankList(out Bank[] loadedBanks);
+        RuntimeManager.StudioSystem.getBankList(out var loadedBanks);
         loadedBanks[0].getBusList(out var myBuses);
         _master = myBuses[7];
         _music = myBuses[5];
         _sfx = myBuses[4];
+        _master.getVolume(out var curVol, out var idc);
+        _masterVol.Value = curVol;
+        _music.getVolume(out curVol, out idc);
+        _musicVol.Value = curVol;
+        _music.getVolume(out curVol, out idc);
+        _sfxVol.Value = curVol;
 
         _backgroundMusic = RuntimeManager.CreateInstance(backgroundMusic);
         _backgroundMusic.start();
