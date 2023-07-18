@@ -58,13 +58,17 @@ public class AudioManager : MonoBehaviour
         
         
         _master = RuntimeManager.GetBus("bus:/Master");
-        _music = RuntimeManager.GetBus("bus:/Master/Music");
-        _sfx = RuntimeManager.GetBus("bus:/Master/SFX");
+        _music = RuntimeManager.GetBus("bus:/Master/Music Bus");
+        _sfx = RuntimeManager.GetBus("bus:/Master/SFX Bus");
     }
 
     private void Start()
     {
-        _masterVol.Subscribe(Observer.Create<float>(newVal => _master.setVolume(newVal)));
+        _masterVol.Subscribe(Observer.Create<float>(newVal =>
+        {
+            Debug.Log("New mastervolume: " + newVal);
+            _master.setVolume(newVal);
+        }));
         _musicVol.Subscribe(Observer.Create<float>(newVal => _music.setVolume(newVal)));
         _sfxVol.Subscribe(Observer.Create<float>(newVal => _sfx.setVolume(newVal)));
     }
