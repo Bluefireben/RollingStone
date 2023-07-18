@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Collections;
 using FMOD.Studio;
 using FMODUnity;
 using UniRx;
@@ -44,21 +45,23 @@ public class AudioManager : MonoBehaviour
         }
 
         audioManager = this;
-
-        _master = RuntimeManager.GetBus("bus:/Master");
-        _music = RuntimeManager.GetBus("bus:/Master/Music");
-        _sfx = RuntimeManager.GetBus("bus:/Master/SFX");
-
+        
         _backgroundMusic = RuntimeManager.CreateInstance(backgroundMusic);
         _backgroundMusic.start();
+        _backgroundMusic.getPlaybackState(out var state);
+        Debug.Log(state);
         RuntimeManager.PlayOneShot(backgroundMusic);
+        
+        //_master = RuntimeManager.GetBus("bus:/Master");
+        //_music = RuntimeManager.GetBus("bus:/Master/Music");
+        //_sfx = RuntimeManager.GetBus("bus:/Master/SFX");
     }
 
     private void Start()
     {
-        _masterVol.Subscribe(Observer.Create<float>(newVal => _master.setVolume(newVal)));
-        _musicVol.Subscribe(Observer.Create<float>(newVal => _music.setVolume(newVal)));
-        _sfxVol.Subscribe(Observer.Create<float>(newVal => _sfx.setVolume(newVal)));
+        //_masterVol.Subscribe(Observer.Create<float>(newVal => _master.setVolume(newVal)));
+        //_musicVol.Subscribe(Observer.Create<float>(newVal => _music.setVolume(newVal)));
+        //_sfxVol.Subscribe(Observer.Create<float>(newVal => _sfx.setVolume(newVal)));
     }
 
     public void SetMasterVolume(float newVal)
@@ -99,18 +102,28 @@ public class AudioManager : MonoBehaviour
 
     public void PlaySoundCue(Universe universe)
     {
-        _backgroundMusic.setParameterByName(universe switch
+        Debug.Log("Playing soundCue: " + universe);
+        var param = universe switch
         {
             Universe.Clouds => "CloudCue",
             Universe.Water => "WaterCue",
             Universe.Fire => "FireCue",
             _ => throw new ArgumentOutOfRangeException("Invalid enum given: " + universe)
-        }, 1);
+        };
+        _backgroundMusic.setParameterByName(param, 1);
+        StartCoroutine(StopCue(param));
+    }
+
+    private IEnumerator StopCue(string param)
+    {
+        yield return new WaitForSeconds(1);
+        _backgroundMusic.setParameterByName(param, 0);
     }
 
     public void SetBackgroundMusic(Universe universe)
     {
         _lowPassFilter = universe == Universe.Water;
+        Debug.Log("Music set to: " + universe);
         _backgroundMusic.setParameterByName("Universes Music", (int) universe);
     }
 }

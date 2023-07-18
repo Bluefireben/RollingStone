@@ -29,6 +29,7 @@ namespace TarodevController {
 
         public UniverseUI _universeUI;
         private static StateMachine StateMachine;
+        private float soundCueCooldown;
 
         void Awake()
         {
@@ -41,15 +42,16 @@ namespace TarodevController {
         }
         void Activate() =>  _active = true;
         
-        private void Update() {
+        private void Update()
+        {
+            soundCueCooldown = soundCueCooldown > Time.deltaTime ? soundCueCooldown - Time.deltaTime : 0;
+            
             if (JumpingThisFrame)
             {
                 //UI method
                 _universeUI.SwitchUniverse();
-                
-                
             }
-           
+
             if(gameManager.gamePause || gameManager.gameEnded) {
                 return;
             }
@@ -104,6 +106,7 @@ namespace TarodevController {
         [SerializeField] private Bounds _characterBounds;
         [SerializeField] private LayerMask _groundLayer;
         [SerializeField] private LayerMask _deathLayer;
+        [SerializeField] private LayerMask _soundCueLayer;
         [SerializeField] private GameObject winZone;
 
         [SerializeField] private int _detectorCount = 3;
@@ -139,7 +142,12 @@ namespace TarodevController {
                 RespawnPlayer();
             }
 
-            
+            var hit = Physics2D.Raycast(transform.position, Vector2.down, 1f, _soundCueLayer);
+            if (hit && soundCueCooldown == 0)
+            {
+                soundCueCooldown = 2.5f;
+                hit.collider.GetComponent<SoundCueTrigger>().PlayCue();
+            }
             
             if (Vector3.Distance(transform.position, winZone.transform.position) < winZone.GetComponent<BoxCollider2D>().size.x) {
                 AudioManager.audioManager.PlaySound(AudioManager.SoundType.Win);
@@ -370,6 +378,5 @@ namespace TarodevController {
         }
 
         #endregion
-
     }
 }
