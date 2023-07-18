@@ -61,8 +61,6 @@ public class AudioManager : MonoBehaviour
 
         _backgroundMusic = RuntimeManager.CreateInstance(backgroundMusic);
         _backgroundMusic.start();
-        _backgroundMusic.setParameterByName("Universes Music", 0);
-        _backgroundMusic.setParameterByName("Level Start", 1);
         _rolling = RuntimeManager.CreateInstance(rolling);
     }
 
@@ -71,6 +69,12 @@ public class AudioManager : MonoBehaviour
         _masterVol.Subscribe(Observer.Create<float>(newVal => _master.setVolume(newVal)));
         _musicVol.Subscribe(Observer.Create<float>(newVal => _music.setVolume(newVal)));
         _sfxVol.Subscribe(Observer.Create<float>(newVal => _sfx.setVolume(newVal)));
+    }
+
+    public void StartLevel()
+    {
+        _backgroundMusic.setParameterByName("Universes Music", 0);
+        _backgroundMusic.setParameterByName("Level Start", 1);
     }
 
     public void SetMasterVolume(float newVal)

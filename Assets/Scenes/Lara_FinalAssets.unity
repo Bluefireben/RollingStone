@@ -29254,6 +29254,7 @@ MonoBehaviour:
   playerInput: {fileID: 1478588029}
   gameManager: {fileID: 467342651}
   stateMachine: {fileID: 959807223}
+  universeUI: {fileID: 0}
   x: 0
   jumpPressed: 0
   jumpChanged: 1

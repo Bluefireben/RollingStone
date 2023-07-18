@@ -297,9 +297,65 @@ MonoBehaviour:
   m_GameObject: {fileID: 97661461}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fa48c4badfaf4c38b2d665d77b031e2f, type: 3}
+  m_Script: {fileID: 11500000, guid: 237a3d9d0eeefd04e83bfe42babc302e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  jumpSound:
+    Guid:
+      Data1: -1514128295
+      Data2: 1198595753
+      Data3: 1713782441
+      Data4: -707192763
+    Path: event:/jump
+  landSound:
+    Guid:
+      Data1: -191331338
+      Data2: 1267453514
+      Data3: -1676959823
+      Data4: -1088440048
+    Path: event:/landing
+  deathSound:
+    Guid:
+      Data1: 1200336522
+      Data2: 1170722068
+      Data3: -1795467389
+      Data4: -275825746
+    Path: event:/player_dies
+  loseSound:
+    Guid:
+      Data1: 295447319
+      Data2: 1165659034
+      Data3: -809457006
+      Data4: -412978034
+    Path: event:/player_loses
+  winSound:
+    Guid:
+      Data1: 508477376
+      Data2: 1260975646
+      Data3: 1626732720
+      Data4: 1118399756
+    Path: event:/player_wins
+  backgroundMusic:
+    Guid:
+      Data1: -2004691908
+      Data2: 1203955319
+      Data3: 81064078
+      Data4: -492281579
+    Path: event:/music
+  rolling:
+    Guid:
+      Data1: -1559210432
+      Data2: 1160532222
+      Data3: -60167804
+      Data4: -1080468665
+    Path: event:/rolling
+  buttonPress:
+    Guid:
+      Data1: 1343866054
+      Data2: 1281150688
+      Data3: 1705658497
+      Data4: 156798836
+    Path: event:/menu_button
 --- !u!1 &125332454
 GameObject:
   m_ObjectHideFlags: 0
@@ -1805,7 +1861,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 97661464}
-        m_TargetAssemblyTypeName: AudioSettings, Assembly-CSharp
+        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
         m_MethodName: SetMusicVolume
         m_Mode: 0
         m_Arguments:
@@ -3762,7 +3818,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 97661464}
-        m_TargetAssemblyTypeName: AudioSettings, Assembly-CSharp
+        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
         m_MethodName: SetMasterVolume
         m_Mode: 0
         m_Arguments:
@@ -4997,7 +5053,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 97661464}
-        m_TargetAssemblyTypeName: AudioSettings, Assembly-CSharp
+        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
         m_MethodName: SetSfxVolume
         m_Mode: 0
         m_Arguments:
@@ -6172,6 +6228,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 97661464}
+        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
+        m_MethodName: PressButtonSound
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1311433699
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6550,7 +6618,7 @@ MonoBehaviour:
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 97661464}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: AudioSettings, Assembly-CSharp
         m_MethodName: SetMusicVolume
         m_Mode: 0
@@ -6717,6 +6785,18 @@ MonoBehaviour:
       - m_Target: {fileID: 97661462}
         m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
         m_MethodName: QuitGame
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 97661464}
+        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
+        m_MethodName: PressButtonSound
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -7894,7 +7974,7 @@ MonoBehaviour:
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 97661464}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: AudioSettings, Assembly-CSharp
         m_MethodName: SetMasterVolume
         m_Mode: 0
@@ -8331,6 +8411,18 @@ MonoBehaviour:
       - m_Target: {fileID: 97661462}
         m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
         m_MethodName: ToggleSettings
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 97661464}
+        m_TargetAssemblyTypeName: AudioManager, Assembly-CSharp
+        m_MethodName: PressButtonSound
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -8971,7 +9063,7 @@ MonoBehaviour:
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 97661464}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: AudioSettings, Assembly-CSharp
         m_MethodName: SetSfxVolume
         m_Mode: 0

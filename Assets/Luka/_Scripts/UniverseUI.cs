@@ -162,7 +162,7 @@ public class UniverseUI : MonoBehaviour
     }
     
 
-    private void RotateTriangleClockwise()
+    public void RotateTriangleClockwise()
     {
         if (isMoving)
             return;
@@ -190,7 +190,7 @@ public class UniverseUI : MonoBehaviour
         isMoving = true;
     }
 
-    private void RotateTriangleCounterClockwise()
+    public void RotateTriangleCounterClockwise()
     {
         if (isMoving)
             return;

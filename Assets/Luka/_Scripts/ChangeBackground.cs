@@ -26,19 +26,17 @@ public class ChangeBackground : MonoBehaviour
     {
         if (isInterpolating)
         {
-           
-                timer += Time.deltaTime;
-                currentRadius = Mathf.Lerp(initialRadius, targetRadius, timer / interpolationTime);
+            timer += Time.deltaTime;
+            currentRadius = Mathf.Lerp(initialRadius, targetRadius, timer / interpolationTime);
 
-                if (timer >= interpolationTime)
-                {
-                    isInterpolating = false;
-                }
+            if (timer >= interpolationTime)
+            {
+                isInterpolating = false;
             }
+        }
 
         material.SetFloat("_Radius_X", currentRadius);
         material.SetFloat("_Radius_Y", currentRadius);
-        
     }
 
     public void StartInterpolation()
