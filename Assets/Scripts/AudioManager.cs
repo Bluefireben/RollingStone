@@ -48,10 +48,9 @@ public class AudioManager : MonoBehaviour
         
         _backgroundMusic = RuntimeManager.CreateInstance(backgroundMusic);
         _backgroundMusic.start();
-        _backgroundMusic.getPlaybackState(out var state);
-        Debug.Log(state);
-        RuntimeManager.PlayOneShot(backgroundMusic);
-        
+        _backgroundMusic.setParameterByName("Universes Music", 0);
+        _backgroundMusic.setParameterByName("Level Start", 1);
+
         //_master = RuntimeManager.GetBus("bus:/Master");
         //_music = RuntimeManager.GetBus("bus:/Master/Music");
         //_sfx = RuntimeManager.GetBus("bus:/Master/SFX");
@@ -102,7 +101,6 @@ public class AudioManager : MonoBehaviour
 
     public void PlaySoundCue(Universe universe)
     {
-        Debug.Log("Playing soundCue: " + universe);
         var param = universe switch
         {
             Universe.Clouds => "CloudCue",
@@ -123,7 +121,6 @@ public class AudioManager : MonoBehaviour
     public void SetBackgroundMusic(Universe universe)
     {
         _lowPassFilter = universe == Universe.Water;
-        Debug.Log("Music set to: " + universe);
         _backgroundMusic.setParameterByName("Universes Music", (int) universe);
     }
 }

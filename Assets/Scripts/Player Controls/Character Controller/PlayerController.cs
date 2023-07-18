@@ -59,7 +59,8 @@ namespace TarodevController {
             if (LandingThisFrame) {
                 // Store the position of the last platform the player stood on
                 AudioManager.audioManager.PlaySound(AudioManager.SoundType.Land);
-                if (Physics2D.Raycast(transform.position, Vector2.down, 1f, _groundLayer).collider.gameObject.GetComponent<Platform>().myUniverses.Count == 3)
+                var hit = Physics2D.Raycast(transform.position, Vector2.down, 1f, _groundLayer);
+                if (hit && hit.collider.gameObject.GetComponent<Platform>().myUniverses.Count == 3)
                 {
                     _lastPlatformPosition = transform.position;
                 }
