@@ -45,15 +45,6 @@ public class UniverseUI : MonoBehaviour
 
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.E))
-        {
-            RotateTriangleClockwise();
-        }
-        else if (Input.GetKeyDown(KeyCode.Q))
-        {
-            RotateTriangleCounterClockwise();
-        }
-
         if (isMoving)
         {
             movementTimer += Time.deltaTime;
