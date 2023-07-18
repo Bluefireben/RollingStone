@@ -517,7 +517,7 @@ MonoBehaviour:
   Plugins: []
   MasterBanks: []
   Banks:
-  - Roling_Stone_Fmod_Master_V2
+  - Roling_Stone_Fmod_Master_V3
   BanksToLoad: []
   LiveUpdatePort: 9264
   EnableMemoryTracking: 0
