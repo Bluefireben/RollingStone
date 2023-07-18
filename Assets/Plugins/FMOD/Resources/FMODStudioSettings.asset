@@ -493,7 +493,7 @@ MonoBehaviour:
   switchSettingsMigration: 1
   HasSourceProject: 0
   HasPlatforms: 0
-  sourceProjectPath: Fmod/Universes TUM/Universes TUM.fspro
+  sourceProjectPath: Fmod/RollingStone/RollingStone.fspro
   sourceBankPath: Fmod
   sourceBankPathUnformatted: 
   BankRefreshCooldown: 5
