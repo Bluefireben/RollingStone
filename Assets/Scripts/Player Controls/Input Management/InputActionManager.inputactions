@@ -134,7 +134,7 @@
                 {
                     "name": "negative",
                     "id": "1cac5db3-a9ba-45c4-ae65-0e7319414fac",
-                    "path": "<Keyboard>/s",
+                    "path": "<Keyboard>/q",
                     "interactions": "",
                     "processors": "",
                     "groups": "Keyboard Control Scheme",
@@ -145,7 +145,7 @@
                 {
                     "name": "positive",
                     "id": "1453f4b1-af07-4f82-8df7-f06e3703a4ce",
-                    "path": "<Keyboard>/w",
+                    "path": "<Keyboard>/e",
                     "interactions": "",
                     "processors": "",
                     "groups": "Keyboard Control Scheme",
