@@ -1,9 +1,12 @@
 ﻿using System;
 using System.Collections;
+using FMOD;
 using FMOD.Studio;
 using FMODUnity;
 using UniRx;
 using UnityEngine;
+using UnityEngine.InputSystem.LowLevel;
+using Debug = UnityEngine.Debug;
 using STOP_MODE = FMOD.Studio.STOP_MODE;
 
 public class AudioManager : MonoBehaviour
@@ -38,8 +41,8 @@ public class AudioManager : MonoBehaviour
     private Bus _sfx;
 
     private readonly ReactiveProperty<float> _masterVol = new(1f);
-    private readonly ReactiveProperty<float> _musicVol = new(0.5f);
-    private readonly ReactiveProperty<float> _sfxVol = new(0.5f);
+    private readonly ReactiveProperty<float> _musicVol = new(1f);
+    private readonly ReactiveProperty<float> _sfxVol = new(1f);
 
     private void Awake()
     {
@@ -49,26 +52,23 @@ public class AudioManager : MonoBehaviour
         }
 
         audioManager = this;
-        
+
+        RuntimeManager.StudioSystem.getBankList(out Bank[] loadedBanks);
+        loadedBanks[0].getBusList(out var myBuses);
+        _master = myBuses[7];
+        _music = myBuses[5];
+        _sfx = myBuses[4];
+
         _backgroundMusic = RuntimeManager.CreateInstance(backgroundMusic);
         _backgroundMusic.start();
         _backgroundMusic.setParameterByName("Universes Music", 0);
         _backgroundMusic.setParameterByName("Level Start", 1);
         _rolling = RuntimeManager.CreateInstance(rolling);
-        
-        
-        _master = RuntimeManager.GetBus("bus:/Master");
-        _music = RuntimeManager.GetBus("bus:/Master/Music Bus");
-        _sfx = RuntimeManager.GetBus("bus:/Master/SFX Bus");
     }
 
     private void Start()
     {
-        _masterVol.Subscribe(Observer.Create<float>(newVal =>
-        {
-            Debug.Log("New mastervolume: " + newVal);
-            _master.setVolume(newVal);
-        }));
+        _masterVol.Subscribe(Observer.Create<float>(newVal => _master.setVolume(newVal)));
         _musicVol.Subscribe(Observer.Create<float>(newVal => _music.setVolume(newVal)));
         _sfxVol.Subscribe(Observer.Create<float>(newVal => _sfx.setVolume(newVal)));
     }
