@@ -2,7 +2,6 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 namespace TarodevController {
     /// PlayerController script adapted from Tarodev's free 2D player controller

@@ -113,7 +113,6 @@ public class AudioManager : MonoBehaviour
     {
         if (UniverseManager.GetCurUniverse() == universe)
         {
-            Debug.Log("SoundCue suppressed");
             return;
         }
         var param = universe switch
@@ -124,7 +123,6 @@ public class AudioManager : MonoBehaviour
             _ => throw new ArgumentOutOfRangeException("Invalid enum given: " + universe)
         };
         _backgroundMusic.setParameterByName(param, 1);
-        Debug.Log("SoundCue started: " + param);
         StartCoroutine(StopCue(param));
     }
 
