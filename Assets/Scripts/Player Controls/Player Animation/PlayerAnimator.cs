@@ -10,7 +10,7 @@ namespace TarodevController {
         
         void FixedUpdate() {
             //transform.Rotate(0f, 0f, animationSpeedMultiplier * -player._currentHorizontalSpeed);
-            animator.SetFloat("speedMultiplier", -(player._currentHorizontalSpeed/13));
+            animator.SetFloat("speedMultiplier", (player._currentHorizontalSpeed/13));
         }
     }
 }
