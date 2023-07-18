@@ -24,7 +24,7 @@ public class AudioManager : MonoBehaviour
     [SerializeField] private EventReference loseSound;
     [SerializeField] private EventReference winSound;
     [SerializeField] private EventReference backgroundMusic;
-    
+
     private EventInstance _backgroundMusic;
 
     private bool _lowPassFilter;
@@ -124,7 +124,12 @@ public class AudioManager : MonoBehaviour
 
     public void SetBackgroundMusic(Universe universe)
     {
-        _lowPassFilter = universe == Universe.Water;
+        RuntimeManager.StudioSystem.setParameterByName("Low Pass", universe == Universe.Water ? 1 : 0);
         _backgroundMusic.setParameterByName("Universes Music", (int) universe);
+    }
+
+    public void ResetMusic()
+    {
+        _backgroundMusic.setParameterByName("Level Start", 0);
     }
 }

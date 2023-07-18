@@ -88,6 +88,7 @@ public class GameManager : MonoBehaviour
     {
         gameEnded = true;
         winScreenUI?.SetActive(true);
+        AudioManager.audioManager.ResetMusic();
         StartCoroutine(WaitBeforeQuit());
     }
 
@@ -95,6 +96,7 @@ public class GameManager : MonoBehaviour
     {
         gameEnded = true;
         loseScreenUI?.SetActive(true);
+        AudioManager.audioManager.ResetMusic();
         StartCoroutine(WaitBeforeQuit());
     }
 
