@@ -29,7 +29,8 @@ namespace TarodevController {
 
         public UniverseUI _universeUI;
         private static StateMachine StateMachine;
-        private float soundCueCooldown;
+        private float _soundCueCooldown;
+        private bool _isRolling;
 
         void Awake()
         {
@@ -44,11 +45,22 @@ namespace TarodevController {
         
         private void Update()
         {
-            soundCueCooldown = soundCueCooldown > Time.deltaTime ? soundCueCooldown - Time.deltaTime : 0;
+            _soundCueCooldown = _soundCueCooldown > Time.deltaTime ? _soundCueCooldown - Time.deltaTime : 0;
+            if (Velocity.x != 0 && Grounded && !_isRolling)
+            {
+                _isRolling = true;
+                AudioManager.audioManager.StartRolling();
+            } else if (!Grounded && _isRolling||(Velocity.x == 0 && _isRolling))
+            {
+                _isRolling = false;
+                AudioManager.audioManager.StopRolling();
+            }
+            
             
             if (JumpingThisFrame)
             {
                 //UI method
+                AudioManager.audioManager.PlaySound(AudioManager.SoundType.Jump);
                 _universeUI.SwitchUniverse();
             }
 
@@ -144,9 +156,9 @@ namespace TarodevController {
             }
 
             var hit = Physics2D.Raycast(transform.position, Vector2.down, 1f, _soundCueLayer);
-            if (hit && soundCueCooldown == 0)
+            if (hit && _soundCueCooldown == 0)
             {
-                soundCueCooldown = 2.5f;
+                _soundCueCooldown = 4.5f;
                 hit.collider.GetComponent<SoundCueTrigger>().PlayCue();
             }
             

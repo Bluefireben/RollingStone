@@ -494,7 +494,7 @@ MonoBehaviour:
   HasSourceProject: 0
   HasPlatforms: 0
   sourceProjectPath: Fmod/Universes TUM/Universes TUM.fspro
-  sourceBankPath: Fmod
+  sourceBankPath: Fmod/Banks
   sourceBankPathUnformatted: 
   BankRefreshCooldown: 5
   ShowBankRefreshWindow: 1
@@ -518,8 +518,6 @@ MonoBehaviour:
   MasterBanks: []
   Banks:
   - Roling_Stone_Fmod_Master_V2
-  - RS Game Sound Master Build V1 (placeholder)
-  - RS_Game_Sound_Master_Build_V1__placeholder_
   BanksToLoad: []
   LiveUpdatePort: 9264
   EnableMemoryTracking: 0

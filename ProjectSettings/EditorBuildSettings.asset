@@ -8,13 +8,16 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/MainMenu.unity
     guid: 2cda990e2423bbf4892e6590ba056729
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/Luka.unity
-    guid: 4aef164cb4f6ab242a349e6aa3d20128
-  - enabled: 1
+    guid: 9d15eda94461ddf4784d6bac565e933b
+  - enabled: 0
     path: Assets/Scenes/Lara.unity
     guid: 73cce114cbeae9d4e8f18d3bddd9ca16
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/Sascha.unity
     guid: fdcf4c803e68daf40a1fb89a1f644f46
+  - enabled: 1
+    path: Assets/Scenes/Lara_FinalAssets.unity
+    guid: c9080721b94e36b498928c9f8fb764ee
   m_configObjects: {}

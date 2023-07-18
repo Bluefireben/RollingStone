@@ -4,6 +4,7 @@ using FMOD.Studio;
 using FMODUnity;
 using UniRx;
 using UnityEngine;
+using STOP_MODE = FMOD.Studio.STOP_MODE;
 
 public class AudioManager : MonoBehaviour
 {
@@ -24,8 +25,10 @@ public class AudioManager : MonoBehaviour
     [SerializeField] private EventReference loseSound;
     [SerializeField] private EventReference winSound;
     [SerializeField] private EventReference backgroundMusic;
+    [SerializeField] private EventReference rolling;
 
     private EventInstance _backgroundMusic;
+    private EventInstance _rolling;
 
     private bool _lowPassFilter;
 
@@ -50,17 +53,19 @@ public class AudioManager : MonoBehaviour
         _backgroundMusic.start();
         _backgroundMusic.setParameterByName("Universes Music", 0);
         _backgroundMusic.setParameterByName("Level Start", 1);
-
-        //_master = RuntimeManager.GetBus("bus:/Master");
-        //_music = RuntimeManager.GetBus("bus:/Master/Music");
-        //_sfx = RuntimeManager.GetBus("bus:/Master/SFX");
+        _rolling = RuntimeManager.CreateInstance(rolling);
+        
+        
+        _master = RuntimeManager.GetBus("bus:/Master");
+        _music = RuntimeManager.GetBus("bus:/Master/Music");
+        _sfx = RuntimeManager.GetBus("bus:/Master/SFX");
     }
 
     private void Start()
     {
-        //_masterVol.Subscribe(Observer.Create<float>(newVal => _master.setVolume(newVal)));
-        //_musicVol.Subscribe(Observer.Create<float>(newVal => _music.setVolume(newVal)));
-        //_sfxVol.Subscribe(Observer.Create<float>(newVal => _sfx.setVolume(newVal)));
+        _masterVol.Subscribe(Observer.Create<float>(newVal => _master.setVolume(newVal)));
+        _musicVol.Subscribe(Observer.Create<float>(newVal => _music.setVolume(newVal)));
+        _sfxVol.Subscribe(Observer.Create<float>(newVal => _sfx.setVolume(newVal)));
     }
 
     public void SetMasterVolume(float newVal)
@@ -103,16 +108,18 @@ public class AudioManager : MonoBehaviour
     {
         if (UniverseManager.GetCurUniverse() == universe)
         {
+            Debug.Log("SoundCue suppressed");
             return;
         }
         var param = universe switch
         {
-            Universe.Clouds => "CloudCue",
-            Universe.Water => "WaterCue",
-            Universe.Fire => "FireCue",
+            Universe.Clouds => "Cloud Cue",
+            Universe.Water => "Water Cue",
+            Universe.Fire => "Fire Cue",
             _ => throw new ArgumentOutOfRangeException("Invalid enum given: " + universe)
         };
         _backgroundMusic.setParameterByName(param, 1);
+        Debug.Log("SoundCue started: " + param);
         StartCoroutine(StopCue(param));
     }
 
@@ -131,5 +138,15 @@ public class AudioManager : MonoBehaviour
     public void ResetMusic()
     {
         _backgroundMusic.setParameterByName("Level Start", 0);
+    }
+    
+    public void StartRolling()
+    {
+        _rolling.start();
+    }
+
+    public void StopRolling()
+    {
+        _rolling.stop(STOP_MODE.ALLOWFADEOUT);
     }
 }

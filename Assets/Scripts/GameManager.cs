@@ -71,7 +71,7 @@ public class GameManager : MonoBehaviour
 
     public void StartGame()
     {
-        SceneManager.LoadScene("Lara", LoadSceneMode.Single);
+        SceneManager.LoadScene("Lara_FinalAssets", LoadSceneMode.Single);
     }
 
     public void QuitGame()
