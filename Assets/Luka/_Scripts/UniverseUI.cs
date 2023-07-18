@@ -69,14 +69,14 @@ public class UniverseUI : MonoBehaviour
     {
 
 
-        if (Input.GetKeyDown(KeyCode.E))
-        {
-            RotateTriangleClockwise();
-        }
-        else if (Input.GetKeyDown(KeyCode.Q))
-        {
-            RotateTriangleCounterClockwise();
-        }
+        // if (Input.GetKeyDown(KeyCode.E))
+        // {
+        //     RotateTriangleClockwise();
+        // }
+        // else if (Input.GetKeyDown(KeyCode.Q))
+        // {
+        //     RotateTriangleCounterClockwise();
+        // }
 
         if (isMoving)
         {
@@ -205,7 +205,7 @@ public class UniverseUI : MonoBehaviour
     }
     
 
-    private void RotateTriangleClockwise()
+    public void RotateTriangleClockwise()
     {
         if (isMoving)
             return;
@@ -271,7 +271,7 @@ public class UniverseUI : MonoBehaviour
         UpdateUI();
     }
 
-    private void RotateTriangleCounterClockwise()
+    public void RotateTriangleCounterClockwise()
     {
         if (isMoving)
             return;

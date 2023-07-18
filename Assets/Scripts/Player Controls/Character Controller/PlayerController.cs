@@ -87,8 +87,7 @@ namespace TarodevController {
             RunCollisionChecks();
         }
 
-        private void FixedUpdate()
-        {
+        void FixedUpdate() {
             CalculateWalk(); // Horizontal movement
             CalculateJumpApex(); // Affects fall speed, so calculate before gravity
             CalculateGravity(); // Vertical movement
@@ -96,7 +95,6 @@ namespace TarodevController {
 
             MoveCharacter(); // Actually perform the axis movement
         }
-
 
         #region Gather Input
 

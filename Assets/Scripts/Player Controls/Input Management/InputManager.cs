@@ -11,6 +11,7 @@ public class InputManager : MonoBehaviour {
     // game management components
     [SerializeField] private GameManager gameManager;
     [SerializeField] private StateMachine stateMachine;
+    [SerializeField] private UniverseUI universeUI;
 
     public float x = 0;
     public bool jumpPressed = false;
@@ -26,8 +27,11 @@ public class InputManager : MonoBehaviour {
     }
 
     void OnSwitchUniverse(InputValue value) {
-        UniverseCalculation((int)value.Get<float>());
-        stateMachine.SetUniverse(universe);
+        if(value.Get<float>()>0) {
+            universeUI.RotateTriangleClockwise();
+        } else {
+            universeUI.RotateTriangleCounterClockwise();
+        }
     }
 
     void OnPauseGame() {
@@ -36,17 +40,5 @@ public class InputManager : MonoBehaviour {
 
     void OnResumeGame() {
         gameManager.ResumeGame();
-    }
-
-    //move this calculation to state machine script!
-    private void UniverseCalculation(int toUniverse) {
-        universe += toUniverse;
-
-        if(universe >= 3) {
-            universe = 0;
-        } 
-        if(universe <= -1) {
-            universe = 2;
-        }
     }
 }
