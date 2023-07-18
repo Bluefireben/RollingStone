@@ -1,7 +1,5 @@
 using UnityEngine;
 using UnityEngine.UI;
-using System;
-using TarodevController;
 
 public class UniverseUI : MonoBehaviour
 {
@@ -45,30 +43,8 @@ public class UniverseUI : MonoBehaviour
         lavaColor = new Color(238, 95, 39, 0);
     }
 
-    private void Start()
-    {
-        UpdateUI();
-    }
-
-    public void ChangeUniverse(int newUniverseIndex)
-    {
-        if (isMoving)
-            return;
-
-        currentUniverseIndex = newUniverseIndex;
-        nextUniverseIndex = (currentUniverseIndex + 1) % universeIcons.Length;
-        previousUniverseIndex = (currentUniverseIndex + universeIcons.Length - 1) % universeIcons.Length;
-
-        targetPosition = iconPositions[currentUniverseIndex].position;
-        isMoving = true;
-
-        UpdateUI();
-    }
-    
     private void Update()
     {
-
-
         if (Input.GetKeyDown(KeyCode.E))
         {
             RotateTriangleClockwise();
@@ -94,14 +70,11 @@ public class UniverseUI : MonoBehaviour
             }
         }
     }
-
-
+    
     public void SwitchUniverse()
     {
         //set color of particle circle material
         Material particleMat = circleController.GetComponentInChildren<ParticleSystemRenderer>().material;
-        //particleMat.SetColor();
-        
         
         switch ((int)StateMachine.curUniverse.Value)
         {
@@ -113,7 +86,6 @@ public class UniverseUI : MonoBehaviour
                     backgroundMaterial = materials[0];
                     StateMachine.SetUniverse(1);
                     particleMat.SetColor("_Color", waterColor);
-
                 }
 
                 else if (previousUniverseIndex == 0)
@@ -122,12 +94,10 @@ public class UniverseUI : MonoBehaviour
                     backgroundMaterial = materials[3];
                     StateMachine.SetUniverse(2);
                     particleMat.SetColor("_Color", lavaColor);
-
                 }
                 else
                 {
                     return;
-
                 }
 
                 break;
@@ -138,9 +108,6 @@ public class UniverseUI : MonoBehaviour
                     backgroundMaterial = materials[5];
                     StateMachine.SetUniverse(0);
                     particleMat.SetColor("_Color", airColor);
-
-
-
                 }
 
                 else if (previousUniverseIndex == 0)
@@ -149,9 +116,6 @@ public class UniverseUI : MonoBehaviour
                     backgroundMaterial = materials[1];
                     StateMachine.SetUniverse(2);
                     particleMat.SetColor("_Color", lavaColor);
-
-
-
                 }
                 else
                 {
@@ -167,9 +131,6 @@ public class UniverseUI : MonoBehaviour
                     backgroundMaterial = materials[2];
                     StateMachine.SetUniverse(0);
                     particleMat.SetColor("_Color", airColor);
-
-
-
                 }
 
                 else if (nextUniverseIndex == 0)
@@ -178,21 +139,17 @@ public class UniverseUI : MonoBehaviour
                     backgroundMaterial = materials[4];
                     StateMachine.SetUniverse(1);
                     particleMat.SetColor("_Color", waterColor);
-
                 }
                 else
                 {
                     return;
-
                 }
-
                 break;
             
             default:
                 backgroundMaterial = new Material(Shader.Find("Standard"));
                 break;
         }
-        
         
         GameObject.Find("Main Camera (1)").transform.Find("img").GetComponent<Renderer>().material = backgroundMaterial;
         interpolateRadius.material = backgroundMaterial;
@@ -231,44 +188,6 @@ public class UniverseUI : MonoBehaviour
 
         targetPosition = iconPositions[currentUniverseIndex].position;
         isMoving = true;
-
-        Material material;
-
-
-        //set color of particle circle material
-        //Material particleMat = circleController.GetComponent<ParticleSystemRenderer>().material;
-        //particleMat.SetColor();
-        
-       //switch ((int)StateMachine.curUniverse.Value)
-       //{
-       //    //Clouds, Water, Fire
-       //    case 0:
-       //        material = materials[3];
-       //        break;
-       //    case 1:
-       //        material = materials[4];
-       //        break;
-       //    case 2:
-       //        material = materials[5];
-       //        break;
-       //    default:
-       //        material = new Material(Shader.Find("Standard"));
-       //        break;
-       //}
-
-
-       //
-       //GameObject.Find("Main Camera (1)").transform.Find("img").GetComponent<Renderer>().material = material;
-       //interpolateRadius.material = material;
-
-      
-
-       //circleController.StartExpanding();
-
-       //interpolateRadius.isInterpolating = false;
-       //interpolateRadius.StartInterpolation();
-
-        UpdateUI();
     }
 
     private void RotateTriangleCounterClockwise()
@@ -291,53 +210,13 @@ public class UniverseUI : MonoBehaviour
 
         targetPosition = iconPositions[currentUniverseIndex].position;
         isMoving = true;
-
-        Material material;
-
-
-
-       // switch (currentUniverseIndex)
-       // { //Clouds, Water, Fire
-       //     case 0:
-       //         material = materials[0];
-       //         break;
-       //     case 1:
-       //         material = materials[1];
-       //         break;
-       //     case 2:
-       //         material = materials[2];
-       //         break;
-       //     default:
-       //         material = new Material(Shader.Find("Standard"));
-       //         break;
-       // }
-       // 
-       // GameObject.Find("Main Camera (1)").transform.Find("img").GetComponent<Renderer>().material = material;
-       // interpolateRadius.material = material;
-       // 
-       // interpolateRadius.isInterpolating = false;
-//
-       // interpolateRadius.StartInterpolation();
-       // circleController.StartExpanding();
-//
-        
-        UpdateUI();
     }
 
     private void MoveIcon(RawImage icon, Vector3 targetPosition, float t)
     {
         icon.rectTransform.position = Vector3.Lerp(icon.rectTransform.position, targetPosition, t);
     }
-    
-    
 
-    private void UpdateUI()
-    {
-        currentUniverseIcon.GetComponent<Image>().sprite = Sprite.Create(universeIcons[currentUniverseIndex], new Rect(0, 0, universeIcons[currentUniverseIndex].width, universeIcons[currentUniverseIndex].height), Vector2.one * 0.5f);
-        nextUniverseIcon.GetComponent<Image>().sprite = Sprite.Create(universeIcons[nextUniverseIndex], new Rect(0, 0, universeIcons[nextUniverseIndex].width, universeIcons[nextUniverseIndex].height), Vector2.one * 0.5f);
-        previousUniverseIcon.GetComponent<Image>().sprite = Sprite.Create(universeIcons[previousUniverseIndex], new Rect(0, 0, universeIcons[previousUniverseIndex].width, universeIcons[previousUniverseIndex].height), Vector2.one * 0.5f);
-    }
-    
     private void OnDrawGizmosSelected()
     {
         Gizmos.color = Color.red;
