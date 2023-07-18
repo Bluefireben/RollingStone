@@ -6914,6 +6914,13 @@ MonoBehaviour:
       Data3: -60167804
       Data4: -1080468665
     Path: event:/rolling
+  buttonPress:
+    Guid:
+      Data1: 1343866054
+      Data2: 1281150688
+      Data3: 1705658497
+      Data4: 156798836
+    Path: event:/menu_button
 --- !u!1 &473831126
 GameObject:
   m_ObjectHideFlags: 0
