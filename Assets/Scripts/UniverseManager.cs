@@ -8,4 +8,9 @@ public static class UniverseManager
     {
         gameObject.SetActive(StateMachine.GetUniverse() == universeOfObject);
     }
+
+    public static Universe GetCurUniverse()
+    {
+        return StateMachine.GetUniverse();
+    }
 }

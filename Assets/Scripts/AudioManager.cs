@@ -101,6 +101,10 @@ public class AudioManager : MonoBehaviour
 
     public void PlaySoundCue(Universe universe)
     {
+        if (UniverseManager.GetCurUniverse() == universe)
+        {
+            return;
+        }
         var param = universe switch
         {
             Universe.Clouds => "CloudCue",
