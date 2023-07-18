@@ -493,7 +493,7 @@ MonoBehaviour:
   switchSettingsMigration: 1
   HasSourceProject: 0
   HasPlatforms: 0
-  sourceProjectPath: Fmod/RollingStone/RollingStone.fspro
+  sourceProjectPath: Fmod/Universes TUM/Universes TUM.fspro
   sourceBankPath: Fmod
   sourceBankPathUnformatted: 
   BankRefreshCooldown: 5
@@ -517,6 +517,7 @@ MonoBehaviour:
   Plugins: []
   MasterBanks: []
   Banks:
+  - Roling_Stone_Fmod_Master_V2
   - RS Game Sound Master Build V1 (placeholder)
   - RS_Game_Sound_Master_Build_V1__placeholder_
   BanksToLoad: []
