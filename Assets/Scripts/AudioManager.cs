@@ -26,6 +26,7 @@ public class AudioManager : MonoBehaviour
     [SerializeField] private EventReference winSound;
     [SerializeField] private EventReference backgroundMusic;
     [SerializeField] private EventReference rolling;
+    [SerializeField] private EventReference buttonPress;
 
     private EventInstance _backgroundMusic;
     private EventInstance _rolling;
@@ -148,5 +149,10 @@ public class AudioManager : MonoBehaviour
     public void StopRolling()
     {
         _rolling.stop(STOP_MODE.ALLOWFADEOUT);
+    }
+
+    public void PressButtonSound()
+    {
+        RuntimeManager.PlayOneShot(buttonPress);
     }
 }
