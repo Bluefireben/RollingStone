@@ -46,19 +46,18 @@ namespace TarodevController {
         private void Update()
         {
             _soundCueCooldown = _soundCueCooldown > Time.deltaTime ? _soundCueCooldown - Time.deltaTime : 0;
-            if (Velocity.x != 0 && Grounded && !_isRolling)
-            {
+            bool movingSideways = (transform.position - _lastPosition).x != 0;
+
+            if (movingSideways && Grounded && !_isRolling) {
                 _isRolling = true;
                 AudioManager.audioManager.StartRolling();
-            } else if (!Grounded && _isRolling||(Velocity.x == 0 && _isRolling))
-            {
+            } else if (!Grounded && _isRolling||(!movingSideways && _isRolling)) {
                 _isRolling = false;
                 AudioManager.audioManager.StopRolling();
             }
             
             
-            if (JumpingThisFrame)
-            {
+            if (JumpingThisFrame) {
                 //UI method
                 AudioManager.audioManager.PlaySound(AudioManager.SoundType.Jump);
                 _universeUI.SwitchUniverse();
@@ -72,19 +71,22 @@ namespace TarodevController {
                 // Store the position of the last platform the player stood on
                 AudioManager.audioManager.PlaySound(AudioManager.SoundType.Land);
                 var hit = Physics2D.Raycast(transform.position, Vector2.down, 1f, _groundLayer);
-                if (hit && hit.collider.gameObject.GetComponent<Platform>().myUniverses.Count == 3)
-                {
+                if (hit && hit.collider.gameObject.GetComponent<Platform>().myUniverses.Count == 3) {
                     _lastPlatformPosition = transform.position;
                 }
             }
             
             if(!_active) return;
-            // Calculate velocity
-            Velocity = (transform.position - _lastPosition) / Time.deltaTime;
+            
             _lastPosition = transform.position;
 
             GatherInput();
             RunCollisionChecks();
+        }
+
+        void FixedUpdate() {
+            // Calculate velocity
+            Velocity = (transform.position - _lastPosition) / Time.fixedDeltaTime;
 
             CalculateWalk(); // Horizontal movement
             CalculateJumpApex(); // Affects fall speed, so calculate before gravity
@@ -92,10 +94,6 @@ namespace TarodevController {
             CalculateJump(); // Possibly overrides vertical
 
             MoveCharacter(); // Actually perform the axis movement
-        }
-
-        void FixedUpdate() {
-            
         }
 
         #region Gather Input
@@ -254,17 +252,17 @@ namespace TarodevController {
         private void CalculateWalk() {
             if (Input.X != 0) {
                 // Set horizontal move speed
-                _currentHorizontalSpeed += Input.X * _acceleration * Time.deltaTime;
+                _currentHorizontalSpeed += Input.X * _acceleration * Time.fixedDeltaTime;
 
                 // clamped by max frame movement
                 _currentHorizontalSpeed = Mathf.Clamp(_currentHorizontalSpeed, -_moveClamp, _moveClamp);
 
                 // Apply bonus at the apex of a jump
                 var apexBonus = Mathf.Sign(Input.X) * _apexBonus * _apexPoint;
-                _currentHorizontalSpeed += apexBonus * Time.deltaTime;
+                _currentHorizontalSpeed += apexBonus * Time.fixedDeltaTime;
             } else {
                 // No input. Let's slow the character down
-                _currentHorizontalSpeed = Mathf.MoveTowards(_currentHorizontalSpeed, 0, _deAcceleration * Time.deltaTime);
+                _currentHorizontalSpeed = Mathf.MoveTowards(_currentHorizontalSpeed, 0, _deAcceleration * Time.fixedDeltaTime);
             }
 
             if (_currentHorizontalSpeed > 0 && _colRight || _currentHorizontalSpeed < 0 && _colLeft) {
@@ -293,7 +291,7 @@ namespace TarodevController {
                 var fallSpeed = _endedJumpEarly && _currentVerticalSpeed > 0 ? _fallSpeed * _jumpEndEarlyGravityModifier : _fallSpeed;
 
                 // Fall
-                _currentVerticalSpeed -= fallSpeed * Time.deltaTime;
+                _currentVerticalSpeed -= fallSpeed * Time.fixedDeltaTime;
 
                 // Clamp
                 if (_currentVerticalSpeed < _fallClamp) _currentVerticalSpeed = _fallClamp;
@@ -359,7 +357,7 @@ namespace TarodevController {
         private void MoveCharacter() {
             var pos = transform.position;
             RawMovement = new Vector3(_currentHorizontalSpeed, _currentVerticalSpeed); // Used externally
-            var move = RawMovement * Time.deltaTime;
+            var move = RawMovement * Time.fixedDeltaTime;
             var furthestPoint = pos + move;
 
             // check furthest movement. If nothing hit, move and don't do extra checks
