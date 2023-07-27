@@ -17,6 +17,11 @@ public class InputManager : MonoBehaviour {
     public bool jumpPressed = false;
     public bool jumpChanged = false;
     public int universe = 0;
+
+    void Awake() {
+        universeUI = GameObject.Find("ElementUI").GetComponent<UniverseUI>();
+    }
+
     void OnRoll(InputValue value) {
         x = value.Get<float>();
     }

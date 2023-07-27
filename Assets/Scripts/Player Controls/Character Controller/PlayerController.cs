@@ -38,6 +38,8 @@ namespace TarodevController {
 
             gameManager = GameObject.Find("GameManager").GetComponent<GameManager>();
 
+            _universeUI = GameObject.Find("ElementUI").GetComponent<UniverseUI>();
+
             Invoke(nameof(Activate), 0.5f);
             playerHealth = GameObject.Find("HealthManager").GetComponent<HealthManager>();
         }
@@ -45,6 +47,10 @@ namespace TarodevController {
         
         private void Update()
         {
+            if(gameManager.gamePause || gameManager.gameEnded) {
+                return;
+            }
+
             _soundCueCooldown = _soundCueCooldown > Time.deltaTime ? _soundCueCooldown - Time.deltaTime : 0;
             bool movingSideways = (transform.position - _lastPosition).x != 0;
 
@@ -63,9 +69,7 @@ namespace TarodevController {
                 _universeUI.SwitchUniverse();
             }
 
-            if(gameManager.gamePause || gameManager.gameEnded) {
-                return;
-            }
+            
             
             if (LandingThisFrame) {
                 // Store the position of the last platform the player stood on

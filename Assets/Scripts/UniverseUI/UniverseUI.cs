@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.UI;
+using System.Collections;
 
 public class UniverseUI : MonoBehaviour
 {
@@ -26,57 +27,36 @@ public class UniverseUI : MonoBehaviour
     public ChangeBackground interpolateRadius;
     public CircleController circleController;
 
-    Color waterColor;
-    Color airColor;
-    Color lavaColor;
+    Color waterColor = new Color(96, 177, 178, 1);
+    Color airColor = new Color(206, 150, 190, 1);
+    Color lavaColor = new Color(238, 95, 39, 1);
 
-    private static StateMachine StateMachine;
-    private Squiggle _squiggle;
+    [SerializeField] private StateMachine StateMachine;
+    public Squiggle _squiggle;
 
     private void Awake()
     {
         backgroundMaterial = new Material(Shader.Find("Standard"));
         StateMachine = GameObject.Find("StateMachine").GetComponent<StateMachine>();
         _squiggle = GameObject.Find("Main Camera (1)").GetComponentInChildren<Squiggle>();
-        waterColor = new Color(96, 177, 178, 0);
-        airColor = new Color(206, 150, 190, 0);
-        lavaColor = new Color(238, 95, 39, 0);
     }
 
-    private void Update()
-    {
-        if (isMoving)
-        {
-            movementTimer += Time.deltaTime;
-            float t = Mathf.Clamp01(movementTimer / movementTime);
-
-            MoveIcon(currentUniverseIcon, targetPosition, t);
-            MoveIcon(nextUniverseIcon, iconPositions[nextUniverseIndex].position, t);
-            MoveIcon(previousUniverseIcon, iconPositions[previousUniverseIndex].position, t);
-
-            if (t >= 1.0f)
-            {
-                isMoving = false;
-                movementTimer = 0.0f;
-            }
-        }
-    }
     
     public void SwitchUniverse()
     {
         //set color of particle circle material
-        Material particleMat = circleController.GetComponentInChildren<ParticleSystemRenderer>().material;
+        // Material particleMat = circleController.GetComponentInChildren<ParticleSystemRenderer>().material;
         
-        switch ((int)StateMachine.curUniverse.Value)
+        switch (StateMachine.GetUniverse())
         {
             //Clouds, Water, Fire
-            case 0:
+            case Universe.Clouds:
                 if (nextUniverseIndex == 0)
                 {
                     //cloud to water
                     backgroundMaterial = materials[0];
                     StateMachine.SetUniverse(1);
-                    particleMat.SetColor("_Color", waterColor);
+                    // particleMat.SetColor("_Color", waterColor);
                 }
 
                 else if (previousUniverseIndex == 0)
@@ -84,7 +64,7 @@ public class UniverseUI : MonoBehaviour
                     //cloud to fire
                     backgroundMaterial = materials[3];
                     StateMachine.SetUniverse(2);
-                    particleMat.SetColor("_Color", lavaColor);
+                    // particleMat.SetColor("_Color", lavaColor);
                 }
                 else
                 {
@@ -92,13 +72,13 @@ public class UniverseUI : MonoBehaviour
                 }
 
                 break;
-            case 1:
+            case Universe.Water:
                 if (currentUniverseIndex == 0)
                 {
                     //water to cloud
                     backgroundMaterial = materials[5];
                     StateMachine.SetUniverse(0);
-                    particleMat.SetColor("_Color", airColor);
+                    // particleMat.SetColor("_Color", airColor);
                 }
 
                 else if (previousUniverseIndex == 0)
@@ -106,7 +86,7 @@ public class UniverseUI : MonoBehaviour
                     //water to fire
                     backgroundMaterial = materials[1];
                     StateMachine.SetUniverse(2);
-                    particleMat.SetColor("_Color", lavaColor);
+                    // particleMat.SetColor("_Color", lavaColor);
                 }
                 else
                 {
@@ -115,13 +95,13 @@ public class UniverseUI : MonoBehaviour
                 }
 
                 break;
-            case 2:
+            case Universe.Fire:
                 if (currentUniverseIndex == 0)
                 {
                     //fire to cloud
                     backgroundMaterial = materials[2];
                     StateMachine.SetUniverse(0);
-                    particleMat.SetColor("_Color", airColor);
+                    // particleMat.SetColor("_Color", airColor);
                 }
 
                 else if (nextUniverseIndex == 0)
@@ -129,7 +109,7 @@ public class UniverseUI : MonoBehaviour
                     //fire to water
                     backgroundMaterial = materials[4];
                     StateMachine.SetUniverse(1);
-                    particleMat.SetColor("_Color", waterColor);
+                    // particleMat.SetColor("_Color", waterColor);
                 }
                 else
                 {
@@ -148,7 +128,6 @@ public class UniverseUI : MonoBehaviour
         
         circleController.StartExpanding();
 
-        interpolateRadius.isInterpolating = false;
         interpolateRadius.StartInterpolation();
     }
     
@@ -177,8 +156,8 @@ public class UniverseUI : MonoBehaviour
         if (previousUniverseIndex >= universeIcons.Length)
             previousUniverseIndex = 0;
 
-        targetPosition = iconPositions[currentUniverseIndex].position;
         isMoving = true;
+        StartCoroutine(MoveIcons());
     }
 
     public void RotateTriangleCounterClockwise()
@@ -199,8 +178,29 @@ public class UniverseUI : MonoBehaviour
         if (previousUniverseIndex < 0)
             previousUniverseIndex = universeIcons.Length - 1;
 
-        targetPosition = iconPositions[currentUniverseIndex].position;
         isMoving = true;
+        StartCoroutine(MoveIcons());
+    }
+
+    IEnumerator MoveIcons() {
+        float t = 0;
+        while (isMoving)
+        {
+            movementTimer += Time.deltaTime;
+            t = Mathf.Clamp01(movementTimer / movementTime);
+
+            MoveIcon(currentUniverseIcon, iconPositions[currentUniverseIndex].position, t);
+            MoveIcon(nextUniverseIcon, iconPositions[nextUniverseIndex].position, t);
+            MoveIcon(previousUniverseIcon, iconPositions[previousUniverseIndex].position, t);
+
+            if (t >= 1.0f)
+            {
+                isMoving = false;
+                movementTimer = 0.0f;
+            }
+
+            yield return null;
+        }  
     }
 
     private void MoveIcon(RawImage icon, Vector3 targetPosition, float t)

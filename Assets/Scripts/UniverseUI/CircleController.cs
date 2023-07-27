@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Collections;
 using UnityEngine;
 
 public class CircleController : MonoBehaviour
@@ -12,41 +13,12 @@ public class CircleController : MonoBehaviour
     private bool isExpanding = false;
     private bool isCooldown = false;
     private float currentRadius = 0.0f;
-    private float originalRadius = 0.0f;
     private float expandTimer = 0.0f;
     private HashSet<GameObject> toggledPlatforms;
 
     private void Start()
     {
-        originalRadius = 0.0f;
         toggledPlatforms = new HashSet<GameObject>();
-    }
-
-    private void Update()
-    {
-        if (Input.GetKeyDown(KeyCode.F) && !isCooldown)
-        {
-            StartExpanding();
-        }
-    }
-
-    private void FixedUpdate()
-    {
-        if (isExpanding)
-        {
-            expandTimer += Time.fixedDeltaTime;
-            if (expandTimer >= expandSpeed)
-            {
-                isExpanding = false;
-                currentRadius = maxRadius;
-            }
-            else
-            {
-                currentRadius = Mathf.Lerp(0.0f, maxRadius, expandTimer / expandSpeed);
-            }
-
-            CheckCollision();
-        }
     }
 
     private void CheckCollision()
@@ -91,6 +63,28 @@ public class CircleController : MonoBehaviour
 
             expandTimer = 0.0f;
             Invoke("ResetCooldown", expandSpeed);
+        }
+
+        StartCoroutine(Expanding());
+    }
+
+    IEnumerator Expanding() {
+        while (isExpanding)
+        {
+            expandTimer += Time.fixedDeltaTime;
+            if (expandTimer >= expandSpeed)
+            {
+                isExpanding = false;
+                currentRadius = maxRadius;
+            }
+            else
+            {
+                currentRadius = Mathf.Lerp(0.0f, maxRadius, expandTimer / expandSpeed);
+            }
+
+            CheckCollision();
+
+            yield return new WaitForFixedUpdate();
         }
     }
 }

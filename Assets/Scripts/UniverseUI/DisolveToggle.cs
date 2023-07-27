@@ -6,19 +6,11 @@ public class DissolveToggle : MonoBehaviour
 {
     private Material dissolveMaterial;
     private bool isDissolved = false;
-    private bool isCoroutineRunning = false;
 
     private void Awake()
     {
         Renderer renderer = GetComponent<Renderer>();
         dissolveMaterial = renderer.material;
-    }
-
-    private void Update()
-    {   //if (Input.GetKeyDown(KeyCode.F) && !isCoroutineRunning)
-        //{
-        //    ToggleDissolve();
-        //}
     }
 
     public void ToggleDissolve()
@@ -28,7 +20,6 @@ public class DissolveToggle : MonoBehaviour
 
     private System.Collections.IEnumerator TogglePlatform()
     {
-        isCoroutineRunning = true;
 
         if (!isDissolved)
         {
@@ -49,7 +40,6 @@ public class DissolveToggle : MonoBehaviour
         dissolveMaterial.SetFloat("_Fade", endFade);
         isDissolved = !isDissolved;
         
-        isCoroutineRunning = false;
         gameObject.GetComponent<DissolveToggle>().enabled = false;
     }
 }

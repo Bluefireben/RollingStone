@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using UnityEngine;
 
 public class ChangeBackground : MonoBehaviour
@@ -9,7 +10,6 @@ public class ChangeBackground : MonoBehaviour
     private float targetRadius = 2.0f;
     private float currentRadius = 0.0f;
     public bool isInterpolating = false;
-    private bool isIncreasing = true;
     private float timer = 0.0f;
 
     public Material material;
@@ -22,9 +22,14 @@ public class ChangeBackground : MonoBehaviour
         material.SetFloat("_Radius_Y", 0.0f);
     }
 
-    private void Update()
-    {
-        if (isInterpolating)
+    public void StartInterpolation() { 
+        isInterpolating = true;
+        timer = 0.0f;
+        StartCoroutine(Interpolate());
+    }
+
+    IEnumerator Interpolate() {
+        while (isInterpolating)
         {
             timer += Time.deltaTime;
             currentRadius = Mathf.Lerp(initialRadius, targetRadius, timer / interpolationTime);
@@ -33,19 +38,9 @@ public class ChangeBackground : MonoBehaviour
             {
                 isInterpolating = false;
             }
-        }
-
-        material.SetFloat("_Radius_X", currentRadius);
-        material.SetFloat("_Radius_Y", currentRadius);
-    }
-
-    public void StartInterpolation()
-    {
-        if (!isInterpolating)
-        {
-            Debug.Log("Interpolate is called");
-            isInterpolating = true;
-            timer = 0.0f;
+            material.SetFloat("_Radius_X", currentRadius);
+            material.SetFloat("_Radius_Y", currentRadius);
+            yield return null;
         }
     }
 }
