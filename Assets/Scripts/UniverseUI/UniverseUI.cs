@@ -45,7 +45,7 @@ public class UniverseUI : MonoBehaviour
     public void SwitchUniverse()
     {
         //set color of particle circle material
-        // Material particleMat = circleController.GetComponentInChildren<ParticleSystemRenderer>().material;
+        Material particleMat = circleController.GetComponentInChildren<ParticleSystemRenderer>().material;
         
         switch (StateMachine.GetUniverse())
         {
@@ -56,7 +56,9 @@ public class UniverseUI : MonoBehaviour
                     //cloud to water
                     backgroundMaterial = materials[0];
                     StateMachine.SetUniverse(1);
-                    // particleMat.SetColor("_Color", waterColor);
+                    particleMat.SetColor("_Color", waterColor);
+                    
+                     
                 }
 
                 else if (previousUniverseIndex == 0)
@@ -64,7 +66,7 @@ public class UniverseUI : MonoBehaviour
                     //cloud to fire
                     backgroundMaterial = materials[3];
                     StateMachine.SetUniverse(2);
-                    // particleMat.SetColor("_Color", lavaColor);
+                    particleMat.SetColor("_Color", lavaColor);
                 }
                 else
                 {
@@ -78,7 +80,7 @@ public class UniverseUI : MonoBehaviour
                     //water to cloud
                     backgroundMaterial = materials[5];
                     StateMachine.SetUniverse(0);
-                    // particleMat.SetColor("_Color", airColor);
+                    particleMat.SetColor("_Color", airColor);
                 }
 
                 else if (previousUniverseIndex == 0)
@@ -86,7 +88,7 @@ public class UniverseUI : MonoBehaviour
                     //water to fire
                     backgroundMaterial = materials[1];
                     StateMachine.SetUniverse(2);
-                    // particleMat.SetColor("_Color", lavaColor);
+                    particleMat.SetColor("_Color", lavaColor);
                 }
                 else
                 {
@@ -101,7 +103,7 @@ public class UniverseUI : MonoBehaviour
                     //fire to cloud
                     backgroundMaterial = materials[2];
                     StateMachine.SetUniverse(0);
-                    // particleMat.SetColor("_Color", airColor);
+                    particleMat.SetColor("_Color", airColor);
                 }
 
                 else if (nextUniverseIndex == 0)
@@ -109,7 +111,7 @@ public class UniverseUI : MonoBehaviour
                     //fire to water
                     backgroundMaterial = materials[4];
                     StateMachine.SetUniverse(1);
-                    // particleMat.SetColor("_Color", waterColor);
+                    particleMat.SetColor("_Color", waterColor);
                 }
                 else
                 {
