@@ -13,16 +13,15 @@ public class Platform : MonoBehaviour
     private int oldUniverse = 0;
     private int newUniverse;
 
-    public bool isToggleable;
+    public bool isToggleable = true;
 
 
     private void Start()
     {
         if(myUniverses.Count == 3) {
             isToggleable = false;
-        } else if(universeTextures.Length != 3) {
-            Debug.Log(transform.position);
         }
+        
         _dissolveToggle = GetComponent<DissolveToggle>();
 
         if (!myUniverses.Contains(Universe.Clouds))

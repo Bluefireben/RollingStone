@@ -64,7 +64,7 @@ public class AudioManager : MonoBehaviour
         _masterVol.Value = curVol;
         _music.getVolume(out curVol, out _);
         _musicVol.Value = curVol;
-        _music.getVolume(out curVol, out _);
+        _sfx.getVolume(out curVol, out _);
         _sfxVol.Value = curVol;
 
         _backgroundMusic = RuntimeManager.CreateInstance(backgroundMusic);
@@ -136,6 +136,7 @@ public class AudioManager : MonoBehaviour
             _ => throw new ArgumentOutOfRangeException("Invalid enum given: " + universe)
         };
         _backgroundMusic.setParameterByName(param, 1);
+        Debug.Log("Playing SoundCue: " + param);
         StartCoroutine(StopCue(param));
     }
 

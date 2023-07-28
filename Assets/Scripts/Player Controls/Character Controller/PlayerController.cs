@@ -54,12 +54,12 @@ namespace TarodevController {
             if(!_active) return;
 
             _soundCueCooldown = _soundCueCooldown > Time.deltaTime ? _soundCueCooldown - Time.deltaTime : 0;
-            bool movingSideways = (transform.position - _lastPosition).x != 0;
+            var movingSideways = (transform.position - _lastPosition).x != 0;
 
             if (movingSideways && Grounded && !_isRolling) {
                 _isRolling = true;
                 AudioManager.audioManager.StartRolling();
-            } else if (!Grounded && _isRolling||(!movingSideways && _isRolling)) {
+            } else if ((!Grounded || !movingSideways) && _isRolling) {
                 _isRolling = false;
                 AudioManager.audioManager.StopRolling();
             }
@@ -80,13 +80,11 @@ namespace TarodevController {
                 }
             }
 
-            _lastPosition = transform.position;
-        }
-
-        void FixedUpdate() {
             // Calculate velocity
-            Velocity = (transform.position - _lastPosition) / Time.fixedDeltaTime;
+            Velocity = (transform.position - _lastPosition) / Time.deltaTime;
 
+            _lastPosition = transform.position;
+            
             GatherInput();
             RunCollisionChecks();
 
@@ -96,6 +94,11 @@ namespace TarodevController {
             CalculateJump(); // Possibly overrides vertical
 
             MoveCharacter(); // Actually perform the axis movement
+            
+        }
+
+        void FixedUpdate() {
+            
         }
 
         #region Gather Input
@@ -158,6 +161,7 @@ namespace TarodevController {
                 RespawnPlayer();
             }
 
+            //SoundCues
             var hit = Physics2D.Raycast(transform.position, Vector2.down, 1f, _soundCueLayer);
             if (hit && _soundCueCooldown == 0)
             {
@@ -254,17 +258,17 @@ namespace TarodevController {
         private void CalculateWalk() {
             if (Input.X != 0) {
                 // Set horizontal move speed
-                _currentHorizontalSpeed += Input.X * _acceleration * Time.fixedDeltaTime;
+                _currentHorizontalSpeed += Input.X * _acceleration * Time.deltaTime;
 
                 // clamped by max frame movement
                 _currentHorizontalSpeed = Mathf.Clamp(_currentHorizontalSpeed, -_moveClamp, _moveClamp);
 
                 // Apply bonus at the apex of a jump
                 var apexBonus = Mathf.Sign(Input.X) * _apexBonus * _apexPoint;
-                _currentHorizontalSpeed += apexBonus * Time.fixedDeltaTime;
+                _currentHorizontalSpeed += apexBonus * Time.deltaTime;
             } else {
                 // No input. Let's slow the character down
-                _currentHorizontalSpeed = Mathf.MoveTowards(_currentHorizontalSpeed, 0, _deAcceleration * Time.fixedDeltaTime);
+                _currentHorizontalSpeed = Mathf.MoveTowards(_currentHorizontalSpeed, 0, _deAcceleration * Time.deltaTime);
             }
 
             if (_currentHorizontalSpeed > 0 && _colRight || _currentHorizontalSpeed < 0 && _colLeft) {
@@ -293,8 +297,8 @@ namespace TarodevController {
                 var fallSpeed = _endedJumpEarly && _currentVerticalSpeed > 0 ? _fallSpeed * _jumpEndEarlyGravityModifier : _fallSpeed;
 
                 // Fall
-                _currentVerticalSpeed -= fallSpeed * Time.fixedDeltaTime;
-
+                _currentVerticalSpeed -= fallSpeed * Time.deltaTime;
+                
                 // Clamp
                 if (_currentVerticalSpeed < _fallClamp) _currentVerticalSpeed = _fallClamp;
             }
@@ -359,7 +363,7 @@ namespace TarodevController {
         private void MoveCharacter() {
             var pos = transform.position;
             RawMovement = new Vector3(_currentHorizontalSpeed, _currentVerticalSpeed); // Used externally
-            var move = RawMovement * Time.fixedDeltaTime;
+            var move = RawMovement * Time.deltaTime;
             var furthestPoint = pos + move;
 
             // check furthest movement. If nothing hit, move and don't do extra checks

@@ -12754,7 +12754,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 4674f5ec3f5f2f444bf214bfc718873c, type: 3}
   - {fileID: 21300000, guid: 4b74efe4d5a212d4da4cdf6b2b469245, type: 3}
   - {fileID: 21300000, guid: e8df3fc277ffd764f85fdbbd087a2868, type: 3}
-  isToggleable: 0
+  isToggleable: 1
 --- !u!212 &906031158
 SpriteRenderer:
   m_ObjectHideFlags: 0

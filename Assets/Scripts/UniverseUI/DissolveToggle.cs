@@ -32,6 +32,12 @@ public class DissolveToggle : MonoBehaviour
 
     private IEnumerator TogglePlatform(Sprite startTex, Sprite endTex)
     {
+        if(isActive) {
+            gameObject.layer = LayerMask.NameToLayer("Ground");
+        } else {
+            gameObject.layer = LayerMask.NameToLayer("Ignore Raycast");
+        }
+        
         dissolveMaterial.SetTexture("_MainTex", startTex.texture);
         dissolveMaterial.SetTexture("_EndTex", endTex.texture);
         
@@ -45,13 +51,6 @@ public class DissolveToggle : MonoBehaviour
         }
 
         dissolveMaterial.SetFloat("_Fade", endFade);
-
-        
-        if(isActive) {
-            gameObject.layer = LayerMask.NameToLayer("Ground");
-        } else {
-            gameObject.layer = LayerMask.NameToLayer("Ignore Raycast");
-        }
 
         spriteRenderer.sprite = endTex;
     }
