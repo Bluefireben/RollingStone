@@ -136,7 +136,6 @@ public class AudioManager : MonoBehaviour
             _ => throw new ArgumentOutOfRangeException("Invalid enum given: " + universe)
         };
         _backgroundMusic.setParameterByName(param, 1);
-        Debug.Log("Playing SoundCue: " + param);
         StartCoroutine(StopCue(param));
     }
 
