@@ -14,33 +14,24 @@ public class CircleController : MonoBehaviour
     private bool isCooldown = false;
     private float currentRadius = 0.0f;
     private float expandTimer = 0.0f;
-    private HashSet<GameObject> toggledPlatforms;
+    private HashSet<Platform> toggledPlatforms;
 
     private void Start()
     {
-        toggledPlatforms = new HashSet<GameObject>();
+        toggledPlatforms = new HashSet<Platform>();
     }
 
     private void CheckCollision()
     {
-
         Collider2D[] colliders = Physics2D.OverlapCircleAll(transform.position, currentRadius, platformLayerMask);
 
         foreach (Collider2D collider in colliders)
         {
-
-            GameObject platform = collider.gameObject;
-            if (!toggledPlatforms.Contains(platform))
+            Platform platform = collider.gameObject.GetComponent<Platform>();
+            if (platform.isToggleable && !toggledPlatforms.Contains(platform))
             {
-                DissolveToggle dissolveToggle = platform.GetComponent<DissolveToggle>();
-                if (dissolveToggle != null)
-                {
-                    if (dissolveToggle.enabled)
-                    {
-                       //dissolveToggle.ToggleDissolve();
-                    }
-                    toggledPlatforms.Add(platform);
-                }
+                platform.Toggle();
+                toggledPlatforms.Add(platform);
             }
         }
     }

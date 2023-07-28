@@ -1,14 +1,21 @@
 using UnityEngine;
 using System;
+using System.Collections;
 
 
 public class DissolveToggle : MonoBehaviour
 {
     private Material dissolveMaterial;
-    private bool isDissolved = false;
+    private Platform platform;
+
+    // so that colliders aren't (de-)activated unnecessarily
+
+    private float startFade = 0.0f;
+    private float endFade = 1.0f;
 
     private void Awake()
     {
+        platform = GetComponent<Platform>();
         Renderer renderer = GetComponent<Renderer>();
         dissolveMaterial = renderer.material;
     }
@@ -18,30 +25,23 @@ public class DissolveToggle : MonoBehaviour
         StartCoroutine(TogglePlatform(startTex, endTex));
     }
 
-    private System.Collections.IEnumerator TogglePlatform(Texture2D startTex, Texture2D endTex)
+    private IEnumerator TogglePlatform(Texture2D startTex, Texture2D endTex)
     {
         dissolveMaterial.SetTexture("_StartTex", startTex);
         dissolveMaterial.SetTexture("_EndTex", endTex);
         
-        if (!isDissolved)
-        {
-            gameObject.GetComponent<Collider2D>().enabled = false;
-        }
-        
-        float startFade = isDissolved ? 0.0f : 1.0f;
-        float endFade = isDissolved ? 1.0f : 0.0f;
         float fade = startFade;
 
         while (fade != endFade)
         {
-            fade = Mathf.MoveTowards(fade, endFade, Time.deltaTime);
+            fade = Mathf.MoveTowards(fade, endFade, Time.fixedDeltaTime);
             dissolveMaterial.SetFloat("_Fade", fade);
-            yield return null;
+            yield return new WaitForFixedUpdate();
         }
 
         dissolveMaterial.SetFloat("_Fade", endFade);
-        isDissolved = !isDissolved;
+
         
-        gameObject.GetComponent<DissolveToggle>().enabled = false;
+        gameObject.GetComponent<Collider2D>().enabled = false;
     }
 }
