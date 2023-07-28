@@ -27,9 +27,9 @@ public class UniverseUI : MonoBehaviour
     public ChangeBackground interpolateRadius;
     public CircleController circleController;
 
-    Color waterColor = new Color(132, 220, 207, 0.5f);
-    Color airColor = new Color(250, 166, 255, 0.5f);
-    Color lavaColor = new Color(235, 130, 88, 0.5f);
+    Color waterColor = new Color(0.517f, 220/255.0f, 207/255.0f, 0.5f);
+    Color airColor = new Color(250/255.0f, 166/255.0f, 255/255.0f, 0.5f);
+    Color lavaColor = new Color(235/255.0f, 130/255.0f, 88/255.0f, 0.5f);
 
     [SerializeField] private StateMachine StateMachine;
     public Squiggle _squiggle;
@@ -126,7 +126,7 @@ public class UniverseUI : MonoBehaviour
         
         GameObject.Find("Main Camera (1)").transform.Find("img").GetComponent<Renderer>().material = backgroundMaterial;
         interpolateRadius.material = backgroundMaterial;
-        _squiggle.material = backgroundMaterial;
+        //_squiggle.material = backgroundMaterial;
         
         circleController.StartExpanding();
 

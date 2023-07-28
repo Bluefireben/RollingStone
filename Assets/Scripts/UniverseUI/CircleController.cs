@@ -8,7 +8,8 @@ public class CircleController : MonoBehaviour
 
     public float expandSpeed = 1.5f;
     public float maxRadius = 10000.0f;
-    public LayerMask platformLayerMask;
+    public LayerMask activePlatforms;
+    public LayerMask inactivePlatforms;
 
     private bool isExpanding = false;
     private bool isCooldown = false;
@@ -23,7 +24,11 @@ public class CircleController : MonoBehaviour
 
     private void CheckCollision()
     {
-        Collider2D[] colliders = Physics2D.OverlapCircleAll(transform.position, currentRadius, platformLayerMask);
+        List<Collider2D> colliders = new List<Collider2D>();
+        colliders.AddRange(Physics2D.OverlapCircleAll(transform.position, currentRadius, activePlatforms));
+        colliders.AddRange(Physics2D.OverlapCircleAll(transform.position, currentRadius, inactivePlatforms));
+
+        
 
         foreach (Collider2D collider in colliders)
         {

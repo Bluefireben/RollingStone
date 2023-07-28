@@ -7,17 +7,20 @@ public class Platform : MonoBehaviour
     /// specifies the universes of the platform
     public List<Universe> myUniverses;
     private DissolveToggle _dissolveToggle;
-    public Texture2D[] universeTextures; //0 cloud, 1 water, 2 lava
+    private SpriteRenderer spriteRenderer;
+    public Sprite[] universeTextures; //0 cloud, 1 water, 2 lava
 
     private int oldUniverse = 0;
     private int newUniverse;
-    private bool _isActive = true;
 
     public bool isToggleable;
 
 
     private void Start()
     {
+        if(myUniverses.Count == 3) {
+            isToggleable = false;
+        }
         _dissolveToggle = GetComponent<DissolveToggle>();
 
         if (!myUniverses.Contains(Universe.Clouds))
@@ -26,7 +29,10 @@ public class Platform : MonoBehaviour
             {
                 Debug.Log(transform.position);
             }
+            _dissolveToggle.isActive = false;
+        }
 
+        if(isToggleable) {
             _dissolveToggle.ToggleDissolve(universeTextures[0], universeTextures[0]);
         }
 
@@ -36,14 +42,13 @@ public class Platform : MonoBehaviour
             universe =>
             {
                 newUniverse = (int) universe;
-                if (!myUniverses.Contains(universe) && _isActive)
+                if (!myUniverses.Contains(universe))
                 {
-                    _isActive = false;
+                    _dissolveToggle.isActive = false;
                 }
-                else if(myUniverses.Contains(universe) && !_isActive)
+                else if(myUniverses.Contains(universe))
                 {
-                    gameObject.GetComponent<Collider2D>().enabled = true;
-                    _isActive = true;
+                    _dissolveToggle.isActive = true;
                 }
             }));
     }

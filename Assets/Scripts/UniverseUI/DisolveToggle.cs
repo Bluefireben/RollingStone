@@ -9,26 +9,31 @@ public class DissolveToggle : MonoBehaviour
     private Platform platform;
 
     // so that colliders aren't (de-)activated unnecessarily
+    public bool isActive = true;
 
     private float startFade = 0.0f;
     private float endFade = 1.0f;
+
+    private SpriteRenderer spriteRenderer;
 
     private void Awake()
     {
         platform = GetComponent<Platform>();
         Renderer renderer = GetComponent<Renderer>();
         dissolveMaterial = renderer.material;
+        spriteRenderer = GetComponent<SpriteRenderer>();
+
     }
 
-    public void ToggleDissolve(Texture2D startTex, Texture2D endTex)
+    public void ToggleDissolve(Sprite startTex, Sprite endTex)
     {
         StartCoroutine(TogglePlatform(startTex, endTex));
     }
 
-    private IEnumerator TogglePlatform(Texture2D startTex, Texture2D endTex)
+    private IEnumerator TogglePlatform(Sprite startTex, Sprite endTex)
     {
-        dissolveMaterial.SetTexture("_StartTex", startTex);
-        dissolveMaterial.SetTexture("_EndTex", endTex);
+        dissolveMaterial.SetTexture("_MainTex", startTex.texture);
+        dissolveMaterial.SetTexture("_EndTex", endTex.texture);
         
         float fade = startFade;
 
@@ -42,6 +47,12 @@ public class DissolveToggle : MonoBehaviour
         dissolveMaterial.SetFloat("_Fade", endFade);
 
         
-        gameObject.GetComponent<Collider2D>().enabled = false;
+        if(isActive) {
+            gameObject.layer = LayerMask.NameToLayer("Ground");
+        } else {
+            gameObject.layer = LayerMask.NameToLayer("Ignore Raycast");
+        }
+
+        spriteRenderer.sprite = endTex;
     }
 }

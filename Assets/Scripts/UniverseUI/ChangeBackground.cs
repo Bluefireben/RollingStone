@@ -31,16 +31,16 @@ public class ChangeBackground : MonoBehaviour
     IEnumerator Interpolate() {
         while (isInterpolating)
         {
-            timer += Time.deltaTime;
+            timer += Time.fixedDeltaTime;
             currentRadius = Mathf.Lerp(initialRadius, targetRadius, timer / interpolationTime);
 
             if (timer >= interpolationTime)
             {
                 isInterpolating = false;
             }
-            material.SetFloat("_Radius_X", currentRadius);
+            material.SetFloat("_Radius_X", (currentRadius/16.0f)*9.0f); 
             material.SetFloat("_Radius_Y", currentRadius);
-            yield return null;
+            yield return new WaitForFixedUpdate();
         }
     }
 }
