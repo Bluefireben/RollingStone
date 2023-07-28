@@ -37,7 +37,7 @@ public class CircleController : MonoBehaviour
                 {
                     if (dissolveToggle.enabled)
                     {
-                        dissolveToggle.ToggleDissolve();
+                       //dissolveToggle.ToggleDissolve();
                     }
                     toggledPlatforms.Add(platform);
                 }

@@ -9,6 +9,8 @@ public class Platform : MonoBehaviour
 
     private bool _isActive = true;
     private DissolveToggle _dissolveToggle;
+    public Texture2D[] universeTextures; //0 cloud, 1 water, 2 lava
+
 
     private void Start()
     {
@@ -19,7 +21,7 @@ public class Platform : MonoBehaviour
             {
                 Debug.Log(transform.position);
             }
-            _dissolveToggle.ToggleDissolve();
+            //_dissolveToggle.ToggleDissolve();
         }else
         {
             _dissolveToggle.enabled = false;
@@ -41,5 +43,10 @@ public class Platform : MonoBehaviour
                     _isActive = true;
                 }
             }));
+    }
+
+    public void Toggle()
+    {
+        
     }
 }

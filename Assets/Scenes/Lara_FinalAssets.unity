@@ -280,6 +280,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &21967685
 GameObject:
   m_ObjectHideFlags: 0
@@ -437,6 +438,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &22203254
 GameObject:
   m_ObjectHideFlags: 0
@@ -594,6 +596,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &28550031
 GameObject:
   m_ObjectHideFlags: 0
@@ -751,6 +754,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &31195471
 GameObject:
   m_ObjectHideFlags: 0
@@ -908,6 +912,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &31357427
 GameObject:
   m_ObjectHideFlags: 0
@@ -1066,6 +1071,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &41629439
 GameObject:
   m_ObjectHideFlags: 0
@@ -1391,6 +1397,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &60693790
 GameObject:
   m_ObjectHideFlags: 0
@@ -1548,6 +1555,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &64599267
 GameObject:
   m_ObjectHideFlags: 0
@@ -1705,6 +1713,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &81565534
 GameObject:
   m_ObjectHideFlags: 0
@@ -1862,6 +1871,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &92559502
 GameObject:
   m_ObjectHideFlags: 0
@@ -2019,6 +2029,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &117911005
 GameObject:
   m_ObjectHideFlags: 0
@@ -2176,6 +2187,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &125285569
 GameObject:
   m_ObjectHideFlags: 0
@@ -2334,6 +2346,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &137493738
 GameObject:
   m_ObjectHideFlags: 0
@@ -2491,6 +2504,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &158131185
 GameObject:
   m_ObjectHideFlags: 0
@@ -2648,6 +2662,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &160185886
 GameObject:
   m_ObjectHideFlags: 0
@@ -2805,6 +2820,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &170608704
 GameObject:
   m_ObjectHideFlags: 0
@@ -2962,6 +2978,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &183608552
 GameObject:
   m_ObjectHideFlags: 0
@@ -3285,6 +3302,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &228225141
 GameObject:
   m_ObjectHideFlags: 0
@@ -3519,6 +3537,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &240856426
 GameObject:
   m_ObjectHideFlags: 0
@@ -3676,6 +3695,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &251711726
 GameObject:
   m_ObjectHideFlags: 0
@@ -3833,6 +3853,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &253000369
 GameObject:
   m_ObjectHideFlags: 0
@@ -3991,6 +4012,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &257149992
 GameObject:
   m_ObjectHideFlags: 0
@@ -4148,6 +4170,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &263107053
 GameObject:
   m_ObjectHideFlags: 0
@@ -4306,6 +4329,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &266061792
 GameObject:
   m_ObjectHideFlags: 0
@@ -4463,6 +4487,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &279337903
 GameObject:
   m_ObjectHideFlags: 0
@@ -4620,6 +4645,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &279695271
 GameObject:
   m_ObjectHideFlags: 0
@@ -4777,6 +4803,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &302110987
 GameObject:
   m_ObjectHideFlags: 0
@@ -4970,6 +4997,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &320735521
 GameObject:
   m_ObjectHideFlags: 0
@@ -5127,6 +5155,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &326325682
 GameObject:
   m_ObjectHideFlags: 0
@@ -5284,6 +5313,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &334001415
 GameObject:
   m_ObjectHideFlags: 0
@@ -5441,6 +5471,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &353189788
 GameObject:
   m_ObjectHideFlags: 0
@@ -5598,6 +5629,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &366393061
 GameObject:
   m_ObjectHideFlags: 0
@@ -5755,6 +5787,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &379852530
 GameObject:
   m_ObjectHideFlags: 0
@@ -6047,6 +6080,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &395986703
 GameObject:
   m_ObjectHideFlags: 0
@@ -6281,6 +6315,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &404437420
 GameObject:
   m_ObjectHideFlags: 0
@@ -6641,6 +6676,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &465036634
 GameObject:
   m_ObjectHideFlags: 0
@@ -6798,6 +6834,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &467342650
 GameObject:
   m_ObjectHideFlags: 0
@@ -7091,6 +7128,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &489504115
 GameObject:
   m_ObjectHideFlags: 0
@@ -7287,6 +7325,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &495322953
 GameObject:
   m_ObjectHideFlags: 0
@@ -7520,6 +7559,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &525083826
 GameObject:
   m_ObjectHideFlags: 0
@@ -7677,6 +7717,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &525209060
 GameObject:
   m_ObjectHideFlags: 0
@@ -7834,6 +7875,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &554037817
 GameObject:
   m_ObjectHideFlags: 0
@@ -7991,6 +8033,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &554132425
 GameObject:
   m_ObjectHideFlags: 0
@@ -8239,6 +8282,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &612472139
 GameObject:
   m_ObjectHideFlags: 0
@@ -8396,6 +8440,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &616226360
 GameObject:
   m_ObjectHideFlags: 0
@@ -8924,6 +8969,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &634980485
 GameObject:
   m_ObjectHideFlags: 0
@@ -9081,6 +9127,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &651666698
 GameObject:
   m_ObjectHideFlags: 0
@@ -9462,6 +9509,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &675668165
 GameObject:
   m_ObjectHideFlags: 0
@@ -9620,6 +9668,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &680480828
 GameObject:
   m_ObjectHideFlags: 0
@@ -10204,6 +10253,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &737291707
 GameObject:
   m_ObjectHideFlags: 0
@@ -10683,6 +10733,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &764808805
 GameObject:
   m_ObjectHideFlags: 0
@@ -10917,6 +10968,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &795521062
 GameObject:
   m_ObjectHideFlags: 0
@@ -11074,6 +11126,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &796742196
 GameObject:
   m_ObjectHideFlags: 0
@@ -11231,6 +11284,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &800588918
 GameObject:
   m_ObjectHideFlags: 0
@@ -11388,6 +11442,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &811751531
 GameObject:
   m_ObjectHideFlags: 0
@@ -11545,6 +11600,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &818365646
 GameObject:
   m_ObjectHideFlags: 0
@@ -11702,6 +11758,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &826781754
 GameObject:
   m_ObjectHideFlags: 0
@@ -11898,6 +11955,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &858105469
 GameObject:
   m_ObjectHideFlags: 0
@@ -12055,6 +12113,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &873379450
 GameObject:
   m_ObjectHideFlags: 0
@@ -12347,6 +12406,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &878316967
 GameObject:
   m_ObjectHideFlags: 0
@@ -12421,6 +12481,7 @@ MonoBehaviour:
   interpolateRadius: {fileID: 737291708}
   circleController: {fileID: 1478588031}
   StateMachine: {fileID: 959807223}
+  _squiggle: {fileID: 0}
 --- !u!1 &906031154
 GameObject:
   m_ObjectHideFlags: 0
@@ -12578,6 +12639,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &909479606
 GameObject:
   m_ObjectHideFlags: 0
@@ -12735,6 +12797,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &911946807
 GameObject:
   m_ObjectHideFlags: 0
@@ -12893,6 +12956,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &913149370
 GameObject:
   m_ObjectHideFlags: 0
@@ -13141,6 +13205,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &936145897
 GameObject:
   m_ObjectHideFlags: 0
@@ -13412,6 +13477,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &959807222
 GameObject:
   m_ObjectHideFlags: 0
@@ -14047,6 +14113,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &993387154
 GameObject:
   m_ObjectHideFlags: 0
@@ -14339,6 +14406,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1006713379
 GameObject:
   m_ObjectHideFlags: 0
@@ -14496,6 +14564,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1010883835
 GameObject:
   m_ObjectHideFlags: 0
@@ -14893,6 +14962,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1025647460
 GameObject:
   m_ObjectHideFlags: 0
@@ -15127,6 +15197,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1043552277
 GameObject:
   m_ObjectHideFlags: 0
@@ -15586,6 +15657,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1070225564
 GameObject:
   m_ObjectHideFlags: 0
@@ -15834,6 +15906,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1090077019
 GameObject:
   m_ObjectHideFlags: 0
@@ -16173,6 +16246,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1104346367
 GameObject:
   m_ObjectHideFlags: 0
@@ -16330,6 +16404,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1104929361
 GameObject:
   m_ObjectHideFlags: 0
@@ -16487,6 +16562,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1117153279
 GameObject:
   m_ObjectHideFlags: 0
@@ -16776,6 +16852,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1137447947
 GameObject:
   m_ObjectHideFlags: 0
@@ -16934,6 +17011,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1138601989
 GameObject:
   m_ObjectHideFlags: 0
@@ -17091,6 +17169,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1139528619
 GameObject:
   m_ObjectHideFlags: 0
@@ -17295,7 +17374,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 58ee94cd25ead42408893f8102677c93, type: 2}
+  - {fileID: 10754, guid: 0000000000000000f000000000000000, type: 0}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -17339,6 +17418,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1146328023
 GameObject:
   m_ObjectHideFlags: 0
@@ -17496,6 +17576,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1166758978
 GameObject:
   m_ObjectHideFlags: 0
@@ -22539,6 +22620,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1196462966
 GameObject:
   m_ObjectHideFlags: 0
@@ -22697,6 +22779,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1197573829
 GameObject:
   m_ObjectHideFlags: 0
@@ -22965,6 +23048,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1204312225
 GameObject:
   m_ObjectHideFlags: 0
@@ -23264,6 +23348,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1220894804
 GameObject:
   m_ObjectHideFlags: 0
@@ -23421,6 +23506,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1222504394
 GameObject:
   m_ObjectHideFlags: 0
@@ -23670,6 +23756,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1226339684
 GameObject:
   m_ObjectHideFlags: 0
@@ -24016,6 +24103,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1231347476
 GameObject:
   m_ObjectHideFlags: 0
@@ -24174,6 +24262,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1240272049
 GameObject:
   m_ObjectHideFlags: 0
@@ -24498,6 +24587,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1250451938
 GameObject:
   m_ObjectHideFlags: 0
@@ -24655,6 +24745,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1256575585
 GameObject:
   m_ObjectHideFlags: 0
@@ -24812,6 +24903,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1261092154
 GameObject:
   m_ObjectHideFlags: 0
@@ -24969,6 +25061,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1270203018
 GameObject:
   m_ObjectHideFlags: 0
@@ -25126,6 +25219,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1277541677
 GameObject:
   m_ObjectHideFlags: 0
@@ -25314,6 +25408,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1286093341
 GameObject:
   m_ObjectHideFlags: 0
@@ -25471,6 +25566,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1305180536 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3542635327183224381, guid: c995a7fb2d6b5bd44a6eef178f883e01, type: 3}
@@ -25646,6 +25742,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1306381273
 GameObject:
   m_ObjectHideFlags: 0
@@ -25803,6 +25900,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1306750572
 GameObject:
   m_ObjectHideFlags: 0
@@ -25960,6 +26058,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1333493046
 GameObject:
   m_ObjectHideFlags: 0
@@ -26118,6 +26217,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1334159263
 GameObject:
   m_ObjectHideFlags: 0
@@ -26410,6 +26510,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1341908270
 GameObject:
   m_ObjectHideFlags: 0
@@ -26703,6 +26804,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1348541034
 GameObject:
   m_ObjectHideFlags: 0
@@ -26860,6 +26962,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1357848421
 GameObject:
   m_ObjectHideFlags: 0
@@ -27018,6 +27121,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1365609964
 GameObject:
   m_ObjectHideFlags: 0
@@ -27175,6 +27279,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1379837179
 GameObject:
   m_ObjectHideFlags: 0
@@ -27333,6 +27438,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1385210919
 GameObject:
   m_ObjectHideFlags: 0
@@ -27490,6 +27596,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1410220039
 GameObject:
   m_ObjectHideFlags: 0
@@ -27865,6 +27972,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1415101436
 GameObject:
   m_ObjectHideFlags: 0
@@ -28023,6 +28131,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1419105632
 GameObject:
   m_ObjectHideFlags: 0
@@ -28218,6 +28327,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1439917841
 GameObject:
   m_ObjectHideFlags: 0
@@ -28375,6 +28485,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1441359699
 GameObject:
   m_ObjectHideFlags: 0
@@ -28624,6 +28735,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1454497486
 GameObject:
   m_ObjectHideFlags: 0
@@ -28857,6 +28969,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1461877680
 GameObject:
   m_ObjectHideFlags: 0
@@ -29014,6 +29127,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1466736074
 GameObject:
   m_ObjectHideFlags: 0
@@ -29171,6 +29285,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1478588025
 GameObject:
   m_ObjectHideFlags: 0
@@ -29658,6 +29773,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1536044371
 GameObject:
   m_ObjectHideFlags: 0
@@ -29906,6 +30022,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1556199836
 GameObject:
   m_ObjectHideFlags: 0
@@ -30063,6 +30180,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1556374153
 GameObject:
   m_ObjectHideFlags: 0
@@ -30220,6 +30338,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1559078021
 GameObject:
   m_ObjectHideFlags: 0
@@ -30504,6 +30623,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1564130701
 GameObject:
   m_ObjectHideFlags: 0
@@ -30864,6 +30984,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1589826902
 GameObject:
   m_ObjectHideFlags: 0
@@ -31022,6 +31143,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1591875518
 GameObject:
   m_ObjectHideFlags: 0
@@ -31180,6 +31302,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1606941660
 GameObject:
   m_ObjectHideFlags: 0
@@ -31472,6 +31595,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1630328647
 GameObject:
   m_ObjectHideFlags: 0
@@ -31629,6 +31753,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1632844882
 GameObject:
   m_ObjectHideFlags: 0
@@ -31786,6 +31911,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1642576869
 GameObject:
   m_ObjectHideFlags: 0
@@ -31943,6 +32069,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1648747589
 GameObject:
   m_ObjectHideFlags: 0
@@ -32271,6 +32398,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1656685265
 GameObject:
   m_ObjectHideFlags: 0
@@ -32428,6 +32556,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1663575594
 GameObject:
   m_ObjectHideFlags: 0
@@ -32624,6 +32753,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1664957754
 GameObject:
   m_ObjectHideFlags: 0
@@ -32781,6 +32911,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1667622253
 GameObject:
   m_ObjectHideFlags: 0
@@ -33087,6 +33218,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1702813996
 GameObject:
   m_ObjectHideFlags: 0
@@ -33374,6 +33506,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1715480745
 GameObject:
   m_ObjectHideFlags: 0
@@ -33532,6 +33665,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1716530806
 GameObject:
   m_ObjectHideFlags: 0
@@ -33689,6 +33823,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1730354074
 GameObject:
   m_ObjectHideFlags: 0
@@ -33846,6 +33981,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1731406110
 GameObject:
   m_ObjectHideFlags: 0
@@ -34003,6 +34139,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1731669078
 GameObject:
   m_ObjectHideFlags: 0
@@ -34160,6 +34297,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1738698870
 GameObject:
   m_ObjectHideFlags: 0
@@ -34317,6 +34455,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1744442586
 GameObject:
   m_ObjectHideFlags: 0
@@ -34474,6 +34613,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1745606525
 GameObject:
   m_ObjectHideFlags: 0
@@ -34631,6 +34771,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1752779584
 GameObject:
   m_ObjectHideFlags: 0
@@ -34788,6 +34929,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1759587231
 GameObject:
   m_ObjectHideFlags: 0
@@ -34946,6 +35088,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1762747926
 GameObject:
   m_ObjectHideFlags: 0
@@ -35194,6 +35337,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1777312049
 GameObject:
   m_ObjectHideFlags: 0
@@ -35351,6 +35495,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1778115504
 GameObject:
   m_ObjectHideFlags: 0
@@ -35599,6 +35744,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1804116326
 GameObject:
   m_ObjectHideFlags: 0
@@ -35968,6 +36114,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1838486592
 GameObject:
   m_ObjectHideFlags: 0
@@ -36382,6 +36529,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1840236361
 GameObject:
   m_ObjectHideFlags: 0
@@ -36540,6 +36688,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1879899934
 GameObject:
   m_ObjectHideFlags: 0
@@ -36697,6 +36846,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1915848115
 GameObject:
   m_ObjectHideFlags: 0
@@ -36931,6 +37081,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1952564379
 GameObject:
   m_ObjectHideFlags: 0
@@ -37088,6 +37239,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1953760769
 GameObject:
   m_ObjectHideFlags: 0
@@ -37337,6 +37489,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1965999340
 GameObject:
   m_ObjectHideFlags: 0
@@ -37585,6 +37738,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &1967825647
 GameObject:
   m_ObjectHideFlags: 0
@@ -37742,6 +37896,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &2011071803
 GameObject:
   m_ObjectHideFlags: 0
@@ -38034,6 +38189,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &2017570258
 GameObject:
   m_ObjectHideFlags: 0
@@ -38268,6 +38424,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &2026278851
 GameObject:
   m_ObjectHideFlags: 0
@@ -38560,6 +38717,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &2047763268
 GameObject:
   m_ObjectHideFlags: 0
@@ -38717,6 +38875,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &2074447214
 GameObject:
   m_ObjectHideFlags: 0
@@ -38947,6 +39106,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &2077540999
 GameObject:
   m_ObjectHideFlags: 0
@@ -39104,6 +39264,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &2087667165
 GameObject:
   m_ObjectHideFlags: 0
@@ -39261,6 +39422,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &2089276903
 GameObject:
   m_ObjectHideFlags: 0
@@ -39553,6 +39715,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &2114806530
 GameObject:
   m_ObjectHideFlags: 0
@@ -39892,6 +40055,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3059acfff7cf153479db37ad2098959b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  universeTextures: []
 --- !u!1 &2127957904
 GameObject:
   m_ObjectHideFlags: 0

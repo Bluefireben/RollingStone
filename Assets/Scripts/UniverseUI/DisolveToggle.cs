@@ -13,14 +13,16 @@ public class DissolveToggle : MonoBehaviour
         dissolveMaterial = renderer.material;
     }
 
-    public void ToggleDissolve()
+    public void ToggleDissolve(Texture2D startTex, Texture2D endTex)
     {
-        StartCoroutine(TogglePlatform());
+        StartCoroutine(TogglePlatform(startTex, endTex));
     }
 
-    private System.Collections.IEnumerator TogglePlatform()
+    private System.Collections.IEnumerator TogglePlatform(Texture2D startTex, Texture2D endTex)
     {
-
+        dissolveMaterial.SetTexture("_StartTex", startTex);
+        dissolveMaterial.SetTexture("_EndTex", endTex);
+        
         if (!isDissolved)
         {
             gameObject.GetComponent<Collider2D>().enabled = false;

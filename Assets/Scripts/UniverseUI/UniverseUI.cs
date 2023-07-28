@@ -27,9 +27,9 @@ public class UniverseUI : MonoBehaviour
     public ChangeBackground interpolateRadius;
     public CircleController circleController;
 
-    Color waterColor = new Color(96, 177, 178, 1);
-    Color airColor = new Color(206, 150, 190, 1);
-    Color lavaColor = new Color(238, 95, 39, 1);
+    Color waterColor = new Color(132, 220, 207, 0.5f);
+    Color airColor = new Color(250, 166, 255, 0.5f);
+    Color lavaColor = new Color(235, 130, 88, 0.5f);
 
     [SerializeField] private StateMachine StateMachine;
     public Squiggle _squiggle;
