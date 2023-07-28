@@ -9,6 +9,7 @@ public class StateMachine : MonoBehaviour
     {
         curUniverse.Value = (Universe) universe;
         SetSoundtrack((Universe) universe);
+        AudioManager.audioManager.PlaySound(AudioManager.SoundType.UniverseSwitch);
     }
 
     private void SetSoundtrack(Universe universe)

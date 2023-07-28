@@ -7081,6 +7081,13 @@ MonoBehaviour:
       Data3: 1705658497
       Data4: 156798836
     Path: event:/menu_button
+  universeSwitch:
+    Guid:
+      Data1: -2013888425
+      Data2: 1154863089
+      Data3: -1708442982
+      Data4: 546264738
+    Path: event:/change_universe
 --- !u!114 &467342654
 MonoBehaviour:
   m_ObjectHideFlags: 0

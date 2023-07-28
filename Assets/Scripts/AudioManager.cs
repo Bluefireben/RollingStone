@@ -17,7 +17,8 @@ public class AudioManager : MonoBehaviour
         Land,
         Death,
         Lose,
-        Win
+        Win,
+        UniverseSwitch
     }
 
     public static AudioManager audioManager;
@@ -30,6 +31,7 @@ public class AudioManager : MonoBehaviour
     [SerializeField] private EventReference backgroundMusic;
     [SerializeField] private EventReference rolling;
     [SerializeField] private EventReference buttonPress;
+    [SerializeField] private EventReference universeSwitch;
 
     private EventInstance _backgroundMusic;
     private EventInstance _rolling;
@@ -58,11 +60,11 @@ public class AudioManager : MonoBehaviour
         _master = myBuses[7];
         _music = myBuses[5];
         _sfx = myBuses[4];
-        _master.getVolume(out var curVol, out var idc);
+        _master.getVolume(out var curVol, out _);
         _masterVol.Value = curVol;
-        _music.getVolume(out curVol, out idc);
+        _music.getVolume(out curVol, out _);
         _musicVol.Value = curVol;
-        _music.getVolume(out curVol, out idc);
+        _music.getVolume(out curVol, out _);
         _sfxVol.Value = curVol;
 
         _backgroundMusic = RuntimeManager.CreateInstance(backgroundMusic);
@@ -115,6 +117,7 @@ public class AudioManager : MonoBehaviour
             SoundType.Death => deathSound,
             SoundType.Lose => loseSound,
             SoundType.Win => winSound,
+            SoundType.UniverseSwitch => universeSwitch,
             _ => throw new ArgumentOutOfRangeException()
         });
     }
