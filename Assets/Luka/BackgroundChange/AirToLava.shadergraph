@@ -306,20 +306,6 @@
         {
             "m_OutputSlot": {
                 "m_Node": {
-                    "m_Id": "7661f7f3393e406090001f7ab73f666a"
-                },
-                "m_SlotId": 3
-            },
-            "m_InputSlot": {
-                "m_Node": {
-                    "m_Id": "177b8c0afbcb407e8b94f5c11113634c"
-                },
-                "m_SlotId": 2
-            }
-        },
-        {
-            "m_OutputSlot": {
-                "m_Node": {
                     "m_Id": "980a09d104754128a83748e42c0511a4"
                 },
                 "m_SlotId": 0

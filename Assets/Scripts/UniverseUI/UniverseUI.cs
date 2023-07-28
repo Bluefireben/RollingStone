@@ -34,6 +34,8 @@ public class UniverseUI : MonoBehaviour
     [SerializeField] private StateMachine StateMachine;
     public Squiggle _squiggle;
 
+    private bool switchable = true;
+
     private void Awake()
     {
         backgroundMaterial = new Material(Shader.Find("Standard"));
@@ -44,6 +46,9 @@ public class UniverseUI : MonoBehaviour
     
     public void SwitchUniverse()
     {
+        if(!switchable) {
+            return;
+        }
         //set color of particle circle material
         Material particleMat = circleController.GetComponentInChildren<ParticleSystemRenderer>().material;
         
@@ -131,6 +136,13 @@ public class UniverseUI : MonoBehaviour
         circleController.StartExpanding();
 
         interpolateRadius.StartInterpolation();
+        StartCoroutine(SwitchingBlock());
+    }
+
+    private IEnumerator SwitchingBlock() {
+        switchable = false;
+        yield return new WaitForSeconds(1.5f);
+        switchable = true;
     }
     
 

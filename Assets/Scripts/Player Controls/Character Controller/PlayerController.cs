@@ -51,6 +51,8 @@ namespace TarodevController {
                 return;
             }
 
+            if(!_active) return;
+
             _soundCueCooldown = _soundCueCooldown > Time.deltaTime ? _soundCueCooldown - Time.deltaTime : 0;
             bool movingSideways = (transform.position - _lastPosition).x != 0;
 
@@ -61,36 +63,32 @@ namespace TarodevController {
                 _isRolling = false;
                 AudioManager.audioManager.StopRolling();
             }
-            
-            
+
             if (JumpingThisFrame) {
                 //UI method
                 AudioManager.audioManager.PlaySound(AudioManager.SoundType.Jump);
                 _universeUI.SwitchUniverse();
             }
-
-            
             
             if (LandingThisFrame) {
-                // Store the position of the last platform the player stood on
                 AudioManager.audioManager.PlaySound(AudioManager.SoundType.Land);
+
+                // Store the position of the last platform the player stood on
                 var hit = Physics2D.Raycast(transform.position, Vector2.down, 1f, _groundLayer);
                 if (hit && hit.collider.gameObject.GetComponent<Platform>().myUniverses.Count == 3) {
                     _lastPlatformPosition = transform.position;
                 }
             }
-            
-            if(!_active) return;
-            
-            _lastPosition = transform.position;
 
-            GatherInput();
-            RunCollisionChecks();
+            _lastPosition = transform.position;
         }
 
         void FixedUpdate() {
             // Calculate velocity
             Velocity = (transform.position - _lastPosition) / Time.fixedDeltaTime;
+
+            GatherInput();
+            RunCollisionChecks();
 
             CalculateWalk(); // Horizontal movement
             CalculateJumpApex(); // Affects fall speed, so calculate before gravity

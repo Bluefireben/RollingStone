@@ -400,20 +400,6 @@
                 },
                 "m_SlotId": 2
             }
-        },
-        {
-            "m_OutputSlot": {
-                "m_Node": {
-                    "m_Id": "ef4d6d536c4e447da4b16fc5e01f6f55"
-                },
-                "m_SlotId": 3
-            },
-            "m_InputSlot": {
-                "m_Node": {
-                    "m_Id": "6fe380a95e90446f9dea8fd879ef8270"
-                },
-                "m_SlotId": 2
-            }
         }
     ],
     "m_VertexContext": {

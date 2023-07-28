@@ -3248,7 +3248,7 @@
     "m_DefaultRefNameVersion": 1,
     "m_RefNameGeneratedByDisplayName": "MainTex (1)",
     "m_DefaultReferenceName": "_MainTex_1",
-    "m_OverrideReferenceName": "_StartTex",
+    "m_OverrideReferenceName": "_MainTex",
     "m_GeneratePropertyBlock": true,
     "m_UseCustomSlotLabel": false,
     "m_CustomSlotLabel": "",

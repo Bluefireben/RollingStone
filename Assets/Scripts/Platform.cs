@@ -20,15 +20,13 @@ public class Platform : MonoBehaviour
     {
         if(myUniverses.Count == 3) {
             isToggleable = false;
+        } else if(universeTextures.Length != 3) {
+            Debug.Log(transform.position);
         }
         _dissolveToggle = GetComponent<DissolveToggle>();
 
         if (!myUniverses.Contains(Universe.Clouds))
         {
-            if (_dissolveToggle == null)
-            {
-                Debug.Log(transform.position);
-            }
             _dissolveToggle.isActive = false;
         }
 
