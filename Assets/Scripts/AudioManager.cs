@@ -1,12 +1,10 @@
 ﻿using System;
 using System.Collections;
-using FMOD;
 using FMOD.Studio;
 using FMODUnity;
 using UniRx;
 using UnityEngine;
-using UnityEngine.InputSystem.LowLevel;
-using Debug = UnityEngine.Debug;
+using Random = UnityEngine.Random;
 using STOP_MODE = FMOD.Studio.STOP_MODE;
 
 public class AudioManager : MonoBehaviour
@@ -32,6 +30,11 @@ public class AudioManager : MonoBehaviour
     [SerializeField] private EventReference rolling;
     [SerializeField] private EventReference buttonPress;
     [SerializeField] private EventReference universeSwitch;
+
+    [SerializeField] private EventReference[] waterSoundCues;
+    [SerializeField] private EventReference[] cloudSoundCues;
+    [SerializeField] private EventReference[] fireSoundCues;
+    
 
     private EventInstance _backgroundMusic;
     private EventInstance _rolling;
@@ -128,22 +131,17 @@ public class AudioManager : MonoBehaviour
         {
             return;
         }
-        var param = universe switch
+
+        var ranNum = Random.Range(0, 3);
+        RuntimeManager.PlayOneShot(universe switch
         {
-            Universe.Clouds => "Cloud Cue",
-            Universe.Water => "Water Cue",
-            Universe.Fire => "Fire Cue",
+            Universe.Clouds => cloudSoundCues[ranNum],
+            Universe.Water => waterSoundCues[ranNum],
+            Universe.Fire => fireSoundCues[ranNum],
             _ => throw new ArgumentOutOfRangeException("Invalid enum given: " + universe)
-        };
-        _backgroundMusic.setParameterByName(param, 1);
-        StartCoroutine(StopCue(param));
+        });
     }
 
-    private IEnumerator StopCue(string param)
-    {
-        yield return new WaitForSeconds(1);
-        _backgroundMusic.setParameterByName(param, 0);
-    }
 
     public void SetBackgroundMusic(Universe universe)
     {

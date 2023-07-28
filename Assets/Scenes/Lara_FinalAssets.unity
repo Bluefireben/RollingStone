@@ -7088,6 +7088,63 @@ MonoBehaviour:
       Data3: -1708442982
       Data4: 546264738
     Path: event:/change_universe
+  waterSoundCues:
+  - Guid:
+      Data1: -773262004
+      Data2: 1288553717
+      Data3: 1557568153
+      Data4: -233686292
+    Path: event:/water_cue1
+  - Guid:
+      Data1: -508113849
+      Data2: 1130868666
+      Data3: -157159011
+      Data4: 148888489
+    Path: event:/water_cue2
+  - Guid:
+      Data1: -1984859904
+      Data2: 1268264564
+      Data3: 1719419301
+      Data4: -73362322
+    Path: event:/water_cue3
+  cloudSoundCues:
+  - Guid:
+      Data1: 2050396530
+      Data2: 1273847213
+      Data3: -1051652938
+      Data4: -210848311
+    Path: event:/cloud_cue1
+  - Guid:
+      Data1: 13542924
+      Data2: 1099793340
+      Data3: 533611454
+      Data4: -1692369829
+    Path: event:/cloud_cue2
+  - Guid:
+      Data1: 1580118075
+      Data2: 1101070477
+      Data3: 523590031
+      Data4: -36753306
+    Path: event:/cloud_cue3
+  fireSoundCues:
+  - Guid:
+      Data1: 910340704
+      Data2: 1232256761
+      Data3: -383184766
+      Data4: -1015007357
+    Path: event:/fire_cue1
+  - Guid:
+      Data1: -1385844613
+      Data2: 1094199649
+      Data3: -2058091603
+      Data4: 1475884971
+    Path: event:/fire_cue2
+  - Guid:
+      Data1: -1096286156
+      Data2: 1268992902
+      Data3: -773623917
+      Data4: 1578884361
+    Path: event:/fire_cue3
 --- !u!114 &467342654
 MonoBehaviour:
   m_ObjectHideFlags: 0
