@@ -81,6 +81,7 @@ public class GameManager : MonoBehaviour
 
     public void ExitToMenu()
     {
+        AudioManager.audioManager.ResetMusic();
         SceneManager.LoadScene("MainMenu", LoadSceneMode.Single);
     }
 
@@ -104,5 +105,10 @@ public class GameManager : MonoBehaviour
     {
         yield return new WaitForSeconds(1);
         ExitToMenu();
+    }
+
+    public void HideCursor()
+    {
+        Cursor.visible = false;
     }
 }

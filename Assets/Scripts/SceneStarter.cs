@@ -6,5 +6,6 @@ public class SceneStarter : MonoBehaviour
     private void Awake()
     {
         AudioManager.audioManager.StartLevel();
+        Cursor.visible = false;
     }
 }

@@ -41,9 +41,12 @@ public class InputManager : MonoBehaviour {
 
     void OnPauseGame() {
         gameManager.PauseGame();
+        Cursor.visible = true;
+        AudioManager.audioManager.StopRolling();
     }
 
     void OnResumeGame() {
         gameManager.ResumeGame();
+        Cursor.visible = false;
     }
 }

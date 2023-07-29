@@ -113,16 +113,27 @@ public class AudioManager : MonoBehaviour
     /// <exception cref="ArgumentOutOfRangeException"></exception>
     public void PlaySound(SoundType soundType)
     {
+        if (soundType is SoundType.Death or SoundType.Win)
+        {
+            StartCoroutine(PlaySequencedUniverseSwitch());
+        }
+
         RuntimeManager.PlayOneShot(soundType switch
         {
             SoundType.Jump => jumpSound,
             SoundType.Land => landSound,
-            SoundType.Death => deathSound,
+            SoundType.Death =>deathSound,
             SoundType.Lose => loseSound,
             SoundType.Win => winSound,
             SoundType.UniverseSwitch => universeSwitch,
             _ => throw new ArgumentOutOfRangeException()
         });
+    }
+
+    private IEnumerator PlaySequencedUniverseSwitch()
+    {
+        yield return new WaitForSeconds(0.25f);
+        RuntimeManager.PlayOneShot(universeSwitch);
     }
 
     public void PlaySoundCue(Universe universe)
@@ -151,6 +162,7 @@ public class AudioManager : MonoBehaviour
 
     public void ResetMusic()
     {
+        StopRolling();
         _backgroundMusic.setParameterByName("Level Start", 0);
     }
     
