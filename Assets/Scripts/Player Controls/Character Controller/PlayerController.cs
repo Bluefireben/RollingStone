@@ -9,6 +9,14 @@ namespace TarodevController {
     /// Link: https://github.com/Matthew-J-Spencer/Ultimate-2D-Controller.git
 
     public class PlayerController : MonoBehaviour, IPlayerController {
+        public enum PlatformType
+        {
+            Cloud,
+            Water,
+            Fire,
+            Stone
+        }
+        
         private GameManager gameManager;
         [SerializeField] private InputManager inputManager;
 
@@ -31,6 +39,7 @@ namespace TarodevController {
         private static StateMachine StateMachine;
         private float _soundCueCooldown;
         private bool _isRolling;
+        private PlatformType _curRollSoundType;
 
         void Awake()
         {
@@ -40,10 +49,28 @@ namespace TarodevController {
 
             _universeUI = GameObject.Find("ElementUI").GetComponent<UniverseUI>();
 
-            Invoke(nameof(Activate), 0.5f);
             playerHealth = GameObject.Find("HealthManager").GetComponent<HealthManager>();
+
+            Init();
+            _active = true;
+            //Invoke(nameof(Activate), 0.5f);
         }
+        
         void Activate() =>  _active = true;
+
+        private void Init()
+        {
+            _currentHorizontalSpeed = 0;
+            _currentVerticalSpeed = 0;
+            RawMovement = Vector3.zero;
+            Velocity = Vector3.zero;
+            _lastPosition = transform.position;
+            JumpingThisFrame = false;
+            LandingThisFrame = false;
+            _isRolling = false;
+            _soundCueCooldown = 0;
+            _curRollSoundType = PlatformType.Stone;
+        }
         
         private void Update()
         {
@@ -55,14 +82,7 @@ namespace TarodevController {
 
             _soundCueCooldown = _soundCueCooldown > Time.deltaTime ? _soundCueCooldown - Time.deltaTime : 0;
             var movingSideways = (transform.position - _lastPosition).x != 0;
-
-            if (movingSideways && Grounded && !_isRolling) {
-                _isRolling = true;
-                AudioManager.audioManager.StartRolling();
-            } else if ((!Grounded || !movingSideways) && _isRolling) {
-                _isRolling = false;
-                AudioManager.audioManager.StopRolling();
-            }
+            
 
             if (JumpingThisFrame) {
                 //UI method
@@ -75,9 +95,27 @@ namespace TarodevController {
 
                 // Store the position of the last platform the player stood on
                 var hit = Physics2D.Raycast(transform.position, Vector2.down, 1f, _groundLayer);
-                if (hit && hit.collider.gameObject.GetComponent<Platform>().myUniverses.Count == 3) {
-                    _lastPlatformPosition = transform.position;
+                if (hit) {
+                    var universes = hit.collider.gameObject.GetComponent<Platform>().myUniverses;
+                    if (universes.Count == 3)
+                    {
+                        _lastPlatformPosition = transform.position;
+                        _curRollSoundType = PlatformType.Stone;
+                    }
+                    else
+                    {
+                        _curRollSoundType = UniverseToTypeConverter(UniverseManager.GetCurUniverse());
+                    }
                 }
+            }
+            
+            //PlayRollSounds
+            if (movingSideways && Grounded && !_isRolling) {
+                _isRolling = true;
+                AudioManager.audioManager.StartRolling(_curRollSoundType);
+            } else if ((!Grounded || !movingSideways) && _isRolling) {
+                _isRolling = false;
+                AudioManager.audioManager.StopRolling();
             }
 
             // Calculate velocity
@@ -87,12 +125,10 @@ namespace TarodevController {
             
             GatherInput();
             RunCollisionChecks();
-
             CalculateWalk(); // Horizontal movement
             CalculateJumpApex(); // Affects fall speed, so calculate before gravity
             CalculateGravity(); // Vertical movement
             CalculateJump(); // Possibly overrides vertical
-
             MoveCharacter(); // Actually perform the axis movement
             
         }
@@ -286,7 +322,7 @@ namespace TarodevController {
         [SerializeField] private float _fallClamp = -40f;
         [SerializeField] private float _minFallSpeed = 80f;
         [SerializeField] private float _maxFallSpeed = 120f;
-        private float _fallSpeed;
+        private float _fallSpeed = 0;
 
         private void CalculateGravity() {
             if (_colDown) {
@@ -295,7 +331,6 @@ namespace TarodevController {
             } else {
                 // Add downward force while ascending if we ended the jump early
                 var fallSpeed = _endedJumpEarly && _currentVerticalSpeed > 0 ? _fallSpeed * _jumpEndEarlyGravityModifier : _fallSpeed;
-
                 // Fall
                 _currentVerticalSpeed -= fallSpeed * Time.deltaTime;
                 
@@ -368,13 +403,10 @@ namespace TarodevController {
 
             // check furthest movement. If nothing hit, move and don't do extra checks
             var hit = Physics2D.OverlapBox(furthestPoint, _characterBounds.size, 0, _groundLayer);
-            if (!hit) {
+            if (!hit)
+            {
                 transform.position += move;
                 return;
-            }
-            else
-            {
-                Debug.Log("Cant move"); 
             }
 
             // otherwise increment away from current pos; see what closest position we can move to
@@ -402,5 +434,17 @@ namespace TarodevController {
         }
 
         #endregion
+        
+        private static PlatformType UniverseToTypeConverter(Universe universe)
+        {
+            return universe switch
+            {
+
+                Universe.Water => PlatformType.Water,
+                Universe.Clouds => PlatformType.Cloud,
+                Universe.Fire => PlatformType.Fire,
+                _ => throw new ArgumentOutOfRangeException()
+            };
+        }
     }
 }

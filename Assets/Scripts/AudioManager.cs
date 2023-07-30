@@ -2,6 +2,7 @@
 using System.Collections;
 using FMOD.Studio;
 using FMODUnity;
+using TarodevController;
 using UniRx;
 using UnityEngine;
 using Random = UnityEngine.Random;
@@ -20,17 +21,19 @@ public class AudioManager : MonoBehaviour
     }
 
     public static AudioManager audioManager;
-
+    
     [SerializeField] private EventReference jumpSound;
     [SerializeField] private EventReference landSound;
     [SerializeField] private EventReference deathSound;
     [SerializeField] private EventReference loseSound;
     [SerializeField] private EventReference winSound;
     [SerializeField] private EventReference backgroundMusic;
-    [SerializeField] private EventReference rolling;
     [SerializeField] private EventReference buttonPress;
     [SerializeField] private EventReference universeSwitch;
-
+    [Header("Rolling")]
+    [SerializeField] private EventReference rolling;
+    [SerializeField] private EventReference[] rollingTypeSounds;
+    [Header("Sound Cues")]
     [SerializeField] private EventReference[] waterSoundCues;
     [SerializeField] private EventReference[] cloudSoundCues;
     [SerializeField] private EventReference[] fireSoundCues;
@@ -38,6 +41,8 @@ public class AudioManager : MonoBehaviour
 
     private EventInstance _backgroundMusic;
     private EventInstance _rolling;
+    private EventInstance[] _modifiedRollingSounds;
+    private EventInstance _currentRollingExtraSound;
 
     private bool _lowPassFilter;
 
@@ -73,6 +78,11 @@ public class AudioManager : MonoBehaviour
         _backgroundMusic = RuntimeManager.CreateInstance(backgroundMusic);
         _backgroundMusic.start();
         _rolling = RuntimeManager.CreateInstance(rolling);
+        _modifiedRollingSounds = new EventInstance[3];
+        for (var x = 0; x < 3; x++)
+        {
+            _modifiedRollingSounds[x] = RuntimeManager.CreateInstance(rollingTypeSounds[x]);
+        }
     }
 
     private void Start()
@@ -165,15 +175,20 @@ public class AudioManager : MonoBehaviour
         StopRolling();
         _backgroundMusic.setParameterByName("Level Start", 0);
     }
-    
-    public void StartRolling()
+
+    public void StartRolling(PlayerController.PlatformType platformType)
     {
         _rolling.start();
+        _currentRollingExtraSound.stop(STOP_MODE.IMMEDIATE);
+        if (platformType == PlayerController.PlatformType.Stone) return;
+        _currentRollingExtraSound = _modifiedRollingSounds[(int) platformType];
+        _currentRollingExtraSound.start();
     }
 
     public void StopRolling()
     {
-        _rolling.stop(STOP_MODE.ALLOWFADEOUT);
+        _rolling.stop(STOP_MODE.IMMEDIATE);
+        _currentRollingExtraSound.stop(STOP_MODE.IMMEDIATE);
     }
 
     public void PressButtonSound()

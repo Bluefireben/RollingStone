@@ -49,10 +49,10 @@ public class GameManager : MonoBehaviour
 
     public void ResumeGame()
     {
-        playerInput?.SwitchCurrentActionMap("GameActions");
-        pauseMenuBackgroundUI?.SetActive(false);
-        pauseSettingsUI?.SetActive(false);
-        pauseMenuUI?.SetActive(false);
+        playerInput.SwitchCurrentActionMap("GameActions");
+        pauseMenuBackgroundUI.SetActive(false);
+        pauseSettingsUI.SetActive(false);
+        pauseMenuUI.SetActive(false);
         Time.timeScale = 1f;
         gamePause = false;
     }
@@ -61,16 +61,17 @@ public class GameManager : MonoBehaviour
     {
         if (showPauseMenu)
         {
-            pauseMenuBackgroundUI?.SetActive(true);
-            pauseMenuUI?.SetActive(true);
+            pauseMenuBackgroundUI.SetActive(true);
+            pauseMenuUI.SetActive(true);
         }
-        playerInput?.SwitchCurrentActionMap("MenuActions");
+        playerInput.SwitchCurrentActionMap("MenuActions");
         Time.timeScale = 0f;
         gamePause = true;
     }
 
     public void StartGame()
     {
+        Time.timeScale = 1f;
         SceneManager.LoadScene("Lara_FinalAssets", LoadSceneMode.Single);
     }
 
@@ -88,7 +89,7 @@ public class GameManager : MonoBehaviour
     public void WinScreen()
     {
         gameEnded = true;
-        winScreenUI?.SetActive(true);
+        winScreenUI.SetActive(true);
         AudioManager.audioManager.ResetMusic();
         StartCoroutine(WaitBeforeQuit());
     }
@@ -96,7 +97,7 @@ public class GameManager : MonoBehaviour
     public void LoseScreen()
     {
         gameEnded = true;
-        loseScreenUI?.SetActive(true);
+        loseScreenUI.SetActive(true);
         AudioManager.audioManager.ResetMusic();
         StartCoroutine(WaitBeforeQuit());
     }
@@ -104,6 +105,7 @@ public class GameManager : MonoBehaviour
     IEnumerator WaitBeforeQuit()
     {
         yield return new WaitForSeconds(1);
+        Cursor.visible = true;
         ExitToMenu();
     }
 

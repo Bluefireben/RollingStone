@@ -342,13 +342,6 @@ MonoBehaviour:
       Data3: 81064078
       Data4: -492281579
     Path: event:/music
-  rolling:
-    Guid:
-      Data1: -1559210432
-      Data2: 1160532222
-      Data3: -60167804
-      Data4: -1080468665
-    Path: event:/rolling
   buttonPress:
     Guid:
       Data1: 1343866054
@@ -363,6 +356,35 @@ MonoBehaviour:
       Data3: -1708442982
       Data4: 546264738
     Path: event:/change_universe
+  rolling:
+    Guid:
+      Data1: 442518796
+      Data2: 1222757177
+      Data3: -214760534
+      Data4: 2066018663
+    Path: event:/rolling
+  rollingTypeSounds:
+  - Guid:
+      Data1: -1468286085
+      Data2: 1151068968
+      Data3: -28955463
+      Data4: -1783120897
+    Path: event:/cloudRoll
+  - Guid:
+      Data1: -1448287630
+      Data2: 1150344126
+      Data3: 1886000521
+      Data4: 1137067272
+    Path: event:/waterRoll
+  - Guid:
+      Data1: -714798103
+      Data2: 1243090711
+      Data3: 1436368034
+      Data4: 555482507
+    Path: event:/fireRoll
+  waterSoundCues: []
+  cloudSoundCues: []
+  fireSoundCues: []
 --- !u!1 &125332454
 GameObject:
   m_ObjectHideFlags: 0
@@ -4051,7 +4073,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: The sound of elements
+  m_text: The Sound of Elements
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 6903df303bc1772469e5a8848e785744, type: 2}
   m_sharedMaterial: {fileID: 2992764225290480333, guid: 6903df303bc1772469e5a8848e785744, type: 2}
@@ -5498,7 +5520,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: The sound of elements
+  m_text: The Sound of Elements
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 6903df303bc1772469e5a8848e785744, type: 2}
   m_sharedMaterial: {fileID: 2992764225290480333, guid: 6903df303bc1772469e5a8848e785744, type: 2}
